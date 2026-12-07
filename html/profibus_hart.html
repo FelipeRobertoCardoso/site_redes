@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Profibus DP/PA e HART</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Introdução</a>
+
+            <div class="dropdown">
+                <a class="dropbtn">Redes Corporativas</a>
+                <div class="dropdown-conteudo">
+                    <a href="rede_ethernet.html">Rede Ethernet</a>
+                    <a href="rede_wifi.html">Rede Wifi</a>
+                    <a href="fibra_optica.html">Fibra Óptica</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a class="dropbtn">Redes Industriais</a>
+                <div class="dropdown-conteudo">
+                    <a href="profinet_ethernetip_modbusrtu.html">Profinet, EtherNet/IP e Modbus RTU</a>
+                    <a href="profibus_hart.html">Profibus DP/PA e HART</a>
+                    <a href="fieldbus_asi_iolink.html">Foundation Fieldbus, AS-i e IO-Link</a>
+                    <a href="devicenet_ethercat_modbustcp.html">DeviceNet, EtherCAT e Modbus TCP</a>
+                    <a href="canopen_mqtt_opcua.html">CANopen, MQTT e OPC UA</a>
+                    <a href="cclink.html">CC-Link</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- TÍTULO E ÍNDICE -->
+        <div class="bloco01">
+            <h1>PROFIBUS DP, PROFIBUS PA E HART (PROTOCOLO E WIRELESSHART)</h1>
+            <p class="paragrafo_recuo">Clique em um protocolo para ir direto até ele:</p>
+            <ul>
+                <li><a href="#profibus-dp">PROFIBUS DP</a></li>
+                <li><a href="#profibus-pa">PROFIBUS PA</a></li>
+                <li><a href="#hart">HART</a></li>
+                <li><a href="#wirelesshart">WirelessHART</a></li>
+            </ul>
+        </div>
+        <br><br>
+
+        <!-- ===================== PROFIBUS DP ===================== -->
+        <div class="bloco01">
+            <h2 id="profibus-dp">PROFIBUS DP</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Introdução</h3>
+            <p class="paragrafo_recuo">O PROFIBUS DP (Decentralized Peripherals) é um protocolo de comunicação industrial desenvolvido para conectar controladores, módulos de entrada e saída, sensores e atuadores. Seu funcionamento permite a troca rápida de informações entre um CLP e os dispositivos distribuídos pelo ambiente industrial.</p>
+            <p class="paragrafo_recuo">É bastante utilizado em sistemas de automação que necessitam de comunicação rápida e organizada. Sua transmissão ocorre principalmente por meio da interface RS-485, utilizando comunicação digital e o modelo Mestre/Escravo (Master/Slave).</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura Física e Cabeamento</h3>
+            <p class="paragrafo_recuo">O PROFIBUS DP utiliza principalmente cabos de cobre com par trançado blindado, permitindo a comunicação entre diversos equipamentos conectados à mesma rede.</p>
+
+            <br>
+            <h4>Meios de transmissão</h4>
+            <ul>
+                <li><strong>Par trançado blindado:</strong> utiliza dois condutores com proteção metálica para reduzir interferências eletromagnéticas.</li>
+                <li><strong>RS-485:</strong> interface elétrica utilizada para transmitir os dados entre os equipamentos.</li>
+                <li><strong>Fibra óptica:</strong> pode ser utilizada em instalações que exigem maiores distâncias ou maior resistência às interferências elétricas.</li>
+            </ul>
+
+            <br>
+            <h4>Conectores padronizados</h4>
+            <ul>
+                <li><strong>D-Sub 9 pinos:</strong> conector bastante utilizado em equipamentos PROFIBUS DP.</li>
+                <li><strong>M12:</strong> utilizado em determinadas instalações industriais, principalmente em equipamentos de campo.</li>
+                <li><strong>Conectores ópticos:</strong> utilizados quando a comunicação ocorre por fibra óptica.</li>
+                <li><strong>Bornes de conexão:</strong> utilizados em módulos e equipamentos que permitem ligação direta dos condutores.</li>
+            </ul>
+
+            <br>
+            <h4>Topologias suportadas</h4>
+            <ul>
+                <li><strong>Barramento:</strong> os dispositivos são conectados a uma linha principal de comunicação. É a topologia mais utilizada.</li>
+                <li><strong>Árvore:</strong> pode ser formada com o uso de repetidores apropriados.</li>
+                <li><strong>Estrela:</strong> pode ser implementada com equipamentos específicos de distribuição e repetição de sinal.</li>
+                <li><strong>Anel:</strong> pode ser utilizado em arquiteturas com componentes ópticos e equipamentos compatíveis.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Interface Elétrica e Transmissão de Sinais</h3>
+            <p class="paragrafo_recuo">O PROFIBUS DP utiliza comunicação digital por sinais elétricos, principalmente pela interface RS-485. Essa interface permite transmitir informações entre vários equipamentos conectados ao mesmo barramento.</p>
+
+            <br>
+            <h4>Sinalização e níveis</h4>
+            <ul>
+                <li><strong>RS-485 diferencial:</strong> utiliza dois condutores para transmitir sinais elétricos complementares, reduzindo os efeitos das interferências.</li>
+                <li><strong>Codificação NRZ:</strong> utilizada na representação dos bits durante a transmissão.</li>
+                <li><strong>Comunicação digital:</strong> permite enviar dados de entrada, saída, comandos e informações de diagnóstico.</li>
+                <li><strong>Fibra óptica:</strong> pode substituir o cabo de cobre em instalações que necessitam de maior alcance e imunidade eletromagnética.</li>
+            </ul>
+
+            <br>
+            <h4>Alimentação pelo barramento</h4>
+            <p class="paragrafo_recuo">O PROFIBUS DP convencional não utiliza o cabo de comunicação para alimentar os dispositivos.</p>
+            <ul>
+                <li><strong>Alimentação separada:</strong> os equipamentos recebem energia por fontes próprias.</li>
+                <li><strong>Fontes externas:</strong> utilizadas para alimentar sensores, atuadores e módulos de entrada e saída.</li>
+            </ul>
+
+            <br>
+            <h4>Isolação e proteção contra ruídos</h4>
+            <ul>
+                <li><strong>Blindagem:</strong> reduz interferências eletromagnéticas nos cabos.</li>
+                <li><strong>Aterramento:</strong> ajuda a controlar diferenças de potencial e correntes indesejadas.</li>
+                <li><strong>Isolamento galvânico:</strong> protege as interfaces contra diferenças de potencial elétrico.</li>
+                <li><strong>Resistores de terminação:</strong> instalados nas extremidades do barramento para evitar reflexões dos sinais.</li>
+                <li><strong>Proteção EMI:</strong> reduz os efeitos de interferências provocadas por motores e inversores.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+            <p class="paragrafo_recuo">O PROFIBUS DP utiliza um sistema de comunicação organizado entre dispositivos mestres e escravos.</p>
+
+            <br>
+            <h4>Método de acesso ao meio</h4>
+            <ul>
+                <li><strong>Mestre/Escravo (Master/Slave):</strong> o mestre inicia a comunicação e controla as solicitações realizadas aos dispositivos escravos.</li>
+                <li><strong>Passagem de token (Token Passing):</strong> quando existem vários dispositivos mestres, um mecanismo de passagem de token organiza qual deles pode controlar a comunicação.</li>
+                <li><strong>Resposta dos escravos:</strong> os dispositivos escravos respondem às solicitações recebidas do mestre.</li>
+            </ul>
+
+            <br>
+            <h4>Estrutura do quadro/mensagem</h4>
+            <p class="paragrafo_recuo">O PROFIBUS DP utiliza telegramas para organizar a transmissão das informações. Sua estrutura pode variar conforme o tipo de mensagem.</p>
+
+            <div>
+                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Função</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Delimitador de início (SD)</td><td>Identifica o início do telegrama.</td></tr>
+                        <tr><td>Comprimento (LE)</td><td>Informa o tamanho da mensagem.</td></tr>
+                        <tr><td>Endereço de destino (DA)</td><td>Identifica o dispositivo que receberá os dados.</td></tr>
+                        <tr><td>Endereço de origem (SA)</td><td>Identifica o dispositivo que enviou a mensagem.</td></tr>
+                        <tr><td>Controle da função (FC)</td><td>Identifica o tipo de comunicação.</td></tr>
+                        <tr><td>Dados (Data)</td><td>Transporta as informações transmitidas.</td></tr>
+                        <tr><td>Verificação (FCS)</td><td>Permite verificar possíveis erros na mensagem.</td></tr>
+                        <tr><td>Delimitador de fim (ED)</td><td>Indica o término do telegrama.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de transmissão (Baud Rate / Bandwidth)</h4>
+            <p class="paragrafo_recuo">O PROFIBUS DP permite diferentes velocidades de comunicação, conforme a configuração da rede.</p>
+            <ul>
+                <li>9,6 kbps</li>
+                <li>19,2 kbps</li>
+                <li>93,75 kbps</li>
+                <li>187,5 kbps</li>
+                <li>500 kbps</li>
+                <li>1,5 Mbps</li>
+                <li>3 Mbps</li>
+                <li>6 Mbps</li>
+                <li>12 Mbps</li>
+            </ul>
+
+            <br>
+            <h4>Distância máxima</h4>
+            <p class="paragrafo_recuo">A distância depende da velocidade de transmissão e do tipo de cabo utilizado.</p>
+
+            <div>
+                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                    <thead>
+                        <tr>
+                            <th>Velocidade</th>
+                            <th>Distância máxima por segmento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>9,6 a 93,75 kbps</td><td>1.200 m</td></tr>
+                        <tr><td>187,5 kbps</td><td>1.000 m</td></tr>
+                        <tr><td>500 kbps</td><td>400 m</td></tr>
+                        <tr><td>1,5 Mbps</td><td>200 m</td></tr>
+                        <tr><td>3 a 12 Mbps</td><td>100 m</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <br>
+
+            <p class="paragrafo_recuo">Esses valores são referências para cabos PROFIBUS tipo A e podem ser ampliados com repetidores apropriados.</p>
+
+            <br>
+            <h4>Determinismo e tempo de ciclo</h4>
+            <p class="paragrafo_recuo">O PROFIBUS DP apresenta comunicação determinística, pois utiliza mecanismos organizados de acesso ao meio. O mestre controla a troca de informações com os escravos, permitindo estabelecer ciclos de comunicação previsíveis.</p>
+            <p class="paragrafo_recuo">O tempo de ciclo depende da quantidade de dispositivos, da velocidade configurada e do volume de dados transmitidos.</p>
+
+            <br>
+            <h4>Nível na pirâmide da automação</h4>
+            <ul>
+                <li><strong>Nível 0 – Sensores e atuadores:</strong> conecta dispositivos de campo e módulos de entrada e saída.</li>
+                <li><strong>Nível 1 – Controle:</strong> realiza a comunicação entre CLPs e equipamentos industriais.</li>
+                <li><strong>Nível 2 – Supervisão:</strong> permite enviar informações para sistemas supervisórios (SCADA).</li>
+                <li><strong>Nível 3 – Gestão da produção:</strong> pode integrar dados com sistemas MES.</li>
+                <li><strong>Nível 4 – Gestão empresarial:</strong> permite compartilhar informações com sistemas corporativos por meio de redes e equipamentos intermediários.</li>
+            </ul>
+        </div>
+        <br><br>
+
+        <!-- ===================== PROFIBUS PA ===================== -->
+        <div class="bloco01">
+            <h2 id="profibus-pa">PROFIBUS PA</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Introdução</h3>
+            <p class="paragrafo_recuo">O PROFIBUS PA (Process Automation) é um protocolo de comunicação industrial desenvolvido especialmente para a automação de processos. É utilizado para conectar instrumentos de medição, transmissores, válvulas e outros equipamentos empregados em processos industriais.</p>
+            <p class="paragrafo_recuo">Uma de suas principais características é permitir a transmissão de dados e o fornecimento de energia elétrica pelo mesmo cabo. Também possui recursos para utilização em áreas classificadas, nas quais podem existir atmosferas com risco de explosão.</p>
+            <p class="paragrafo_recuo">O PROFIBUS PA utiliza a tecnologia MBP (Manchester Coded Bus Powered) e pode ser integrado ao PROFIBUS DP por meio de acopladores ou links apropriados.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura Física e Cabeamento</h3>
+            <p class="paragrafo_recuo">O PROFIBUS PA utiliza um cabo de dois condutores, geralmente trançado e blindado, responsável por transportar simultaneamente os dados e a alimentação dos instrumentos.</p>
+
+            <br>
+            <h4>Meios de transmissão</h4>
+            <ul>
+                <li><strong>Par trançado blindado:</strong> utilizado para transmitir informações e energia elétrica aos dispositivos conectados.</li>
+                <li><strong>Cabo de dois condutores:</strong> utilizado para formar o barramento de comunicação.</li>
+                <li><strong>Fibra óptica:</strong> pode ser utilizada em partes da infraestrutura por meio de equipamentos de conversão e acoplamento, quando necessário.</li>
+            </ul>
+
+            <br>
+            <h4>Conectores padronizados</h4>
+            <ul>
+                <li><strong>Bornes de rosca:</strong> utilizados para conectar os condutores nos transmissores e instrumentos.</li>
+                <li><strong>Conectores M12:</strong> utilizados em determinados equipamentos industriais.</li>
+                <li><strong>Conectores de campo:</strong> utilizados para facilitar a conexão dos instrumentos ao barramento.</li>
+                <li><strong>Caixas de junção:</strong> permitem distribuir as conexões para diferentes dispositivos.</li>
+            </ul>
+
+            <br>
+            <h4>Topologias suportadas</h4>
+            <ul>
+                <li><strong>Barramento:</strong> os instrumentos são conectados a uma linha principal de comunicação.</li>
+                <li><strong>Árvore:</strong> utiliza ramificações para conectar diferentes instrumentos ao barramento.</li>
+                <li><strong>Linha com derivações:</strong> permite conectar vários equipamentos por meio de ramificações.</li>
+                <li><strong>Estrela:</strong> pode ser implementada com distribuidores e equipamentos apropriados.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Interface Elétrica e Transmissão de Sinais</h3>
+            <p class="paragrafo_recuo">O PROFIBUS PA utiliza a tecnologia MBP, que permite transmitir informações digitais e fornecer alimentação elétrica pelo mesmo par de fios.</p>
+
+            <br>
+            <h4>Sinalização e níveis</h4>
+            <ul>
+                <li><strong>MBP (Manchester Coded Bus Powered):</strong> tecnologia de transmissão que combina comunicação digital e alimentação pelo barramento.</li>
+                <li><strong>Codificação Manchester:</strong> utiliza transições do sinal para representar os bits transmitidos.</li>
+                <li><strong>Comunicação digital:</strong> permite transmitir valores medidos, comandos e informações de diagnóstico.</li>
+                <li><strong>Taxa fixa:</strong> utiliza velocidade de transmissão de 31,25 kbit/s.</li>
+            </ul>
+
+            <br>
+            <h4>Alimentação pelo barramento</h4>
+            <p class="paragrafo_recuo">Uma das principais características do PROFIBUS PA é a possibilidade de alimentar os instrumentos pelo próprio cabo de comunicação.</p>
+            <ul>
+                <li><strong>Alimentação pelo barramento:</strong> fornece energia aos dispositivos e transmite dados pelo mesmo par de fios.</li>
+                <li><strong>Fonte de alimentação:</strong> fornece energia ao segmento por meio de uma fonte específica para o barramento.</li>
+                <li><strong>Acopladores:</strong> podem conectar segmentos PROFIBUS PA à rede PROFIBUS DP.</li>
+            </ul>
+
+            <br>
+            <h4>Isolação e proteção contra ruídos</h4>
+            <ul>
+                <li><strong>Blindagem:</strong> protege o cabo contra interferências eletromagnéticas.</li>
+                <li><strong>Aterramento:</strong> deve seguir as recomendações de instalação para evitar diferenças de potencial e correntes indesejadas.</li>
+                <li><strong>Isolamento galvânico:</strong> pode ser utilizado em acopladores e interfaces para separar eletricamente segmentos.</li>
+                <li><strong>Segurança intrínseca (Ex i):</strong> limita a energia disponível no circuito para permitir sua utilização em determinadas áreas classificadas.</li>
+                <li><strong>FISCO:</strong> conceito utilizado no planejamento de sistemas Fieldbus intrinsecamente seguros.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+            <p class="paragrafo_recuo">O PROFIBUS PA utiliza o protocolo PROFIBUS, compartilhando a organização da comunicação com o PROFIBUS DP. A principal diferença está na camada física utilizada.</p>
+
+            <br>
+            <h4>Método de acesso ao meio</h4>
+            <ul>
+                <li><strong>Mestre/Escravo (Master/Slave):</strong> o mestre controla as solicitações e os dispositivos escravos respondem às mensagens recebidas.</li>
+                <li><strong>Passagem de token (Token Passing):</strong> organiza a comunicação quando existem vários dispositivos mestres.</li>
+                <li><strong>Comunicação cíclica:</strong> permite realizar a leitura periódica das informações dos instrumentos.</li>
+                <li><strong>Comunicação acíclica:</strong> permite acessar parâmetros, configurações e informações de diagnóstico dos dispositivos.</li>
+            </ul>
+
+            <br>
+            <h4>Estrutura do quadro/mensagem</h4>
+            <p class="paragrafo_recuo">Como utiliza o protocolo PROFIBUS, sua estrutura de telegramas segue a mesma organização básica apresentada no PROFIBUS DP, com campos de identificação, controle, dados e verificação de erros.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de transmissão (Baud Rate / Bandwidth)</h4>
+            <ul>
+                <li><strong>31,25 kbit/s:</strong> velocidade de transmissão padrão do PROFIBUS PA.</li>
+            </ul>
+
+            <br>
+            <h4>Distância máxima</h4>
+            <p class="paragrafo_recuo">A distância depende do tipo de instalação, da quantidade de dispositivos e das condições de alimentação do barramento.</p>
+            <ul>
+                <li><strong>Instalações convencionais:</strong> podem alcançar aproximadamente 1.900 metros no comprimento total do segmento, conforme a configuração.</li>
+                <li><strong>Instalações com segurança intrínseca FISCO:</strong> podem alcançar aproximadamente 1.000 metros em determinadas configurações.</li>
+                <li><strong>Derivações:</strong> possuem limites próprios de comprimento, que variam conforme a quantidade de dispositivos conectados.</li>
+            </ul>
+
+            <br>
+            <h4>Determinismo e tempo de ciclo</h4>
+            <p class="paragrafo_recuo">O PROFIBUS PA possui comunicação organizada e determinística, utilizando o controle Mestre/Escravo (Master/Slave). O mestre determina a sequência das solicitações, permitindo realizar leituras periódicas dos instrumentos.</p>
+            <p class="paragrafo_recuo">Seu desempenho é adequado à automação de processos, nos quais a atualização das medições geralmente ocorre em intervalos maiores do que em aplicações de controle de movimento.</p>
+
+            <br>
+            <h4>Nível na pirâmide da automação</h4>
+            <ul>
+                <li><strong>Nível 0 – Sensores e atuadores:</strong> conecta transmissores, válvulas e instrumentos de medição.</li>
+                <li><strong>Nível 1 – Controle:</strong> permite a comunicação entre instrumentos de campo e sistemas controladores.</li>
+                <li><strong>Nível 2 – Supervisão:</strong> envia informações dos processos para sistemas supervisórios (SCADA).</li>
+                <li><strong>Nível 3 – Gestão da produção:</strong> pode fornecer dados para sistemas MES.</li>
+                <li><strong>Nível 4 – Gestão empresarial:</strong> permite integrar informações dos processos aos sistemas corporativos.</li>
+            </ul>
+        </div>
+        <br><br>
+
+        <!-- ===================== HART ===================== -->
+        <div class="bloco01">
+            <h2 id="hart">HART (Highway Addressable Remote Transducer)</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Introdução</h3>
+            <p class="paragrafo_recuo">O HART (Highway Addressable Remote Transducer) é um protocolo de comunicação utilizado na automação de processos industriais, principalmente em instrumentos de medição e controle.</p>
+            <p class="paragrafo_recuo">Sua principal característica é permitir a comunicação digital utilizando o mesmo circuito de corrente analógica de 4–20 mA. Dessa forma, é possível transmitir o valor medido pelo instrumento e, ao mesmo tempo, enviar informações adicionais, como configurações, diagnósticos e identificação do equipamento.</p>
+            <p class="paragrafo_recuo">É utilizado em transmissores de pressão, temperatura, vazão e nível, permitindo a comunicação entre instrumentos de campo e sistemas de controle.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura Física e Cabeamento</h3>
+            <p class="paragrafo_recuo">O HART convencional utiliza principalmente cabos de cobre com dois condutores, permitindo a transmissão do sinal analógico e da comunicação digital.</p>
+
+            <br>
+            <h4>Meios de transmissão</h4>
+            <ul>
+                <li><strong>Par trançado:</strong> utilizado para transportar os sinais elétricos entre os instrumentos e os sistemas de controle.</li>
+                <li><strong>Par trançado blindado:</strong> ajuda a reduzir interferências eletromagnéticas.</li>
+                <li><strong>Laço de corrente 4–20 mA:</strong> utilizado para transmitir o valor principal da variável medida.</li>
+                <li><strong>Cabos de instrumentação:</strong> utilizados em instalações industriais para conectar transmissores, controladores e outros equipamentos.</li>
+            </ul>
+
+            <br>
+            <h4>Conectores padronizados</h4>
+            <ul>
+                <li><strong>Bornes de rosca:</strong> utilizados para conectar os fios nos transmissores e instrumentos.</li>
+                <li><strong>Conectores industriais:</strong> utilizados em determinados equipamentos de campo.</li>
+                <li><strong>D-Sub:</strong> pode aparecer em interfaces e equipamentos específicos, dependendo do fabricante.</li>
+                <li><strong>Conexões de dois fios:</strong> utilizadas no circuito de corrente 4–20 mA.</li>
+            </ul>
+
+            <br>
+            <h4>Topologias suportadas</h4>
+            <ul>
+                <li><strong>Ponto a ponto:</strong> conecta um instrumento a um sistema de controle, mantendo a transmissão analógica de 4–20 mA e a comunicação digital HART.</li>
+                <li><strong>Multidrop:</strong> permite conectar vários instrumentos no mesmo circuito, utilizando endereços individuais. Nesse modo, a comunicação digital é utilizada para identificar os dispositivos.</li>
+                <li><strong>Barramento:</strong> pode ser utilizado em determinadas configurações multidrop.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Interface Elétrica e Transmissão de Sinais</h3>
+            <p class="paragrafo_recuo">O HART utiliza dois tipos de sinal simultaneamente: um sinal analógico de corrente e um sinal digital modulado em frequência.</p>
+
+            <br>
+            <h4>Sinalização e níveis</h4>
+            <ul>
+                <li><strong>4–20 mA:</strong> representa a variável medida pelo instrumento, como pressão, temperatura ou vazão.</li>
+                <li><strong>Bell 202 FSK:</strong> técnica de modulação utilizada para transmitir informações digitais sobre o sinal analógico.</li>
+                <li><strong>Frequências de 1.200 Hz e 2.200 Hz:</strong> utilizadas para representar os bits digitais transmitidos.</li>
+                <li><strong>Comunicação bidirecional:</strong> permite enviar comandos ao instrumento e receber informações de resposta.</li>
+                <li><strong>Velocidade digital:</strong> utiliza taxa de transmissão de 1.200 bits por segundo.</li>
+            </ul>
+
+            <br>
+            <h4>Alimentação pelo barramento</h4>
+            <p class="paragrafo_recuo">O HART convencional pode utilizar o próprio circuito de dois fios para alimentar o transmissor e transmitir o sinal de corrente.</p>
+            <ul>
+                <li><strong>Laço de corrente:</strong> pode fornecer alimentação ao transmissor e transportar o sinal analógico.</li>
+                <li><strong>Alimentação externa:</strong> utilizada em instrumentos que exigem uma fonte independente.</li>
+                <li><strong>Comunicação digital:</strong> ocorre sobreposta ao sinal analógico, sem interromper a transmissão de 4–20 mA.</li>
+            </ul>
+
+            <br>
+            <h4>Isolação e proteção contra ruídos</h4>
+            <ul>
+                <li><strong>Blindagem:</strong> reduz interferências eletromagnéticas nos cabos.</li>
+                <li><strong>Aterramento:</strong> ajuda a evitar diferenças de potencial e correntes indesejadas.</li>
+                <li><strong>Isolamento galvânico:</strong> pode ser utilizado em interfaces e barreiras de isolamento.</li>
+                <li><strong>Resistor de comunicação:</strong> utilizado para permitir a transmissão adequada do sinal digital HART.</li>
+                <li><strong>Segurança intrínseca (Ex i):</strong> pode ser aplicada em circuitos HART instalados em áreas classificadas, utilizando equipamentos e barreiras compatíveis.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+            <p class="paragrafo_recuo">O HART convencional utiliza o modelo Mestre/Escravo (Master/Slave), no qual o mestre envia comandos e os instrumentos escravos respondem às solicitações.</p>
+
+            <br>
+            <h4>Método de acesso ao meio</h4>
+            <ul>
+                <li><strong>Mestre/Escravo (Master/Slave):</strong> o mestre inicia a comunicação, solicitando informações ou enviando comandos aos instrumentos.</li>
+                <li><strong>Mestre primário:</strong> geralmente é o sistema de controle ou supervisão responsável pela comunicação.</li>
+                <li><strong>Mestre secundário:</strong> pode ser um configurador portátil utilizado para acessar e configurar os instrumentos.</li>
+                <li><strong>Modo Burst:</strong> permite que um instrumento envie informações periodicamente, após receber a configuração adequada do mestre.</li>
+            </ul>
+
+            <br>
+            <h4>Estrutura do quadro/mensagem</h4>
+
+            <div>
+                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Função</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Preâmbulo (Preamble)</td><td>Sincroniza os dispositivos antes da comunicação.</td></tr>
+                        <tr><td>Delimitador de início (Start Delimiter)</td><td>Identifica o tipo de mensagem e o início do quadro.</td></tr>
+                        <tr><td>Endereço (Address)</td><td>Identifica o dispositivo envolvido na comunicação.</td></tr>
+                        <tr><td>Comando (Command)</td><td>Indica a operação que deverá ser realizada.</td></tr>
+                        <tr><td>Quantidade de bytes (Byte Count)</td><td>Informa o tamanho dos dados transmitidos.</td></tr>
+                        <tr><td>Estado (Status)</td><td>Apresenta informações sobre a resposta e possíveis condições do instrumento.</td></tr>
+                        <tr><td>Dados (Data)</td><td>Transporta os valores, parâmetros e informações.</td></tr>
+                        <tr><td>Verificação (Checksum)</td><td>Permite identificar possíveis erros na mensagem.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de transmissão (Baud Rate / Bandwidth)</h4>
+            <ul>
+                <li><strong>1.200 bps:</strong> velocidade de comunicação digital do HART convencional.</li>
+                <li><strong>4–20 mA:</strong> sinal analógico utilizado simultaneamente para representar a variável principal do processo.</li>
+            </ul>
+
+            <br>
+            <h4>Distância máxima</h4>
+            <p class="paragrafo_recuo">A distância depende da resistência total do circuito, da capacitância dos cabos, da alimentação e das características dos equipamentos.</p>
+            <ul>
+                <li><strong>Comunicação convencional:</strong> pode alcançar aproximadamente 1.500 a 3.000 metros em determinadas instalações, desde que os limites elétricos sejam respeitados.</li>
+                <li><strong>Cabos blindados:</strong> ajudam a manter a qualidade da comunicação em ambientes industriais.</li>
+                <li><strong>Resistência do circuito:</strong> precisa ser compatível com os requisitos dos instrumentos e do sinal HART.</li>
+            </ul>
+
+            <br>
+            <h4>Determinismo e tempo de ciclo</h4>
+            <p class="paragrafo_recuo">O HART utiliza o modelo Mestre/Escravo (Master/Slave), permitindo organizar a comunicação por meio de solicitações e respostas.</p>
+            <p class="paragrafo_recuo">Entretanto, sua velocidade de 1.200 bps faz com que seja mais indicado para configuração, diagnóstico e monitoramento de instrumentos do que para aplicações que exigem atualização muito rápida dos dados.</p>
+
+            <br>
+            <h4>Nível na pirâmide da automação</h4>
+            <ul>
+                <li><strong>Nível 0 – Sensores e atuadores:</strong> conecta transmissores, sensores e instrumentos de medição.</li>
+                <li><strong>Nível 1 – Controle:</strong> permite a comunicação entre instrumentos e controladores.</li>
+                <li><strong>Nível 2 – Supervisão:</strong> fornece informações de medição e diagnóstico aos sistemas supervisórios.</li>
+                <li><strong>Nível 3 – Gestão da produção:</strong> pode fornecer informações para sistemas MES.</li>
+                <li><strong>Nível 4 – Gestão empresarial:</strong> permite integrar informações dos instrumentos aos sistemas corporativos por meio de sistemas intermediários.</li>
+            </ul>
+        </div>
+        <br><br>
+
+        <!-- ===================== WIRELESSHART ===================== -->
+        <div class="bloco01">
+            <h2 id="wirelesshart">WirelessHART</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Introdução</h3>
+            <p class="paragrafo_recuo">O WirelessHART é uma tecnologia de comunicação industrial sem fio desenvolvida para aplicações de automação de processos. É uma evolução do protocolo HART, permitindo transmitir informações entre instrumentos de campo e sistemas de controle sem a necessidade de cabeamento de comunicação entre todos os dispositivos.</p>
+            <p class="paragrafo_recuo">Utiliza ondas de rádio para transmitir valores medidos, informações de diagnóstico e dados de configuração. Uma de suas principais características é a topologia Mesh (Malha), na qual os próprios dispositivos podem encaminhar informações de outros equipamentos, criando caminhos alternativos de comunicação.</p>
+            <p class="paragrafo_recuo">É utilizado principalmente em instalações industriais que necessitam monitorar equipamentos distribuídos em diferentes áreas.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura Física e Cabeamento</h3>
+            <p class="paragrafo_recuo">O WirelessHART utiliza comunicação por radiofrequência, eliminando a necessidade de cabos de comunicação entre os instrumentos sem fio.</p>
+
+            <br>
+            <h4>Meios de transmissão</h4>
+            <ul>
+                <li><strong>Radiofrequência (RF):</strong> utiliza ondas eletromagnéticas para transmitir informações.</li>
+                <li><strong>Faixa de 2,4 GHz:</strong> utiliza a faixa de frequência ISM, compartilhada com outras tecnologias sem fio.</li>
+                <li><strong>IEEE 802.15.4:</strong> padrão utilizado como base para a comunicação física.</li>
+                <li><strong>Comunicação Mesh:</strong> permite que os dispositivos encaminhem informações entre si até chegar ao gateway.</li>
+            </ul>
+
+            <br>
+            <h4>Conectores e equipamentos</h4>
+            <ul>
+                <li><strong>Antenas:</strong> utilizadas para transmitir e receber os sinais de rádio.</li>
+                <li><strong>Gateway WirelessHART:</strong> conecta os dispositivos sem fio aos sistemas de controle e supervisão.</li>
+                <li><strong>Adaptadores WirelessHART:</strong> permitem integrar instrumentos HART convencionais à rede sem fio.</li>
+                <li><strong>Network Manager:</strong> responsável por organizar a comunicação, controlar os caminhos de transmissão e monitorar a rede.</li>
+            </ul>
+
+            <br>
+            <h4>Topologias suportadas</h4>
+            <ul>
+                <li><strong>Mesh (Malha):</strong> permite que os dispositivos encaminhem mensagens entre si, criando caminhos alternativos.</li>
+                <li><strong>Estrela:</strong> pode ocorrer em configurações simples, nas quais os dispositivos se comunicam diretamente com um ponto de acesso.</li>
+                <li><strong>Topologia combinada:</strong> utiliza comunicação direta e caminhos intermediários para alcançar o gateway.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Interface Elétrica e Transmissão de Sinais</h3>
+            <p class="paragrafo_recuo">O WirelessHART transmite informações por meio de ondas de rádio, utilizando técnicas específicas para reduzir interferências e organizar a comunicação entre os dispositivos.</p>
+
+            <br>
+            <h4>Sinalização e níveis</h4>
+            <ul>
+                <li><strong>Radiofrequência de 2,4 GHz:</strong> utilizada para transmitir informações sem fio.</li>
+                <li><strong>DSSS (Direct Sequence Spread Spectrum):</strong> técnica que espalha o sinal por uma faixa de frequência, ajudando a reduzir os efeitos de interferências.</li>
+                <li><strong>O-QPSK:</strong> técnica de modulação utilizada na camada física para representar os dados transmitidos.</li>
+                <li><strong>Channel Hopping:</strong> alternância entre canais de frequência durante a comunicação, reduzindo a influência de interferências.</li>
+                <li><strong>TDMA (Time Division Multiple Access):</strong> organiza a transmissão em intervalos de tempo determinados.</li>
+            </ul>
+
+            <br>
+            <h4>Alimentação pelo barramento</h4>
+            <p class="paragrafo_recuo">O WirelessHART não fornece energia elétrica por meio das ondas de rádio.</p>
+            <ul>
+                <li><strong>Baterias:</strong> utilizadas em diversos instrumentos sem fio, permitindo instalação sem alimentação cabeada.</li>
+                <li><strong>Alimentação externa:</strong> utilizada em equipamentos que necessitam de uma fonte elétrica independente.</li>
+                <li><strong>Adaptadores:</strong> podem utilizar a alimentação do próprio instrumento ou uma fonte externa, conforme o modelo.</li>
+            </ul>
+
+            <br>
+            <h4>Isolação e proteção contra ruídos</h4>
+            <ul>
+                <li><strong>Salto de canais:</strong> reduz a possibilidade de interferências contínuas em uma mesma frequência.</li>
+                <li><strong>DSSS:</strong> ajuda a melhorar a resistência da comunicação contra ruídos.</li>
+                <li><strong>Criptografia:</strong> protege as informações transmitidas contra acessos não autorizados.</li>
+                <li><strong>Autenticação:</strong> verifica se os dispositivos possuem autorização para participar da rede.</li>
+                <li><strong>Rotas alternativas:</strong> permitem que as informações encontrem outros caminhos quando uma conexão apresenta problemas.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+            <p class="paragrafo_recuo">O WirelessHART utiliza um sistema de comunicação organizado por intervalos de tempo, permitindo controlar quando cada dispositivo pode transmitir informações.</p>
+
+            <br>
+            <h4>Método de acesso ao meio</h4>
+            <ul>
+                <li><strong>TDMA:</strong> divide a comunicação em intervalos de tempo, chamados time slots, evitando que vários dispositivos transmitam simultaneamente pelo mesmo canal.</li>
+                <li><strong>Mestre/Escravo (Master/Slave):</strong> a comunicação entre os instrumentos e o sistema de controle pode seguir uma relação de solicitações e respostas, mas o acesso ao meio sem fio é organizado pelo TDMA.</li>
+                <li><strong>Network Manager:</strong> organiza os horários de transmissão, os caminhos das mensagens e a entrada de novos dispositivos na rede.</li>
+                <li><strong>Channel Hopping:</strong> alterna os canais utilizados durante as transmissões para reduzir interferências.</li>
+            </ul>
+
+            <br>
+            <h4>Estrutura do quadro/mensagem</h4>
+            <p class="paragrafo_recuo">O WirelessHART utiliza quadros de comunicação baseados na tecnologia IEEE 802.15.4, com campos específicos para organizar a transmissão sem fio.</p>
+
+            <div>
+                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Função</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Controle do quadro (Frame Control)</td><td>Identifica características da mensagem.</td></tr>
+                        <tr><td>Endereço de destino</td><td>Identifica o dispositivo que receberá os dados.</td></tr>
+                        <tr><td>Endereço de origem</td><td>Identifica o dispositivo que enviou a mensagem.</td></tr>
+                        <tr><td>Número de sequência</td><td>Ajuda a identificar e organizar os quadros.</td></tr>
+                        <tr><td>Informações de segurança</td><td>Protegem e autenticam a comunicação.</td></tr>
+                        <tr><td>Dados (Payload)</td><td>Transportam as informações do instrumento.</td></tr>
+                        <tr><td>Verificação (FCS)</td><td>Permite identificar erros na transmissão.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de transmissão (Baud Rate / Bandwidth)</h4>
+            <ul>
+                <li><strong>250 kbps:</strong> taxa física de transmissão utilizada pelo padrão de rádio IEEE 802.15.4 empregado pelo WirelessHART.</li>
+            </ul>
+
+            <br>
+            <h4>Distância máxima</h4>
+            <p class="paragrafo_recuo">O alcance depende das condições do ambiente, da potência de transmissão, da posição das antenas e dos obstáculos existentes.</p>
+            <ul>
+                <li><strong>Comunicação direta:</strong> pode alcançar aproximadamente 200 metros em condições favoráveis, dependendo dos equipamentos.</li>
+                <li><strong>Comunicação Mesh:</strong> permite ampliar a cobertura utilizando dispositivos intermediários que encaminham as mensagens.</li>
+                <li><strong>Caminhos alternativos:</strong> ajudam a manter a comunicação quando um dos trajetos apresenta falhas.</li>
+            </ul>
+
+            <br>
+            <h4>Determinismo e tempo de ciclo</h4>
+            <p class="paragrafo_recuo">O WirelessHART utiliza comunicação organizada pelo TDMA, com intervalos de tempo sincronizados de 10 milissegundos.</p>
+            <p class="paragrafo_recuo">Esse mecanismo permite organizar as transmissões e oferecer tempos de comunicação mais previsíveis do que redes sem fio convencionais que utilizam acesso aleatório ao canal. Entretanto, o tempo total de atualização depende da programação da rede, da quantidade de dispositivos e dos caminhos utilizados.</p>
+
+            <br>
+            <h4>Nível na pirâmide da automação</h4>
+            <ul>
+                <li><strong>Nível 0 – Sensores e atuadores:</strong> conecta instrumentos de medição e dispositivos de campo sem fio.</li>
+                <li><strong>Nível 1 – Controle:</strong> permite transmitir informações dos instrumentos para controladores por meio do gateway.</li>
+                <li><strong>Nível 2 – Supervisão:</strong> envia dados de medição e diagnóstico para sistemas supervisórios (SCADA).</li>
+                <li><strong>Nível 3 – Gestão da produção:</strong> permite fornecer informações para sistemas MES.</li>
+                <li><strong>Nível 4 – Gestão empresarial:</strong> possibilita integrar informações dos processos às plataformas corporativas e sistemas de gerenciamento.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer><br><br><br>
+        <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Rede Wi-Fi</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Introdução</a>
+
+            <div class="dropdown">
+                <a class="dropbtn">Redes Corporativas</a>
+                <div class="dropdown-conteudo">
+                    <a href="rede_ethernet.html">Rede Ethernet</a>
+                    <a href="rede_wifi.html">Rede Wifi</a>
+                    <a href="fibra_optica.html">Fibra Óptica</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a class="dropbtn">Redes Industriais</a>
+                <div class="dropdown-conteudo">
+                    <a href="profinet_ethernetip_modbusrtu.html">Profinet, EtherNet/IP e Modbus RTU</a>
+                    <a href="profibus_hart.html">Profibus DP/PA e HART</a>
+                    <a href="fieldbus_asi_iolink.html">Foundation Fieldbus, AS-i e IO-Link</a>
+                    <a href="devicenet_ethercat_modbustcp.html">DeviceNet, EtherCAT e Modbus TCP</a>
+                    <a href="canopen_mqtt_opcua.html">CANopen, MQTT e OPC UA</a>
+                    <a href="cclink.html">CC-Link</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INTRODUÇÃO -->
+        <div class="bloco01">
+            <h1>REDE WI-FI (PADRÕES IEEE 802.11)</h1>
+
+            <h2>Introdução</h2>
+            <p class="paragrafo_recuo">O Wi-Fi é uma tecnologia de comunicação sem fio que permite conectar computadores, celulares, sensores, máquinas e outros dispositivos por meio de ondas de rádio. Seu funcionamento é baseado na família de padrões IEEE 802.11, que estabelece as regras para a comunicação entre os equipamentos.</p>
+            <p class="paragrafo_recuo">Nas empresas e nos ambientes industriais, o Wi-Fi permite a mobilidade dos dispositivos e reduz a necessidade de cabeamento físico. Pode ser utilizado para conectar equipamentos móveis, transmitir informações de sensores e permitir o acesso a sistemas de monitoramento e supervisão.</p>
+        </div>
+        <br><br>
+
+        <!-- ESTRUTURA FÍSICA -->
+        <div class="bloco01">
+            <h2>Estrutura Física e Cabeamento</h2>
+            <p class="paragrafo_recuo">A estrutura física do Wi-Fi utiliza ondas de rádio para transmitir informações pelo ar. Mesmo sendo uma tecnologia sem fio, necessita de equipamentos e infraestrutura para distribuir e controlar a comunicação.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Meios de transmissão</h3>
+            <ul>
+                <li><strong>Radiofrequência (RF):</strong> utiliza ondas eletromagnéticas para transmitir dados entre os dispositivos e os pontos de acesso.</li>
+                <li><strong>Faixa de 2,4 GHz:</strong> oferece maior alcance em determinadas condições, mas pode sofrer interferências de outros equipamentos que utilizam a mesma frequência.</li>
+                <li><strong>Faixa de 5 GHz:</strong> permite velocidades maiores e geralmente apresenta menos congestionamento, mas possui menor alcance em comparação com 2,4 GHz.</li>
+                <li><strong>Faixa de 6 GHz:</strong> utilizada pelas tecnologias Wi-Fi mais recentes, oferece mais canais disponíveis e pode reduzir interferências em ambientes compatíveis.</li>
+                <li><strong>Cabos de rede:</strong> são utilizados para conectar pontos de acesso aos switches e roteadores, mesmo que a comunicação com os dispositivos finais seja sem fio.</li>
+            </ul>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Conectores e equipamentos</h3>
+            <ul>
+                <li><strong>Antenas:</strong> transmitem e recebem os sinais de radiofrequência.</li>
+                <li><strong>Conectores SMA e RP-SMA:</strong> utilizados em determinados equipamentos para conectar antenas externas.</li>
+                <li><strong>RJ45:</strong> utilizado para conectar pontos de acesso à rede cabeada.</li>
+                <li><strong>Ponto de acesso (Access Point):</strong> equipamento responsável por permitir que dispositivos sem fio se conectem à rede.</li>
+                <li><strong>Roteador:</strong> encaminha os dados entre diferentes redes e pode também oferecer conexão Wi-Fi.</li>
+                <li><strong>Switch:</strong> conecta os pontos de acesso e outros equipamentos à infraestrutura cabeada.</li>
+            </ul>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Topologias suportadas</h3>
+            <ul>
+                <li><strong>Infraestrutura:</strong> os dispositivos se comunicam por meio de um ponto de acesso central. É a forma mais comum de utilização do Wi-Fi.</li>
+                <li><strong>Ad Hoc:</strong> os dispositivos se comunicam diretamente entre si, sem depender de um ponto de acesso tradicional.</li>
+                <li><strong>Mesh (Malha):</strong> vários pontos de acesso trabalham interligados para ampliar a cobertura da rede.</li>
+                <li><strong>Estrela:</strong> os dispositivos se conectam a um ponto de acesso central, que organiza a comunicação.</li>
+                <li><strong>Árvore:</strong> vários pontos de acesso são distribuídos em diferentes níveis, ampliando a cobertura de uma instalação.</li>
+            </ul>
+            <br>
+        </div>
+        <br><br>
+
+        <!-- INTERFACE ELÉTRICA -->
+        <div class="bloco01">
+            <h2>Interface Elétrica e Transmissão de Sinais</h2>
+            <p class="paragrafo_recuo">O Wi-Fi utiliza sinais de radiofrequência para transmitir informações pelo ar. Essa comunicação depende de antenas, canais de frequência e técnicas de modulação que permitem transportar os dados entre os dispositivos.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Sinalização e níveis</h3>
+            <ul>
+                <li><strong>Radiofrequência (RF):</strong> ondas eletromagnéticas utilizadas para transmitir e receber informações sem a necessidade de cabos.</li>
+                <li><strong>OFDM:</strong> técnica que divide a transmissão em várias subportadoras, permitindo transportar dados com maior eficiência.</li>
+                <li><strong>OFDMA:</strong> evolução utilizada no Wi-Fi 6, que permite dividir os recursos do canal entre diferentes dispositivos.</li>
+                <li><strong>QAM:</strong> técnica de modulação que representa informações por meio de alterações na amplitude e na fase do sinal.</li>
+                <li><strong>MIMO:</strong> tecnologia que utiliza múltiplas antenas para melhorar a velocidade e a capacidade de comunicação.</li>
+            </ul>
+            <p class="paragrafo_recuo">Essas técnicas permitem que diferentes gerações do Wi-Fi ofereçam velocidades e capacidades variadas.</p>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Alimentação pelo barramento</h3>
+            <p class="paragrafo_recuo">O Wi-Fi não transmite energia elétrica pelo ar junto com os dados. Os equipamentos precisam receber alimentação por uma fonte elétrica ou por uma conexão cabeada compatível.</p>
+            <ul>
+                <li><strong>Fonte de alimentação:</strong> utilizada para fornecer energia diretamente ao roteador ou ponto de acesso.</li>
+                <li><strong>PoE (Power over Ethernet):</strong> permite alimentar pontos de acesso por meio do próprio cabo Ethernet, transmitindo energia e dados pela mesma conexão.</li>
+                <li><strong>Alimentação independente:</strong> alguns equipamentos utilizam fontes ou circuitos elétricos separados da conexão de rede.</li>
+            </ul>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Isolação e proteção contra ruídos</h3>
+            <p class="paragrafo_recuo">A comunicação sem fio está sujeita a interferências que podem prejudicar a transmissão dos dados. Por isso, são utilizadas medidas para melhorar a estabilidade e a segurança da rede.</p>
+            <ul>
+                <li><strong>Seleção de canais:</strong> permite escolher frequências com menor interferência de outros equipamentos.</li>
+                <li><strong>Posicionamento das antenas:</strong> ajuda a melhorar a cobertura e a qualidade do sinal.</li>
+                <li><strong>Blindagem dos equipamentos:</strong> reduz a influência de interferências eletromagnéticas nos circuitos eletrônicos.</li>
+                <li><strong>Aterramento:</strong> contribui para a proteção elétrica dos equipamentos.</li>
+                <li><strong>Segurança WPA2 e WPA3:</strong> mecanismos de proteção que utilizam autenticação e criptografia para dificultar acessos não autorizados.</li>
+            </ul>
+            <br>
+        </div>
+        <br><br>
+
+        <!-- MAC -->
+        <div class="bloco01">
+            <h2>Protocolo de Enlace e Acesso ao Meio (MAC)</h2>
+            <p class="paragrafo_recuo">Esta seção apresenta as regras utilizadas pelo Wi-Fi para organizar a comunicação entre os dispositivos conectados à rede e controlar o acesso ao canal de transmissão.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Método de acesso ao meio</h3>
+            <ul>
+                <li><strong>CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance):</strong> método utilizado pelo Wi-Fi para evitar colisões. Antes de transmitir, o dispositivo verifica se o canal está livre. Caso esteja ocupado, aguarda um intervalo de tempo antes de tentar novamente.</li>
+                <li><strong>RTS/CTS (Request to Send / Clear to Send):</strong> mecanismo opcional que permite organizar a transmissão entre dispositivos, reduzindo problemas de colisão em determinadas situações.</li>
+                <li><strong>Mestre/Escravo (Master/Slave):</strong> o Wi-Fi convencional não utiliza esse modelo como método principal de acesso ao meio. No modo infraestrutura, o ponto de acesso coordena a conexão dos dispositivos, mas o acesso ao canal é organizado pelo mecanismo CSMA/CA.</li>
+            </ul>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura do quadro/mensagem</h3>
+            <p class="paragrafo_recuo">O Wi-Fi organiza as informações em estruturas chamadas quadros (<em>frames</em>). Eles possuem campos responsáveis por identificar os dispositivos, controlar a transmissão e transportar os dados.</p>
+
+            <div>
+                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Tamanho</th>
+                            <th>Função</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Frame Control</td><td>2 bytes</td><td>Identifica o tipo de quadro e suas características.</td></tr>
+                        <tr><td>Duration</td><td>2 bytes</td><td>Informa o tempo reservado para a transmissão.</td></tr>
+                        <tr><td>Address 1</td><td>6 bytes</td><td>Identifica o endereço do receptor.</td></tr>
+                        <tr><td>Address 2</td><td>6 bytes</td><td>Identifica o endereço do transmissor.</td></tr>
+                        <tr><td>Address 3</td><td>6 bytes</td><td>Identifica outro endereço envolvido na comunicação, conforme o tipo de quadro.</td></tr>
+                        <tr><td>Sequence Control</td><td>2 bytes</td><td>Organiza a sequência dos quadros e fragmentos.</td></tr>
+                        <tr><td>Address 4</td><td>0 ou 6 bytes</td><td>Utilizado em determinadas formas de comunicação entre pontos de acesso.</td></tr>
+                        <tr><td>Frame Body</td><td>Variável</td><td>Transporta os dados ou informações de controle.</td></tr>
+                        <tr><td>FCS</td><td>4 bytes</td><td>Verifica possíveis erros na transmissão por meio de um código de verificação.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <br>
+
+            <p class="paragrafo_recuo">A estrutura pode apresentar campos adicionais ou opcionais, dependendo do tipo de quadro e dos recursos utilizados pelo equipamento.</p>
+        </div>
+        <br><br>
+
+        <!-- DESEMPENHO -->
+        <div class="bloco01">
+            <h2>Parâmetros Operacionais e Desempenho</h2>
+            <p class="paragrafo_recuo">Esta seção apresenta o desempenho do Wi-Fi, considerando sua velocidade de transmissão, alcance, tempo de resposta e aplicação na automação industrial.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Taxa de transmissão (Baud Rate / Bandwidth)</h3>
+            <p class="paragrafo_recuo">A velocidade de transmissão do Wi-Fi depende do padrão utilizado, da frequência, da largura do canal e da quantidade de antenas. Os valores abaixo representam taxas máximas teóricas de referência, que podem variar conforme a configuração.</p>
+
+            <div>
+                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                    <thead>
+                        <tr>
+                            <th>Padrão</th>
+                            <th>Geração</th>
+                            <th>Frequência</th>
+                            <th>Velocidade máxima teórica</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>IEEE 802.11b</td><td>Antigo</td><td>2,4 GHz</td><td>11 Mbps</td></tr>
+                        <tr><td>IEEE 802.11g</td><td>Antigo</td><td>2,4 GHz</td><td>54 Mbps</td></tr>
+                        <tr><td>IEEE 802.11n</td><td>Wi-Fi 4</td><td>2,4 e 5 GHz</td><td>600 Mbps</td></tr>
+                        <tr><td>IEEE 802.11ac</td><td>Wi-Fi 5</td><td>5 GHz</td><td>6,9 Gbps</td></tr>
+                        <tr><td>IEEE 802.11ax</td><td>Wi-Fi 6</td><td>2,4 e 5 GHz</td><td>9,6 Gbps</td></tr>
+                        <tr><td>IEEE 802.11be</td><td>Wi-Fi 7</td><td>2,4, 5 e 6 GHz</td><td>46 Gbps</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Distância máxima</h3>
+            <p class="paragrafo_recuo">O alcance do Wi-Fi não possui uma distância máxima única, pois depende da potência de transmissão, das antenas, da frequência utilizada e dos obstáculos existentes no ambiente.</p>
+            <ul>
+                <li><strong>2,4 GHz:</strong> geralmente oferece maior alcance e melhor capacidade de atravessar obstáculos.</li>
+                <li><strong>5 GHz:</strong> oferece maior disponibilidade de canais e velocidades elevadas, mas tende a apresentar menor alcance.</li>
+                <li><strong>6 GHz:</strong> disponibiliza mais espaço para transmissão, porém possui alcance mais limitado em determinadas condições.</li>
+            </ul>
+            <p class="paragrafo_recuo">Paredes, estruturas metálicas, máquinas e outros equipamentos podem reduzir a intensidade do sinal e prejudicar a comunicação.</p>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Determinismo e tempo de ciclo</h3>
+            <p class="paragrafo_recuo">O Wi-Fi convencional é considerado uma tecnologia não determinística para aplicações que exigem tempo de resposta rigorosamente previsível.</p>
+            <p class="paragrafo_recuo">Isso acontece porque a transmissão utiliza o mecanismo CSMA/CA, no qual os dispositivos precisam aguardar a disponibilidade do canal. Interferências, congestionamentos e quantidade de equipamentos conectados podem aumentar o tempo de resposta.</p>
+            <p class="paragrafo_recuo">Na indústria, o Wi-Fi pode ser utilizado para monitoramento, comunicação com dispositivos móveis e transmissão de informações que não exigem sincronização extremamente precisa. Para aplicações de controle com requisitos rigorosos de tempo real, é necessário avaliar tecnologias e soluções específicas.</p>
+            <br>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Nível na pirâmide da automação</h3>
+            <p class="paragrafo_recuo">O Wi-Fi pode atuar em diferentes níveis da pirâmide da automação, principalmente na comunicação entre dispositivos móveis, sistemas de supervisão e redes de integração.</p>
+            <ul>
+                <li><strong>Nível 0 – Sensores e atuadores:</strong> pode conectar sensores e dispositivos sem fio compatíveis.</li>
+                <li><strong>Nível 1 – Controle:</strong> permite a comunicação com determinados controladores e equipamentos industriais.</li>
+                <li><strong>Nível 2 – Supervisão:</strong> possibilita a conexão de computadores e dispositivos móveis aos sistemas supervisórios (SCADA).</li>
+                <li><strong>Nível 3 – Gestão da produção:</strong> permite o acesso a informações de produção e sistemas MES.</li>
+                <li><strong>Nível 4 – Gestão empresarial:</strong> pode conectar dispositivos e sistemas aos serviços de rede corporativa e plataformas em nuvem.</li>
+            </ul>
+            <p class="paragrafo_recuo">O Wi-Fi é especialmente útil quando existe necessidade de mobilidade e flexibilidade na comunicação, mas sua aplicação deve considerar as interferências e os requisitos de confiabilidade do ambiente industrial.</p>
+        </div>
+    </main>
+
+    <footer><br><br><br>
+        <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
+    </footer>
+</body>
+
+</html>

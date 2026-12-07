@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Rede Ethernet</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Introdução</a>
+
+            <div class="dropdown">
+                <a class="dropbtn">Redes Corporativas</a>
+                <div class="dropdown-conteudo">
+                    <a href="rede_ethernet.html">Rede Ethernet</a>
+                    <a href="rede_wifi.html">Rede Wifi</a>
+                    <a href="fibra_optica.html">Fibra Óptica</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a class="dropbtn">Redes Industriais</a>
+                <div class="dropdown-conteudo">
+                    <a href="profinet_ethernetip_modbusrtu.html">Profinet, EtherNet/IP e Modbus RTU</a>
+                    <a href="profibus_hart.html">Profibus DP/PA e HART</a>
+                    <a href="fieldbus_asi_iolink.html">Foundation Fieldbus, AS-i e IO-Link</a>
+                    <a href="devicenet_ethercat_modbustcp.html">DeviceNet, EtherCAT e Modbus TCP</a>
+                    <a href="canopen_mqtt_opcua.html">CANopen, MQTT e OPC UA</a>
+                    <a href="cclink.html">CC-Link</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2.1 INTRODUÇÃO -->
+        <div class="bloco01">
+            <h1>REDE ETHERNET (IEEE 802.3)</h1>
+
+            <h2>Introdução</h2>
+            <p class="paragrafo_recuo">A Ethernet é uma das tecnologias de comunicação mais utilizadas em redes locais, permitindo a troca de informações entre computadores, servidores, switches, CLPs e outros dispositivos. Seu funcionamento é baseado no padrão IEEE 802.3, que estabelece as regras para a transmissão de dados por meio de cabos e fibras ópticas.</p>
+            <p class="paragrafo_recuo">Na automação industrial, a Ethernet é importante para conectar equipamentos, transmitir informações dos processos e permitir a comunicação entre sistemas de controle e supervisão. Sua alta velocidade, facilidade de expansão e compatibilidade com diferentes dispositivos fazem dela uma tecnologia essencial para as redes modernas.</p>
+        </div>
+        <br><br>
+
+        <!-- 2.2 ESTRUTURA FÍSICA -->
+        <div class="bloco01">
+            <h2>Estrutura Física e Cabeamento</h2>
+            <p class="paragrafo_recuo">A estrutura física da Ethernet é formada pelos meios de transmissão, conectores e topologias responsáveis por estabelecer a comunicação entre os dispositivos da rede.</p>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Meios de transmissão</h3>
+            <ul>
+                <li><strong>Par trançado UTP:</strong> cabo formado por pares de fios de cobre trançados, sem blindagem metálica. É bastante utilizado em redes domésticas e comerciais.</li>
+                <li><strong>Par trançado STP:</strong> possui blindagem metálica que ajuda a reduzir interferências eletromagnéticas, sendo útil em ambientes industriais.</li>
+                <li><strong>Cabo coaxial:</strong> possui um condutor central, isolamento e blindagem. Foi utilizado em versões antigas da Ethernet, mas atualmente é pouco comum.</li>
+                <li><strong>Fibra óptica multimodo:</strong> transmite informações por pulsos de luz e é utilizada em distâncias menores, principalmente dentro de edifícios e instalações.</li>
+                <li><strong>Fibra óptica monomodo:</strong> permite a transmissão de dados por distâncias maiores, sendo utilizada em conexões de longa distância.</li>
+                <li><strong>Comunicação sem fio por RF:</strong> utiliza ondas de rádio para transmitir informações. O Wi-Fi pode transportar dados de uma rede Ethernet, embora seja uma tecnologia definida por outro padrão, o IEEE 802.11.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Conectores padronizados</h3>
+            <ul>
+                <li><strong>RJ45:</strong> utilizado para conectar cabos de rede a computadores, switches e CLPs.</li>
+                <li><strong>M12:</strong> conector circular resistente, bastante utilizado em ambientes industriais, principalmente em equipamentos sujeitos a vibrações e poeira.</li>
+                <li><strong>D-Sub 9 pinos:</strong> utilizado principalmente em comunicações seriais industriais, não sendo um conector Ethernet convencional.</li>
+                <li><strong>LC e SC:</strong> conectores utilizados em cabos de fibra óptica.</li>
+                <li><strong>Bornes de rosca:</strong> utilizados para realizar conexões elétricas em painéis e equipamentos industriais.</li>
+                <li><strong>Conectores pré-moldados:</strong> possuem proteção externa moldada, oferecendo maior resistência contra umidade, poeira e danos mecânicos.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Topologias de rede</h3>
+            <ul>
+                <li><strong>Barramento:</strong> todos os dispositivos compartilham uma mesma linha de comunicação.</li>
+                <li><strong>Estrela:</strong> os equipamentos são conectados a um ponto central, geralmente um switch. É uma das topologias mais utilizadas na Ethernet.</li>
+                <li><strong>Anel:</strong> os dispositivos são conectados formando um circuito fechado, permitindo a circulação das informações.</li>
+                <li><strong>Árvore:</strong> os equipamentos são organizados em ramificações, partindo de um ponto principal que se divide em outras conexões.</li>
+                <li><strong>Mesh (Malha):</strong> os dispositivos possuem múltiplas conexões entre si, permitindo caminhos alternativos para a transmissão de dados.</li>
+            </ul>
+            <br>
+        </div>
+        <br><br>
+
+        <!-- 2.3 INTERFACE ELÉTRICA -->
+        <div class="bloco01">
+            <h2>Interface Elétrica e Transmissão de Sinais</h2>
+            <p class="paragrafo_recuo">A interface elétrica define como os sinais são transmitidos entre os equipamentos, como a energia pode ser fornecida e quais medidas são utilizadas para evitar interferências durante a comunicação.</p>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Sinalização e níveis elétricos</h3>
+            <p class="paragrafo_recuo">A Ethernet utiliza sinais elétricos para transmitir informações pelos cabos de cobre e pulsos de luz quando utiliza fibra óptica.</p>
+            <ul>
+                <li><strong>Sinal diferencial:</strong> utiliza dois condutores para transmitir sinais elétricos, ajudando a reduzir interferências externas.</li>
+                <li><strong>Manchester II:</strong> método de codificação utilizado em versões antigas da Ethernet, como a 10 Mbps.</li>
+                <li><strong>NRZ:</strong> método de codificação em que os níveis do sinal representam os bits transmitidos.</li>
+                <li><strong>Pulsos de luz:</strong> utilizados na fibra óptica para transportar informações por meio de sinais luminosos.</li>
+                <li><strong>RS485:</strong> interface elétrica diferencial muito utilizada em redes industriais, mas não faz parte da sinalização Ethernet convencional.</li>
+                <li><strong>4–20 mA:</strong> padrão de transmissão de sinais analógicos utilizado em sensores e instrumentos industriais, não sendo um método Ethernet.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Alimentação pelo barramento</h3>
+            <p class="paragrafo_recuo">A Ethernet pode transmitir energia elétrica pelo mesmo cabo utilizado para enviar dados, dependendo dos equipamentos e padrões empregados.</p>
+            <ul>
+                <li><strong>PoE (Power over Ethernet):</strong> permite transmitir energia e dados pelo mesmo cabo de rede, alimentando equipamentos compatíveis, como câmeras e pontos de acesso.</li>
+                <li><strong>Alimentação separada:</strong> os dados são transmitidos pelo cabo Ethernet, enquanto a energia é fornecida por uma fonte independente.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Isolação e proteção contra ruídos</h3>
+            <p class="paragrafo_recuo">Em ambientes industriais, é importante proteger a comunicação contra interferências eletromagnéticas e diferenças de potencial elétrico.</p>
+            <ul>
+                <li><strong>Blindagem:</strong> utiliza materiais metálicos para reduzir a entrada de interferências nos cabos.</li>
+                <li><strong>Aterramento:</strong> ajuda a controlar correntes elétricas indesejadas e contribui para a segurança da instalação.</li>
+                <li><strong>Isolamento galvânico:</strong> impede a ligação elétrica direta entre dois circuitos, ajudando a protegê-los contra diferenças de potencial.</li>
+                <li><strong>Proteção EMI:</strong> reduz os efeitos das interferências eletromagnéticas provocadas por motores, inversores e outros equipamentos.</li>
+                <li><strong>Segurança intrínseca (Ex i):</strong> limita a energia elétrica disponível em circuitos instalados em áreas com risco de explosão. O conceito FISCO é aplicado especificamente a sistemas Fieldbus.</li>
+            </ul>
+            <br>
+        </div>
+        <br><br>
+
+        <!-- 2.4 MAC -->
+        <div class="bloco01">
+            <h2>Protocolo de Enlace e Acesso ao Meio (MAC)</h2>
+            <p class="paragrafo_recuo">Esta seção apresenta as regras utilizadas pela rede para controlar a comunicação entre os dispositivos e organizar as informações transmitidas.</p>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Método de acesso</h3>
+            <ul>
+                <li><strong>CSMA/CD:</strong> método utilizado nas versões antigas da Ethernet, principalmente em redes compartilhadas e Half-Duplex. O dispositivo verifica se o meio está livre antes de transmitir e identifica possíveis colisões.</li>
+                <li><strong>Mestre-Escravo:</strong> método em que um dispositivo principal controla a comunicação com os demais. É utilizado em alguns protocolos industriais, mas não é o método nativo de acesso da Ethernet.</li>
+                <li><strong>Full-Duplex:</strong> permite que os dispositivos enviem e recebam informações simultaneamente, sem colisões. É o modo utilizado na maioria das redes Ethernet modernas com switches.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Estrutura do quadro Ethernet</h3>
+            <p class="paragrafo_recuo">A comunicação Ethernet organiza as informações em estruturas chamadas quadros (<em>frames</em>). Cada quadro possui campos específicos que identificam os dispositivos envolvidos, transportam os dados e permitem verificar possíveis erros.</p>
+
+            <div>
+                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                    <thead>
+                        <tr>
+                            <th>Campo</th>
+                            <th>Tamanho</th>
+                            <th>Função</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Preâmbulo</td><td>7 bytes</td><td>Sincroniza os dispositivos antes da transmissão.</td></tr>
+                        <tr><td>SFD</td><td>1 byte</td><td>Indica o início do quadro.</td></tr>
+                        <tr><td>MAC de destino</td><td>6 bytes</td><td>Identifica o equipamento que receberá os dados.</td></tr>
+                        <tr><td>MAC de origem</td><td>6 bytes</td><td>Identifica o equipamento que enviou os dados.</td></tr>
+                        <tr><td>Tipo/Comprimento</td><td>2 bytes</td><td>Identifica o protocolo ou o tamanho dos dados.</td></tr>
+                        <tr><td>Payload (Dados)</td><td>46 a 1500 bytes</td><td>Transporta as informações da comunicação.</td></tr>
+                        <tr><td>FCS</td><td>4 bytes</td><td>Verifica possíveis erros por meio do CRC.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <br>
+
+            <p class="paragrafo_recuo">O preâmbulo e o SFD são utilizados para preparar e sincronizar a comunicação. Já o FCS realiza a verificação de erros, ajudando a identificar quadros que foram recebidos com problemas.</p>
+        </div>
+        <br><br>
+
+        <!-- 2.5 DESEMPENHO -->
+        <div class="bloco01">
+            <h2>Parâmetros Operacionais e Desempenho</h2>
+            <p class="paragrafo_recuo">Esta seção apresenta o desempenho da rede Ethernet, considerando sua velocidade de transmissão, alcance, tempo de resposta e aplicação dentro da automação industrial.</p>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Taxa de transmissão</h3>
+            <p class="paragrafo_recuo">A taxa de transmissão representa a quantidade de informações que uma rede consegue transmitir por segundo. Na Ethernet, ela é normalmente expressa em bits por segundo (bps).</p>
+            <ul>
+                <li><strong>10 Mbps:</strong> Ethernet original, com transmissão de até 10 megabits por segundo.</li>
+                <li><strong>100 Mbps:</strong> Fast Ethernet, com velocidade de até 100 megabits por segundo.</li>
+                <li><strong>1 Gbps:</strong> Gigabit Ethernet, com velocidade de até 1 gigabit por segundo.</li>
+                <li><strong>10 Gbps:</strong> Ethernet de alta velocidade, utilizada em redes que exigem grande capacidade de transmissão.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Distância máxima</h3>
+            <p class="paragrafo_recuo">A distância depende do meio de transmissão e do padrão Ethernet utilizado.</p>
+            <ul>
+                <li><strong>Par trançado:</strong> geralmente possui alcance de até 100 metros por segmento.</li>
+                <li><strong>Fibra multimodo:</strong> pode alcançar centenas de metros, dependendo do padrão e do equipamento.</li>
+                <li><strong>Fibra monomodo:</strong> permite conexões de vários quilômetros, dependendo dos equipamentos utilizados.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Determinismo e tempo de ciclo</h3>
+            <p class="paragrafo_recuo">O determinismo está relacionado à capacidade de uma rede transmitir informações dentro de um intervalo de tempo previsível.</p>
+            <ul>
+                <li><strong>Ethernet convencional:</strong> não garante, por si só, um tempo de resposta rigorosamente previsível para aplicações de tempo real.</li>
+                <li><strong>Ethernet industrial:</strong> tecnologias como PROFINET IRT e EtherCAT oferecem mecanismos específicos para melhorar a precisão temporal e permitir comunicação determinística.</li>
+            </ul>
+            <br>
+
+            <br>
+
+            <hr>
+
+            <br>
+
+            <h3>Nível na pirâmide da automação</h3>
+            <p class="paragrafo_recuo">A Ethernet pode ser utilizada em diferentes níveis da pirâmide da automação, conectando equipamentos e sistemas responsáveis pelo controle e gerenciamento dos processos.</p>
+            <ul>
+                <li><strong>Nível 0 – Sensores e atuadores:</strong> coleta informações do processo e executa ações físicas.</li>
+                <li><strong>Nível 1 – Controle:</strong> comunicação com CLPs e controladores responsáveis pela automação.</li>
+                <li><strong>Nível 2 – Supervisão:</strong> conexão com sistemas supervisórios (SCADA), utilizados para monitorar e controlar processos.</li>
+                <li><strong>Nível 3 – Gestão da produção:</strong> integração com sistemas MES, responsáveis pelo acompanhamento da produção.</li>
+                <li><strong>Nível 4 – Gestão empresarial:</strong> comunicação com sistemas ERP, utilizados no gerenciamento geral da empresa.</li>
+            </ul>
+            <br>
+        </div>
+        <br><br>
+
+        <!-- 2.6 CONCLUSÃO -->
+        <div class="bloco01">
+            <h2>Conclusão</h2>
+            <p class="paragrafo_recuo">A Ethernet é uma tecnologia fundamental para a comunicação de dados em redes locais e ambientes industriais. Sua capacidade de conectar diferentes equipamentos, oferecer altas velocidades de transmissão e permitir a integração entre sistemas contribui para o funcionamento eficiente dos processos automatizados.</p>
+            <p class="paragrafo_recuo">Além disso, sua utilização em conjunto com fibras ópticas, switches industriais e protocolos específicos permite desenvolver redes mais rápidas, organizadas e confiáveis, acompanhando as necessidades da automação moderna e da Indústria 4.0.</p>
+        </div>
+        <br><br>
+
+        <!-- REFERÊNCIAS -->
+        <div class="bloco01">
+            <h2>Referências</h2>
+            <ul>
+                <li>IEEE. <em>IEEE 802.3 – Ethernet Standard</em>. Disponível em: <a href="https://standards.ieee.org/ieee/802.3/10422/" target="_blank">https://standards.ieee.org/ieee/802.3/10422/</a></li>
+                <li>CISCO. <em>Networking and Ethernet Technologies</em>. Disponível em: <a href="https://www.cisco.com/" target="_blank">https://www.cisco.com/</a></li>
+                <li>PROFIBUS &amp; PROFINET International. Disponível em: <a href="https://www.profibus.com/" target="_blank">https://www.profibus.com/</a></li>
+                <li>ETHERCAT TECHNOLOGY GROUP. Disponível em: <a href="https://www.ethercat.org/" target="_blank">https://www.ethercat.org/</a></li>
+            </ul>
+            <br>
+        </div>
+    </main>
+
+    <footer><br><br><br>
+        <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
+    </footer>
+</body>
+
+</html>
