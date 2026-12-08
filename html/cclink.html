@@ -37,9 +37,139 @@
     </header>
 
     <main>
+        <!-- TÍTULO E ÍNDICE -->
         <div class="bloco01">
-            <h1>CC-LINK</h1>
-            <p class="paragrafo_recuo">Conteúdo em construção.</p>
+            <h1>CC-LINK (CONTROL &amp; COMMUNICATION LINK)</h1>
+            <p class="paragrafo_recuo">Clique em uma seção para ir direto até ela:</p>
+            <ul>
+                <li><a href="#introducao">Introdução</a></li>
+                <li><a href="#estrutura-fisica">Estrutura Física e Cabeamento</a></li>
+                <li><a href="#interface-eletrica">Interface Elétrica e Transmissão de Sinais</a></li>
+                <li><a href="#protocolo-enlace">Protocolo de Enlace e Acesso ao Meio (MAC)</a></li>
+                <li><a href="#parametros-operacionais">Parâmetros Operacionais e Desempenho</a></li>
+            </ul>
+        </div>
+        <br>
+
+        <!-- ===================== CC-LINK ===================== -->
+        <div class="bloco01">
+            <h2 id="cclink">CC-Link</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3 id="introducao">Introdução</h3>
+            <p class="paragrafo_recuo">O CC-Link (Control &amp; Communication Link) é uma rede de comunicação industrial desenvolvida para conectar controladores, módulos de entrada e saída, sensores, atuadores e outros dispositivos utilizados em sistemas de automação.</p>
+            <p class="paragrafo_recuo">A tecnologia foi desenvolvida originalmente pela Mitsubishi Electric e posteriormente passou a ser mantida pela CC-Link Partner Association (CLPA), organização responsável pela evolução e padronização da tecnologia.</p>
+            <p class="paragrafo_recuo">O CC-Link é utilizado principalmente em linhas de produção, máquinas industriais, sistemas de montagem, equipamentos de transporte e processos automatizados que necessitam de comunicação rápida e organizada entre diferentes dispositivos.</p>
+            <p class="paragrafo_recuo">Existem diferentes versões da tecnologia, incluindo o CC-Link tradicional, baseado em comunicação serial RS-485, e as versões CC-Link IE, que utilizam Ethernet industrial e oferecem velocidades superiores.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3 id="estrutura-fisica">Estrutura Física e Cabeamento</h3>
+
+            <br>
+            <h4>Meio de Transmissão</h4>
+            <p class="paragrafo_recuo">Na versão tradicional do CC-Link, o meio de transmissão é um cabo industrial de par trançado com três condutores, sendo normalmente utilizado um cabo específico com blindagem.</p>
+            <p class="paragrafo_recuo">Esse cabo permite a comunicação entre os dispositivos por meio de sinais diferenciais compatíveis com o padrão RS-485.</p>
+            <p class="paragrafo_recuo">Nas versões CC-Link IE, a comunicação utiliza infraestrutura Ethernet industrial, podendo empregar cabos de par trançado blindados de categoria 5e ou superior e fibra óptica, conforme a versão e a aplicação.</p>
+
+            <br>
+            <h4>Conectores Padronizados</h4>
+            <p class="paragrafo_recuo">Na versão tradicional, são utilizados bornes industriais e conectores específicos para conexão dos condutores do barramento, respeitando as características elétricas do RS-485.</p>
+            <p class="paragrafo_recuo">Nas versões CC-Link IE, são utilizados conectores Ethernet industriais, principalmente RJ45 e M12, além de conectores ópticos LC e SC quando existe utilização de fibra óptica.</p>
+
+            <br>
+            <h4>Topologias Suportadas</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional utiliza principalmente a topologia de barramento linear, na qual os equipamentos são conectados ao mesmo cabo de comunicação.</p>
+            <p class="paragrafo_recuo">Já as versões CC-Link IE permitem diferentes configurações, incluindo estrela, linha e anel, dependendo da tecnologia utilizada.</p>
+            <p class="paragrafo_recuo">A topologia em anel é especialmente interessante para aplicações que necessitam de maior disponibilidade da comunicação e mecanismos de redundância.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3 id="interface-eletrica">Interface Elétrica e Transmissão de Sinais</h3>
+
+            <br>
+            <h4>Sinalização e Níveis</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional utiliza transmissão diferencial baseada no padrão RS-485, permitindo que os dispositivos transmitam informações digitais por meio de dois condutores de comunicação.</p>
+            <p class="paragrafo_recuo">Esse tipo de sinalização apresenta boa imunidade às interferências eletromagnéticas, sendo adequado para instalações industriais.</p>
+            <p class="paragrafo_recuo">A codificação utilizada na transmissão é NRZI (Non-Return-to-Zero Inverted), que permite representar os dados digitais por meio de alterações no estado do sinal.</p>
+            <p class="paragrafo_recuo">Nas versões CC-Link IE, são utilizados os padrões de sinalização Ethernet, com transmissão elétrica diferencial ou óptica, conforme o meio físico selecionado.</p>
+
+            <br>
+            <h4>Alimentação pelo Barramento</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional não utiliza o cabo de comunicação como fonte obrigatória de alimentação dos dispositivos.</p>
+            <p class="paragrafo_recuo">Normalmente, os equipamentos recebem energia por fontes externas, frequentemente utilizando 24 V em corrente contínua para alimentar os módulos e dispositivos industriais.</p>
+            <p class="paragrafo_recuo">Nas versões Ethernet, a alimentação também costuma ser separada da comunicação, embora equipamentos compatíveis possam utilizar tecnologias como PoE.</p>
+
+            <br>
+            <h4>Isolação e Proteção contra Ruídos</h4>
+            <p class="paragrafo_recuo">A versão tradicional utiliza cabos blindados para reduzir os efeitos das interferências eletromagnéticas presentes em ambientes industriais.</p>
+            <p class="paragrafo_recuo">É necessário realizar corretamente a instalação da blindagem, o aterramento e a utilização dos resistores de terminação nas extremidades do barramento.</p>
+            <p class="paragrafo_recuo">Nas versões que utilizam fibra óptica, existe isolamento elétrico entre os dispositivos conectados, além de maior imunidade às interferências eletromagnéticas.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3 id="protocolo-enlace">Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+
+            <br>
+            <h4>Método de Acesso ao Meio</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional utiliza um sistema de comunicação denominado Broadcast Polling.</p>
+            <p class="paragrafo_recuo">Nesse método, a estação mestre realiza a coordenação da comunicação, enviando informações e organizando a participação das estações conectadas à rede.</p>
+            <p class="paragrafo_recuo">Os dispositivos escravos recebem as informações transmitidas e enviam suas respostas de acordo com a organização estabelecida pelo mestre.</p>
+            <p class="paragrafo_recuo">Esse mecanismo permite controlar o acesso ao meio de maneira ordenada, evitando disputas simultâneas pela transmissão e possibilitando a atualização periódica dos dados de entrada e saída.</p>
+            <p class="paragrafo_recuo">Nas versões mais modernas, como CC-Link IE, são utilizados mecanismos de comunicação Ethernet industrial, com gerenciamento de tráfego e recursos de sincronização conforme a versão.</p>
+
+            <br>
+            <h4>Estrutura do Quadro/Mensagem</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional utiliza uma estrutura de comunicação baseada no formato HDLC (High-Level Data Link Control).</p>
+            <p class="paragrafo_recuo">As mensagens possuem informações de controle, identificação das estações, dados transmitidos e mecanismos de verificação de erros.</p>
+            <p class="paragrafo_recuo">O protocolo utiliza CRC para verificar a integridade das informações recebidas, permitindo identificar erros provocados por interferências ou problemas na transmissão.</p>
+            <p class="paragrafo_recuo">Também possui áreas de dados específicas para informações de entrada e saída remotas, permitindo que os controladores compartilhem estados de sensores, comandos de atuadores e valores de registradores.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3 id="parametros-operacionais">Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de Transmissão</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional suporta diferentes velocidades de comunicação:</p>
+            <ul>
+                <li>156 kbit/s.</li>
+                <li>625 kbit/s.</li>
+                <li>2,5 Mbit/s.</li>
+                <li>5 Mbit/s.</li>
+                <li>10 Mbit/s.</li>
+            </ul>
+            <p class="paragrafo_recuo">Nas versões CC-Link IE, a velocidade pode alcançar 100 Mbit/s ou 1 Gbit/s, dependendo da tecnologia utilizada.</p>
+
+            <br>
+            <h4>Distância Máxima</h4>
+            <p class="paragrafo_recuo">A distância máxima do CC-Link tradicional depende da velocidade de transmissão:</p>
+            <ul>
+                <li>1.200 metros a 156 kbit/s.</li>
+                <li>900 metros a 625 kbit/s.</li>
+                <li>400 metros a 2,5 Mbit/s.</li>
+                <li>160 metros a 5 Mbit/s.</li>
+                <li>100 metros a 10 Mbit/s.</li>
+            </ul>
+            <p class="paragrafo_recuo">Nas versões CC-Link IE que utilizam Ethernet sobre par trançado, a distância padrão entre dois dispositivos é de até 100 metros por enlace.</p>
+            <p class="paragrafo_recuo">Com fibra óptica, é possível alcançar distâncias maiores, conforme o tipo de fibra e os equipamentos utilizados.</p>
+
+            <br>
+            <h4>Determinismo e Tempo de Ciclo</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional apresenta comportamento determinístico, pois utiliza comunicação cíclica coordenada por uma estação mestre.</p>
+            <p class="paragrafo_recuo">Isso permite estabelecer tempos previsíveis para atualização das informações dos dispositivos conectados.</p>
+            <p class="paragrafo_recuo">Nas versões CC-Link IE, também existem mecanismos de comunicação determinística e sincronização, permitindo aplicações de controle de movimento e processos industriais que exigem maior precisão.</p>
+
+            <br>
+            <h4>Nível na Pirâmide da Automação</h4>
+            <p class="paragrafo_recuo">O CC-Link tradicional atua principalmente nos níveis de campo e controle, conectando módulos de entrada e saída, sensores, atuadores e controladores.</p>
+            <p class="paragrafo_recuo">As versões CC-Link IE ampliam essa aplicação, permitindo integrar sistemas de controle, equipamentos de campo e outras partes da infraestrutura de automação industrial.</p>
         </div>
     </main>
 

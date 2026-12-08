@@ -37,9 +37,363 @@
     </header>
 
     <main>
+        <!-- TÍTULO E ÍNDICE -->
         <div class="bloco01">
-            <h1>CANOPEN, MQTT E OPC UA</h1>
-            <p class="paragrafo_recuo">Conteúdo em construção.</p>
+            <h1>CANopen, MQTT E OPC UA</h1>
+            <p class="paragrafo_recuo">Clique em um protocolo para ir direto até ele:</p>
+            <ul>
+                <li><a href="#canopen">CANopen</a></li>
+                <li><a href="#mqtt">MQTT</a></li>
+                <li><a href="#opc-ua">OPC UA</a></li>
+            </ul>
+        </div>
+        <br>
+
+        <!-- ===================== CANOPEN ===================== -->
+        <div class="bloco01">
+            <h2 id="canopen">CANopen</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Introdução</h3>
+            <p class="paragrafo_recuo">O CANopen é um protocolo de comunicação industrial baseado na tecnologia CAN (Controller Area Network), desenvolvido para permitir a integração e o controle de dispositivos em sistemas automatizados.</p>
+            <p class="paragrafo_recuo">É utilizado principalmente em máquinas industriais, sistemas de transporte, robótica, equipamentos médicos, veículos industriais e aplicações que necessitam de comunicação confiável entre controladores e dispositivos distribuídos.</p>
+            <p class="paragrafo_recuo">O CANopen utiliza uma estrutura padronizada de comunicação, permitindo que equipamentos de diferentes fabricantes possam trocar informações de maneira organizada. Uma de suas principais características é a utilização de um dicionário de objetos (Object Dictionary), que organiza os parâmetros, configurações e informações disponíveis em cada dispositivo.</p>
+            <p class="paragrafo_recuo">Além disso, o protocolo oferece diferentes mecanismos de comunicação, incluindo mensagens de processo, configuração de parâmetros, sincronização e monitoramento dos dispositivos.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura Física e Cabeamento</h3>
+
+            <br>
+            <h4>Meio de Transmissão</h4>
+            <p class="paragrafo_recuo">O CANopen utiliza normalmente um cabo de par trançado, geralmente blindado, com dois condutores responsáveis pela transmissão diferencial dos sinais CAN_H e CAN_L.</p>
+            <p class="paragrafo_recuo">Esse tipo de cabeamento proporciona boa resistência às interferências eletromagnéticas e permite a comunicação entre diversos dispositivos conectados ao mesmo barramento.</p>
+            <p class="paragrafo_recuo">A infraestrutura também pode incluir condutores adicionais para alimentação elétrica dos equipamentos, dependendo das características da instalação.</p>
+
+            <br>
+            <h4>Conectores Padronizados</h4>
+            <p class="paragrafo_recuo">São utilizados conectores industriais específicos, como D-Sub de 9 pinos, conectores M12 e terminais de conexão.</p>
+            <p class="paragrafo_recuo">O conector D-Sub de nove pinos é bastante utilizado em equipamentos CANopen, pois permite identificar os sinais de comunicação, alimentação e referência elétrica.</p>
+
+            <br>
+            <h4>Topologias Suportadas</h4>
+            <p class="paragrafo_recuo">A topologia tradicional do CANopen é o barramento linear, no qual todos os dispositivos compartilham o mesmo meio físico de comunicação.</p>
+            <p class="paragrafo_recuo">Os equipamentos são conectados ao cabo principal por derivações curtas, sendo utilizados resistores de terminação nas duas extremidades do barramento.</p>
+            <p class="paragrafo_recuo">Essa organização é necessária para reduzir reflexões dos sinais e manter a integridade da comunicação.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Interface Elétrica e Transmissão de Sinais</h3>
+
+            <br>
+            <h4>Sinalização e Níveis</h4>
+            <p class="paragrafo_recuo">O CANopen utiliza transmissão diferencial conforme a camada física CAN, normalmente baseada na norma ISO 11898-2.</p>
+            <p class="paragrafo_recuo">Os sinais são transmitidos pelos condutores CAN_H e CAN_L, utilizando estados dominantes e recessivos para representar as informações digitais.</p>
+            <p class="paragrafo_recuo">A transmissão diferencial aumenta a resistência a interferências eletromagnéticas, pois os receptores identificam a diferença de tensão entre os dois condutores, reduzindo os efeitos de ruídos que atingem ambos os fios.</p>
+
+            <br>
+            <h4>Alimentação pelo Barramento</h4>
+            <p class="paragrafo_recuo">O CANopen não possui alimentação obrigatória integrada ao barramento de comunicação. Normalmente, os dispositivos recebem energia por fontes externas ou por condutores adicionais presentes no cabo.</p>
+            <p class="paragrafo_recuo">A tensão de alimentação depende das características dos equipamentos utilizados, sendo comum encontrar dispositivos industriais alimentados em 24 V em corrente contínua.</p>
+
+            <br>
+            <h4>Isolação e Proteção contra Ruídos</h4>
+            <p class="paragrafo_recuo">O uso de cabos trançados e blindados contribui para reduzir interferências eletromagnéticas.</p>
+            <p class="paragrafo_recuo">Também é importante realizar corretamente o aterramento, respeitar os comprimentos das derivações e utilizar resistores de terminação adequados.</p>
+            <p class="paragrafo_recuo">Em aplicações industriais mais exigentes, podem ser utilizados transceptores CAN com isolamento galvânico, protegendo os equipamentos contra diferenças de potencial e perturbações elétricas.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+
+            <br>
+            <h4>Método de Acesso ao Meio</h4>
+            <p class="paragrafo_recuo">O CANopen utiliza o mecanismo de acesso ao meio do protocolo CAN, baseado em arbitragem por prioridade.</p>
+            <p class="paragrafo_recuo">Quando vários dispositivos precisam transmitir simultaneamente, o próprio protocolo realiza uma arbitragem utilizando o identificador da mensagem. A mensagem com maior prioridade continua sendo transmitida, enquanto as demais aguardam a liberação do barramento.</p>
+            <p class="paragrafo_recuo">Esse mecanismo permite organizar a comunicação sem a necessidade de um dispositivo central controlar todas as transmissões.</p>
+            <p class="paragrafo_recuo">Embora exista o conceito de mestre-escravo em determinadas funções de gerenciamento da rede, o CANopen também permite que os dispositivos transmitam mensagens de maneira independente, conforme as configurações e os serviços utilizados.</p>
+
+            <br>
+            <h4>Estrutura do Quadro/Mensagem</h4>
+            <p class="paragrafo_recuo">O CANopen utiliza quadros de comunicação baseados no protocolo CAN, normalmente com identificadores de 11 bits no formato padrão.</p>
+            <p class="paragrafo_recuo">Os quadros contêm informações de início, identificador, controle, dados e verificação de erros.</p>
+            <p class="paragrafo_recuo">O campo de dados transporta até 8 bytes no CAN clássico, sendo utilizado para transmitir informações de processo, comandos e parâmetros.</p>
+            <p class="paragrafo_recuo">O protocolo define diferentes tipos de mensagens:</p>
+            <ul>
+                <li><strong>PDO (Process Data Object):</strong> utilizado para transmitir informações de processo, como estados de sensores e comandos de atuadores.</li>
+                <li><strong>SDO (Service Data Object):</strong> utilizado para acessar e configurar parâmetros armazenados no dicionário de objetos.</li>
+                <li><strong>SYNC:</strong> utilizado para sincronizar a comunicação entre os dispositivos.</li>
+                <li><strong>EMCY (Emergency):</strong> utilizado para informar condições de emergência e falhas.</li>
+                <li><strong>NMT (Network Management):</strong> utilizado para controlar os estados operacionais dos dispositivos da rede.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de Transmissão</h4>
+            <p class="paragrafo_recuo">O CANopen clássico suporta diferentes velocidades de comunicação, sendo as mais comuns:</p>
+            <ul>
+                <li>1 Mbit/s.</li>
+                <li>800 kbit/s.</li>
+                <li>500 kbit/s.</li>
+                <li>250 kbit/s.</li>
+                <li>125 kbit/s.</li>
+                <li>50 kbit/s.</li>
+                <li>20 kbit/s.</li>
+                <li>10 kbit/s.</li>
+            </ul>
+
+            <br>
+            <h4>Distância Máxima</h4>
+            <p class="paragrafo_recuo">A distância máxima depende diretamente da velocidade de comunicação.</p>
+            <p class="paragrafo_recuo">Como referência, o barramento pode alcançar aproximadamente:</p>
+            <ul>
+                <li>25 metros a 1 Mbit/s.</li>
+                <li>100 metros a 500 kbit/s.</li>
+                <li>250 metros a 250 kbit/s.</li>
+                <li>500 metros a 125 kbit/s.</li>
+                <li>1.000 metros a 50 kbit/s.</li>
+            </ul>
+
+            <br>
+            <h4>Determinismo e Tempo de Ciclo</h4>
+            <p class="paragrafo_recuo">O CANopen apresenta comportamento previsível devido ao mecanismo de arbitragem por prioridade do CAN.</p>
+            <p class="paragrafo_recuo">As mensagens de maior prioridade são transmitidas antes das mensagens de menor prioridade, permitindo atender aplicações que necessitam de respostas rápidas.</p>
+            <p class="paragrafo_recuo">Entretanto, o tempo de resposta depende da quantidade de mensagens transmitidas, da velocidade configurada e da carga total do barramento.</p>
+
+            <br>
+            <h4>Nível na Pirâmide da Automação</h4>
+            <p class="paragrafo_recuo">O CANopen atua principalmente nos níveis de campo e controle, sendo utilizado para conectar sensores, atuadores, controladores, inversores de frequência e outros dispositivos inteligentes.</p>
+        </div>
+        <br>
+
+        <!-- ===================== MQTT ===================== -->
+        <div class="bloco01">
+            <h2 id="mqtt">MQTT</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Introdução</h3>
+            <p class="paragrafo_recuo">O MQTT (Message Queuing Telemetry Transport) é um protocolo de comunicação desenvolvido para permitir a troca de mensagens entre dispositivos conectados a redes de comunicação, principalmente em aplicações de Internet das Coisas (IoT) e Indústria 4.0.</p>
+            <p class="paragrafo_recuo">Sua principal característica é utilizar um modelo de comunicação chamado publicação e assinatura (Publish/Subscribe). Nesse modelo, os dispositivos não precisam se comunicar diretamente entre si, pois as mensagens são encaminhadas por um componente intermediário denominado broker.</p>
+            <p class="paragrafo_recuo">O MQTT foi desenvolvido para funcionar mesmo em redes com largura de banda limitada, conexões instáveis e dispositivos com poucos recursos computacionais.</p>
+            <p class="paragrafo_recuo">Na indústria, é utilizado para transmitir informações de sensores, dados de produção, estados de máquinas, alarmes e indicadores de desempenho para sistemas de supervisão, servidores e plataformas de monitoramento em nuvem.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura Física e Cabeamento</h3>
+
+            <br>
+            <h4>Meio de Transmissão</h4>
+            <p class="paragrafo_recuo">O MQTT não define um tipo específico de cabo ou meio físico, pois funciona sobre protocolos de transporte de rede.</p>
+            <p class="paragrafo_recuo">É normalmente utilizado sobre TCP/IP, podendo operar em redes Ethernet cabeadas, Wi-Fi, fibra óptica e outras infraestruturas compatíveis com comunicação IP.</p>
+            <p class="paragrafo_recuo">Em ambientes industriais, a infraestrutura física depende da rede utilizada para conectar os dispositivos ao broker MQTT.</p>
+
+            <br>
+            <h4>Conectores Padronizados</h4>
+            <p class="paragrafo_recuo">Como o MQTT não possui uma camada física própria, os conectores dependem da tecnologia de rede utilizada.</p>
+            <p class="paragrafo_recuo">Em redes Ethernet, são comuns conectores RJ45 e M12 industriais. Em redes sem fio, a comunicação ocorre por meio de antenas e interfaces de comunicação Wi-Fi ou outras tecnologias de conectividade.</p>
+
+            <br>
+            <h4>Topologias Suportadas</h4>
+            <p class="paragrafo_recuo">O MQTT utiliza uma arquitetura lógica baseada em publicação e assinatura, na qual os dispositivos se conectam a um broker central.</p>
+            <p class="paragrafo_recuo">Fisicamente, a rede pode utilizar topologias estrela, árvore ou outras arquiteturas Ethernet e IP.</p>
+            <p class="paragrafo_recuo">O broker é responsável por receber as mensagens publicadas e encaminhá-las aos dispositivos que possuem interesse nos respectivos tópicos.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Interface Elétrica e Transmissão de Sinais</h3>
+
+            <br>
+            <h4>Sinalização e Níveis</h4>
+            <p class="paragrafo_recuo">O MQTT não estabelece níveis elétricos ou métodos próprios de sinalização, pois depende da camada física da rede utilizada.</p>
+            <p class="paragrafo_recuo">Quando opera sobre Ethernet, utiliza os padrões elétricos ou ópticos definidos pela tecnologia Ethernet. Quando opera sobre Wi-Fi, utiliza sinais de radiofrequência.</p>
+            <p class="paragrafo_recuo">As mensagens são transportadas por meio de conexões TCP/IP, permitindo que dispositivos industriais troquem informações por redes locais ou pela Internet.</p>
+
+            <br>
+            <h4>Alimentação pelo Barramento</h4>
+            <p class="paragrafo_recuo">O MQTT não possui alimentação elétrica integrada ao protocolo. A alimentação depende dos equipamentos utilizados e da infraestrutura de comunicação.</p>
+            <p class="paragrafo_recuo">Sensores, controladores e gateways normalmente recebem energia por fontes externas, enquanto equipamentos Ethernet compatíveis podem utilizar PoE.</p>
+
+            <br>
+            <h4>Isolação e Proteção contra Ruídos</h4>
+            <p class="paragrafo_recuo">A proteção contra interferências depende da infraestrutura física utilizada.</p>
+            <p class="paragrafo_recuo">Em redes Ethernet industriais, podem ser empregados cabos blindados, conectores apropriados e fibra óptica para aumentar a imunidade às interferências eletromagnéticas.</p>
+            <p class="paragrafo_recuo">O MQTT também pode utilizar TLS (Transport Layer Security) para proteger as informações durante a transmissão, oferecendo criptografia e mecanismos de autenticação.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+
+            <br>
+            <h4>Método de Acesso ao Meio</h4>
+            <p class="paragrafo_recuo">O MQTT utiliza o modelo de publicação e assinatura, não sendo baseado em uma arquitetura tradicional de mestre-escravo.</p>
+            <p class="paragrafo_recuo">Nesse modelo, os dispositivos que possuem informações para transmitir publicam mensagens em determinados tópicos. Outros dispositivos realizam assinaturas nesses tópicos para receber as informações correspondentes.</p>
+            <p class="paragrafo_recuo">O broker funciona como intermediário, recebendo as mensagens e distribuindo-as aos dispositivos inscritos.</p>
+            <p class="paragrafo_recuo">Por exemplo, um sensor de temperatura pode publicar o valor medido no tópico fabrica/temperatura. Um sistema de supervisão inscrito nesse tópico recebe automaticamente as informações disponibilizadas.</p>
+            <p class="paragrafo_recuo">Esse modelo permite que diversos equipamentos troquem informações sem precisar conhecer diretamente os endereços ou a identidade uns dos outros.</p>
+
+            <br>
+            <h4>Estrutura do Quadro/Mensagem</h4>
+            <p class="paragrafo_recuo">O MQTT utiliza pacotes de controle organizados em diferentes tipos de mensagens.</p>
+            <p class="paragrafo_recuo">Os pacotes possuem um cabeçalho fixo, que identifica o tipo de mensagem e seus parâmetros de controle. Alguns tipos de pacotes também possuem cabeçalho variável e uma área de dados úteis.</p>
+            <p class="paragrafo_recuo">Entre os principais tipos de mensagens estão:</p>
+            <ul>
+                <li><strong>CONNECT:</strong> utilizado para estabelecer uma conexão com o broker.</li>
+                <li><strong>CONNACK:</strong> informa a confirmação da conexão.</li>
+                <li><strong>PUBLISH:</strong> utilizado para publicar informações em um tópico.</li>
+                <li><strong>SUBSCRIBE:</strong> utilizado para solicitar o recebimento de mensagens de determinado tópico.</li>
+                <li><strong>SUBACK:</strong> confirma a inscrição realizada.</li>
+                <li><strong>DISCONNECT:</strong> utilizado para encerrar a conexão.</li>
+            </ul>
+            <p class="paragrafo_recuo">O MQTT também possui três níveis de qualidade de serviço, chamados QoS:</p>
+            <ul>
+                <li><strong>QoS 0:</strong> a mensagem é entregue no máximo uma vez, sem confirmação de recebimento.</li>
+                <li><strong>QoS 1:</strong> a mensagem é entregue pelo menos uma vez, podendo ocorrer duplicações.</li>
+                <li><strong>QoS 2:</strong> utiliza um processo de confirmação em etapas para garantir a entrega exatamente uma vez no protocolo MQTT.</li>
+            </ul>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de Transmissão</h4>
+            <p class="paragrafo_recuo">O MQTT não estabelece uma velocidade fixa de transmissão, pois depende da infraestrutura de comunicação utilizada.</p>
+            <p class="paragrafo_recuo">Pode operar em redes Ethernet de 10 Mbit/s, 100 Mbit/s e 1 Gbit/s, além de redes sem fio com diferentes capacidades de transmissão.</p>
+
+            <br>
+            <h4>Distância Máxima</h4>
+            <p class="paragrafo_recuo">O protocolo não define uma distância máxima própria. O alcance depende da rede utilizada.</p>
+            <p class="paragrafo_recuo">Em Ethernet com par trançado, o limite convencional de um enlace 100BASE-TX é de 100 metros. Em fibra óptica, redes sem fio e infraestruturas IP maiores, o alcance depende dos equipamentos e da tecnologia empregada.</p>
+
+            <br>
+            <h4>Determinismo e Tempo de Ciclo</h4>
+            <p class="paragrafo_recuo">O MQTT não é um protocolo determinístico para controle industrial em tempo real.</p>
+            <p class="paragrafo_recuo">O tempo de entrega das mensagens depende da qualidade da conexão, do processamento do broker, do tráfego da rede e do nível de qualidade de serviço selecionado.</p>
+            <p class="paragrafo_recuo">Por esse motivo, é mais indicado para monitoramento, telemetria, coleta de dados, comunicação com plataformas IIoT e integração com sistemas de análise.</p>
+
+            <br>
+            <h4>Nível na Pirâmide da Automação</h4>
+            <p class="paragrafo_recuo">O MQTT atua principalmente nos níveis de supervisão e integração, permitindo transmitir informações dos equipamentos industriais para sistemas SCADA, plataformas IIoT, servidores e serviços em nuvem.</p>
+        </div>
+        <br>
+
+        <!-- ===================== OPC UA ===================== -->
+        <div class="bloco01">
+            <h2 id="opc-ua">OPC UA</h2>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Introdução</h3>
+            <p class="paragrafo_recuo">O OPC UA (Open Platform Communications Unified Architecture) é um padrão de comunicação industrial desenvolvido para permitir a integração e a troca de informações entre equipamentos, sistemas de controle e aplicações de supervisão.</p>
+            <p class="paragrafo_recuo">Sua principal finalidade é facilitar a interoperabilidade entre dispositivos de diferentes fabricantes, oferecendo uma estrutura padronizada para representar dados, variáveis, objetos, alarmes e informações de processos industriais.</p>
+            <p class="paragrafo_recuo">Uma característica importante do OPC UA é que ele não transmite apenas valores numéricos. Também permite organizar informações sobre os equipamentos, incluindo identificação, propriedades, estados operacionais, unidades de medida e relacionamentos entre diferentes elementos de uma instalação.</p>
+            <p class="paragrafo_recuo">Essa capacidade torna o OPC UA bastante importante para a Indústria 4.0, pois facilita a integração entre o chão de fábrica e sistemas corporativos, bancos de dados, plataformas de análise e serviços em nuvem.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Estrutura Física e Cabeamento</h3>
+
+            <br>
+            <h4>Meio de Transmissão</h4>
+            <p class="paragrafo_recuo">O OPC UA não possui um meio físico exclusivo, pois pode operar sobre diferentes tecnologias de comunicação.</p>
+            <p class="paragrafo_recuo">Uma das formas mais utilizadas é a comunicação sobre Ethernet com protocolos TCP/IP, utilizando cabeamento de par trançado, como Cat5e e Cat6.</p>
+            <p class="paragrafo_recuo">Também pode utilizar fibra óptica e redes sem fio, dependendo da infraestrutura de comunicação disponível.</p>
+            <p class="paragrafo_recuo">Além disso, o OPC UA possui mecanismos de comunicação PubSub que permitem utilizar diferentes meios de transporte, conforme a aplicação.</p>
+
+            <br>
+            <h4>Conectores Padronizados</h4>
+            <p class="paragrafo_recuo">Os conectores utilizados dependem da infraestrutura de rede escolhida.</p>
+            <p class="paragrafo_recuo">Em redes Ethernet, são comuns conectores RJ45 e M12 industriais. Quando existe utilização de fibra óptica, podem ser empregados conectores LC e SC.</p>
+            <p class="paragrafo_recuo">O OPC UA não exige um conector físico específico, pois sua comunicação é independente do meio de transmissão.</p>
+
+            <br>
+            <h4>Topologias Suportadas</h4>
+            <p class="paragrafo_recuo">O OPC UA pode operar sobre redes Ethernet com topologias estrela, árvore, linha e outras arquiteturas compatíveis com TCP/IP.</p>
+            <p class="paragrafo_recuo">Na comunicação PubSub, também é possível utilizar mecanismos de distribuição de mensagens por redes que suportem os transportes selecionados, incluindo soluções baseadas em UDP.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Interface Elétrica e Transmissão de Sinais</h3>
+
+            <br>
+            <h4>Sinalização e Níveis</h4>
+            <p class="paragrafo_recuo">O OPC UA não define níveis elétricos próprios, pois utiliza as características físicas da infraestrutura de comunicação.</p>
+            <p class="paragrafo_recuo">Quando opera sobre Ethernet, utiliza os padrões de sinalização definidos pelo IEEE 802.3, podendo transmitir dados por sinais elétricos diferenciais ou por pulsos luminosos em fibra óptica.</p>
+            <p class="paragrafo_recuo">Na comunicação convencional sobre TCP/IP, os dados são organizados em mensagens e transportados por conexões de rede.</p>
+
+            <br>
+            <h4>Alimentação pelo Barramento</h4>
+            <p class="paragrafo_recuo">O OPC UA não transmite alimentação elétrica pelo protocolo. Os equipamentos normalmente utilizam fontes próprias ou circuitos de alimentação separados.</p>
+            <p class="paragrafo_recuo">Quando a infraestrutura Ethernet oferece suporte a PoE, essa tecnologia pode ser utilizada para alimentar equipamentos compatíveis, mas não é uma característica própria do OPC UA.</p>
+
+            <br>
+            <h4>Isolação e Proteção contra Ruídos</h4>
+            <p class="paragrafo_recuo">A proteção física depende do tipo de rede utilizada, podendo incluir cabos blindados, conectores industriais, aterramento adequado e fibra óptica.</p>
+            <p class="paragrafo_recuo">Um dos principais diferenciais do OPC UA está na segurança lógica da comunicação. O protocolo oferece mecanismos de autenticação, criptografia, assinatura digital e certificados digitais, permitindo proteger as informações contra acessos não autorizados e alterações durante a transmissão.</p>
+            <p class="paragrafo_recuo">Esses mecanismos são importantes principalmente quando existe comunicação entre diferentes setores da empresa ou integração com sistemas externos.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
+
+            <br>
+            <h4>Método de Acesso ao Meio</h4>
+            <p class="paragrafo_recuo">O OPC UA possui diferentes modelos de comunicação, sendo os principais a arquitetura de solicitação e resposta e a arquitetura de publicação e assinatura.</p>
+            <p class="paragrafo_recuo">Na comunicação por solicitação e resposta, um dispositivo solicita determinada informação ou serviço, enquanto o equipamento responsável disponibiliza a resposta. Essa organização pode ser descrita funcionalmente como uma relação entre mestre e escravo em uma interação de consulta, embora o padrão OPC UA utilize uma arquitetura mais ampla e não defina todos os seus dispositivos como mestres e escravos.</p>
+            <p class="paragrafo_recuo">Na comunicação PubSub, um equipamento publica informações e outros dispositivos recebem os dados por meio de mecanismos de distribuição, sem a necessidade de estabelecer uma solicitação individual para cada informação.</p>
+
+            <br>
+            <h4>Estrutura do Quadro/Mensagem</h4>
+            <p class="paragrafo_recuo">O OPC UA pode utilizar diferentes formatos de mensagens, sendo os mais conhecidos o UA Binary e o XML.</p>
+            <p class="paragrafo_recuo">Na comunicação binária sobre TCP, as mensagens possuem campos de identificação, tamanho, tipo de mensagem e informações de controle, seguidos pelos dados propriamente ditos.</p>
+            <p class="paragrafo_recuo">Os dados são organizados em estruturas padronizadas, que permitem representar variáveis, objetos, eventos, alarmes e informações de diagnóstico.</p>
+            <p class="paragrafo_recuo">Além disso, o OPC UA utiliza o conceito de Address Space, ou espaço de endereçamento, para organizar os elementos disponíveis nos equipamentos.</p>
+            <p class="paragrafo_recuo">Esse recurso permite que sistemas de supervisão identifiquem os dados de maneira estruturada, compreendendo não apenas o valor de uma variável, mas também suas propriedades e seu significado dentro do processo industrial.</p>
+
+            <br>
+            <hr>
+            <br>
+            <h3>Parâmetros Operacionais e Desempenho</h3>
+
+            <br>
+            <h4>Taxa de Transmissão</h4>
+            <p class="paragrafo_recuo">O OPC UA não estabelece uma velocidade fixa de transmissão, pois depende da infraestrutura de rede utilizada.</p>
+            <p class="paragrafo_recuo">Pode operar sobre Ethernet de 100 Mbit/s e 1 Gbit/s, entre outras velocidades disponíveis.</p>
+            <p class="paragrafo_recuo">Na comunicação convencional OPC UA sobre TCP, é utilizada normalmente a porta 4840, embora outras configurações de transporte possam utilizar portas diferentes.</p>
+
+            <br>
+            <h4>Distância Máxima</h4>
+            <p class="paragrafo_recuo">O protocolo não define uma distância máxima própria.</p>
+            <p class="paragrafo_recuo">Em redes Ethernet com par trançado, o limite convencional de um enlace é de 100 metros. Quando são utilizados switches intermediários, fibra óptica ou outras infraestruturas, a distância total pode ser ampliada conforme as características da rede.</p>
+
+            <br>
+            <h4>Determinismo e Tempo de Ciclo</h4>
+            <p class="paragrafo_recuo">O OPC UA convencional sobre TCP/IP não garante determinismo rígido, pois depende do tráfego da rede e do processamento dos equipamentos.</p>
+            <p class="paragrafo_recuo">Entretanto, existem soluções como OPC UA PubSub associadas ao TSN (Time-Sensitive Networking), que permitem desenvolver arquiteturas com comunicação determinística e sincronização de dados em aplicações industriais mais exigentes.</p>
+
+            <br>
+            <h4>Nível na Pirâmide da Automação</h4>
+            <p class="paragrafo_recuo">O OPC UA atua principalmente nos níveis de controle, supervisão e integração industrial.</p>
+            <p class="paragrafo_recuo">É utilizado para interligar CLPs, sistemas SCADA, IHMs, servidores industriais, sistemas MES e plataformas de gestão empresarial, permitindo a troca estruturada de informações entre diferentes setores da indústria.</p>
         </div>
     </main>
 
