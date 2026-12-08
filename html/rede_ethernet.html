@@ -95,9 +95,7 @@
                 <li><strong>Árvore:</strong> os equipamentos são organizados em ramificações, partindo de um ponto principal que se divide em outras conexões.</li>
                 <li><strong>Mesh (Malha):</strong> os dispositivos possuem múltiplas conexões entre si, permitindo caminhos alternativos para a transmissão de dados.</li>
             </ul>
-            <br>
         </div>
-        <br><br>
 
         <!-- 2.3 INTERFACE ELÉTRICA -->
         <div class="bloco01">
@@ -151,9 +149,7 @@
                 <li><strong>Proteção EMI:</strong> reduz os efeitos das interferências eletromagnéticas provocadas por motores, inversores e outros equipamentos.</li>
                 <li><strong>Segurança intrínseca (Ex i):</strong> limita a energia elétrica disponível em circuitos instalados em áreas com risco de explosão. O conceito FISCO é aplicado especificamente a sistemas Fieldbus.</li>
             </ul>
-            <br>
         </div>
-        <br><br>
 
         <!-- 2.4 MAC -->
         <div class="bloco01">
@@ -181,7 +177,7 @@
             <br>
 
             <h3>Estrutura do quadro Ethernet</h3>
-            <p class="paragrafo_recuo">A comunicação Ethernet organiza as informações em estruturas chamadas quadros (<em>frames</em>). Cada quadro possui campos específicos que identificam os dispositivos envolvidos, transportam os dados e permitem verificar possíveis erros.</p>
+            <p class="paragrafo_recuo">A comunicação Ethernet organiza as informações em estruturas chamadas quadros (<em>frames</em>). Cada quadro possui campos específicos que identificam os dispositivos envolvidos, transportam os dados e permitem verificar possíveis erros.</p><br>
 
             <div>
                 <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
@@ -207,7 +203,6 @@
 
             <p class="paragrafo_recuo">O preâmbulo e o SFD são utilizados para preparar e sincronizar a comunicação. Já o FCS realiza a verificação de erros, ajudando a identificar quadros que foram recebidos com problemas.</p>
         </div>
-        <br><br>
 
         <!-- 2.5 DESEMPENHO -->
         <div class="bloco01">
@@ -240,8 +235,15 @@
             <p class="paragrafo_recuo">A distância depende do meio de transmissão e do padrão Ethernet utilizado.</p>
             <ul>
                 <li><strong>Par trançado:</strong> geralmente possui alcance de até 100 metros por segmento.</li>
+                <img src="../img/par_trancado.jpg" alt=""><br>
+                <small>Fonte: <a href="https://materialpublic.imd.ufrn.br/curso/disciplina/4/19/2/7">materialpublic</a></small>
                 <li><strong>Fibra multimodo:</strong> pode alcançar centenas de metros, dependendo do padrão e do equipamento.</li>
+                <img src="../img/fibra_multimodo.jpg" alt=""><br>
+                <small>Fonte: <a href="https://loja.dicomp.com.br/cabo-optico-multimodo-mm-50125-eo-06-fibras-cog-prysmian/10797/p">dicomp</a></small><br><br>
                 <li><strong>Fibra monomodo:</strong> permite conexões de vários quilômetros, dependendo dos equipamentos utilizados.</li>
+                <img src="../img/fibra_monomodo.jpg" alt=""><br>
+                <small>Fonte: <a href="https://www.policabos.com.br/fibra-otica/cabo-optico-interno-externo/cabo-interno-externo-monomodo-12-fibras?srsltid=AY6E961H5e8pjwl_loUgAbbp7_s_tYrzeR8CPJw2UzeMVGWok4G7Kbyz">policabos</a></small>
+
             </ul>
             <br>
 
@@ -266,34 +268,18 @@
             <br>
 
             <h3>Nível na pirâmide da automação</h3>
+
             <p class="paragrafo_recuo">A Ethernet pode ser utilizada em diferentes níveis da pirâmide da automação, conectando equipamentos e sistemas responsáveis pelo controle e gerenciamento dos processos.</p>
+
+            <img src="../img/piramide_automacao.jpg" alt=""><br>
+            <small>Fonte: <a href="https://www.hitecnologia.com.br/como-funcionam-as-5-camadas-da-automacao-industrial/">hitecnologia</a></small><br><br>
+
             <ul>
                 <li><strong>Nível 0 – Sensores e atuadores:</strong> coleta informações do processo e executa ações físicas.</li>
                 <li><strong>Nível 1 – Controle:</strong> comunicação com CLPs e controladores responsáveis pela automação.</li>
                 <li><strong>Nível 2 – Supervisão:</strong> conexão com sistemas supervisórios (SCADA), utilizados para monitorar e controlar processos.</li>
                 <li><strong>Nível 3 – Gestão da produção:</strong> integração com sistemas MES, responsáveis pelo acompanhamento da produção.</li>
                 <li><strong>Nível 4 – Gestão empresarial:</strong> comunicação com sistemas ERP, utilizados no gerenciamento geral da empresa.</li>
-            </ul>
-            <br>
-        </div>
-        <br><br>
-
-        <!-- 2.6 CONCLUSÃO -->
-        <div class="bloco01">
-            <h2>Conclusão</h2>
-            <p class="paragrafo_recuo">A Ethernet é uma tecnologia fundamental para a comunicação de dados em redes locais e ambientes industriais. Sua capacidade de conectar diferentes equipamentos, oferecer altas velocidades de transmissão e permitir a integração entre sistemas contribui para o funcionamento eficiente dos processos automatizados.</p>
-            <p class="paragrafo_recuo">Além disso, sua utilização em conjunto com fibras ópticas, switches industriais e protocolos específicos permite desenvolver redes mais rápidas, organizadas e confiáveis, acompanhando as necessidades da automação moderna e da Indústria 4.0.</p>
-        </div>
-        <br><br>
-
-        <!-- REFERÊNCIAS -->
-        <div class="bloco01">
-            <h2>Referências</h2>
-            <ul>
-                <li>IEEE. <em>IEEE 802.3 – Ethernet Standard</em>. Disponível em: <a href="https://standards.ieee.org/ieee/802.3/10422/" target="_blank">https://standards.ieee.org/ieee/802.3/10422/</a></li>
-                <li>CISCO. <em>Networking and Ethernet Technologies</em>. Disponível em: <a href="https://www.cisco.com/" target="_blank">https://www.cisco.com/</a></li>
-                <li>PROFIBUS &amp; PROFINET International. Disponível em: <a href="https://www.profibus.com/" target="_blank">https://www.profibus.com/</a></li>
-                <li>ETHERCAT TECHNOLOGY GROUP. Disponível em: <a href="https://www.ethercat.org/" target="_blank">https://www.ethercat.org/</a></li>
             </ul>
             <br>
         </div>
