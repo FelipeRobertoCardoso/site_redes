@@ -41,28 +41,21 @@
         <div class="bloco01">
             <h1>DEVICENET, ETHERCAT E MODBUS TCP</h1>
             <p class="paragrafo_recuo">Clique em um protocolo para ir direto até ele:</p>
-            <ul>
+            <ul class="atalhos-protocolos">
                 <li><a href="#devicenet">DeviceNet</a></li>
                 <li><a href="#ethercat">EtherCAT</a></li>
                 <li><a href="#modbus-tcp">Modbus TCP</a></li>
             </ul>
         </div>
-        <br>
 
         <!-- ===================== DEVICENET ===================== -->
         <div class="bloco01">
             <h2 id="devicenet">DeviceNet</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O DeviceNet é uma rede de comunicação industrial desenvolvida para conectar sensores, atuadores, controladores e outros dispositivos utilizados em sistemas de automação. Sua tecnologia é baseada no protocolo CAN (Controller Area Network), originalmente desenvolvido para aplicações automotivas, mas adaptado para atender às necessidades de comunicação industrial.</p>
             <p class="paragrafo_recuo">O protocolo permite que diferentes equipamentos compartilhem informações por meio de um barramento de comunicação comum, reduzindo a quantidade de cabeamentos individuais necessários na instalação. É utilizado principalmente em máquinas industriais, linhas de produção, sistemas de transporte e equipamentos de controle.</p>
             <p class="paragrafo_recuo">Uma característica importante do DeviceNet é permitir que determinados dispositivos recebam alimentação elétrica diretamente pelo cabo da rede, facilitando a instalação de sensores e módulos de entrada e saída.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">A estrutura do DeviceNet reúne comunicação e alimentação em um único cabo, com uma linha principal da qual saem derivações para cada dispositivo.</p>
 
@@ -84,10 +77,7 @@
             <img src="../img/topologia_barramento.jpg" alt="Topologia em barramento: dispositivos ligados a um cabo principal com derivações e terminadores nas extremidades" width="520">
             <br>
             <p class="paragrafo_recuo">O barramento necessita de resistores de terminação nas duas extremidades para garantir a integridade dos sinais.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">Esta seção mostra como o DeviceNet representa os bits no cabo, como entrega energia aos dispositivos e como se protege contra ruídos.</p>
 
@@ -106,10 +96,7 @@
             <h4>Isolação e proteção contra ruídos</h4>
             <p class="paragrafo_recuo">O cabo possui blindagem para reduzir os efeitos das interferências eletromagnéticas. A instalação deve respeitar as recomendações de aterramento, conexão da blindagem e posicionamento dos cabos.</p>
             <p class="paragrafo_recuo">Como utiliza comunicação diferencial, o DeviceNet apresenta boa imunidade a ruídos elétricos. Os resistores de terminação também são importantes para evitar reflexões do sinal e problemas de comunicação.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">Aqui estão as regras que definem quem pode transmitir no barramento e como as mensagens são organizadas.</p>
 
@@ -126,10 +113,7 @@
             <p class="paragrafo_recuo">O identificador é utilizado para determinar a prioridade e identificar a mensagem. O campo de dados transporta as informações necessárias para a comunicação entre os dispositivos.</p>
             <p class="paragrafo_recuo">O protocolo também utiliza mecanismos de detecção de erros, como CRC, verificação de formato e confirmação de recebimento.</p>
             <p class="paragrafo_recuo">Além disso, o DeviceNet possui mecanismos de comunicação de entrada e saída, permitindo que os dados de processo sejam transmitidos de maneira organizada entre os equipamentos.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
             <p class="paragrafo_recuo">Esta seção apresenta as velocidades, o alcance, o comportamento no tempo e o nível de aplicação do DeviceNet.</p>
 
@@ -147,7 +131,7 @@
             <p class="paragrafo_recuo">A distância máxima depende da velocidade e do tipo de cabo utilizado. Como referência, o barramento pode alcançar aproximadamente:</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Velocidade</th>
@@ -174,23 +158,16 @@
             <p class="paragrafo_recuo">O DeviceNet atua principalmente no nível de campo, conectando sensores, atuadores, módulos de entrada e saída e dispositivos inteligentes aos controladores industriais.</p>
             <img src="../img/piramide_automacao.jpg" alt="Pirâmide da automação industrial com cinco níveis: sensores e atuadores, controle, supervisão, gestão da produção e gestão empresarial" width="760">
         </div>
-        <br>
 
         <!-- ===================== ETHERCAT ===================== -->
         <div class="bloco01">
             <h2 id="ethercat">EtherCAT</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O EtherCAT (Ethernet for Control Automation Technology) é um protocolo de comunicação Ethernet industrial desenvolvido para aplicações que exigem alta velocidade, precisão e determinismo na transmissão de dados.</p>
             <p class="paragrafo_recuo">É bastante utilizado em sistemas de automação que necessitam de sincronização precisa entre equipamentos, como máquinas CNC, robôs industriais, sistemas de controle de movimento, máquinas de embalagem e linhas de produção automatizadas.</p>
             <p class="paragrafo_recuo">Sua principal característica é o processamento dos dados diretamente durante a passagem do quadro pelos dispositivos da rede. Em vez de cada equipamento receber uma mensagem completa, processá-la e depois encaminhá-la, os dispositivos leem ou inserem suas informações enquanto o quadro continua circulando.</p>
             <p class="paragrafo_recuo">Esse funcionamento reduz atrasos de comunicação e permite obter tempos de resposta muito pequenos.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">Fisicamente, o EtherCAT usa o mesmo tipo de cabeamento da Ethernet, mas com uma ligação em sequência que permite ao quadro percorrer todos os dispositivos.</p>
 
@@ -210,10 +187,7 @@
             <p class="paragrafo_recuo">O EtherCAT permite topologias em linha, árvore e estrela, além de configurações que utilizam derivações específicas.</p>
             <p class="paragrafo_recuo">Uma característica importante é que os dispositivos podem ser conectados em sequência, permitindo que o quadro percorra os equipamentos e retorne ao dispositivo principal.</p>
             <p class="paragrafo_recuo">Também existem soluções com redundância de comunicação, permitindo aumentar a disponibilidade da rede em determinadas aplicações.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">Esta seção apresenta os sinais físicos utilizados, a forma de alimentação dos equipamentos e os cuidados contra interferências.</p>
 
@@ -232,10 +206,7 @@
             <p class="paragrafo_recuo">O uso de cabos Ethernet industriais blindados contribui para reduzir interferências eletromagnéticas.</p>
             <p class="paragrafo_recuo">A fibra óptica oferece isolamento elétrico entre os equipamentos e imunidade às interferências eletromagnéticas, sendo uma alternativa interessante para instalações com altos níveis de ruído.</p>
             <p class="paragrafo_recuo">Também podem ser utilizados conectores industriais com proteção mecânica e vedação apropriadas para ambientes com poeira, umidade e vibrações.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">No EtherCAT, um único dispositivo inicia a comunicação e os demais apenas processam os dados que passam por eles, o que elimina a disputa pelo meio.</p>
 
@@ -252,10 +223,7 @@
             <p class="paragrafo_recuo">Dentro do quadro existe um cabeçalho específico do EtherCAT, seguido por datagramas que indicam os comandos, endereços, comprimentos e áreas de dados.</p>
             <p class="paragrafo_recuo">Cada dispositivo identifica a região correspondente às suas informações e realiza a leitura ou escrita diretamente no quadro durante sua passagem.</p>
             <p class="paragrafo_recuo">O protocolo também possui mecanismos de verificação de integridade, incluindo o FCS do quadro Ethernet, baseado em CRC.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
             <p class="paragrafo_recuo">Esta seção apresenta a velocidade, o alcance, a sincronização e o nível de aplicação do EtherCAT.</p>
 
@@ -278,23 +246,16 @@
             <p class="paragrafo_recuo">O EtherCAT atua principalmente nos níveis de campo e controle, sendo utilizado para interligar sensores, atuadores, inversores, servomotores, controladores de movimento e sistemas de automação.</p>
             <img src="../img/piramide_automacao.jpg" alt="Pirâmide da automação industrial com cinco níveis: sensores e atuadores, controle, supervisão, gestão da produção e gestão empresarial" width="760">
         </div>
-        <br>
 
         <!-- ===================== MODBUS TCP ===================== -->
         <div class="bloco01">
             <h2 id="modbus-tcp">Modbus TCP</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O Modbus TCP é uma versão do protocolo Modbus desenvolvida para operar sobre redes Ethernet utilizando a pilha TCP/IP.</p>
             <p class="paragrafo_recuo">Seu objetivo é permitir a troca de informações entre controladores, computadores industriais, interfaces homem-máquina, sistemas de supervisão e outros dispositivos de automação.</p>
             <p class="paragrafo_recuo">Uma das principais vantagens do Modbus TCP é sua simplicidade de implementação e sua capacidade de utilizar infraestruturas Ethernet convencionais. Por esse motivo, é bastante utilizado em sistemas de monitoramento industrial, integração de equipamentos e comunicação entre diferentes fabricantes.</p>
             <p class="paragrafo_recuo">O protocolo utiliza um modelo de comunicação baseado em solicitações e respostas, no qual um dispositivo inicia a requisição e outro responde com as informações solicitadas.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">Como o Modbus TCP roda sobre Ethernet, sua estrutura física é a mesma de uma rede Ethernet comum, com os cuidados adequados ao ambiente industrial.</p>
 
@@ -314,11 +275,7 @@
             <p class="paragrafo_recuo">O Modbus TCP permite diferentes topologias Ethernet, principalmente estrela, linha e árvore.</p>
             <p class="paragrafo_recuo">A topologia estrela é bastante comum, utilizando switches Ethernet para interligar os equipamentos. Também podem ser utilizadas arquiteturas com múltiplos switches, VLANs e redes segmentadas, conforme as necessidades da instalação.</p>
             <img src="../img/topologia_estrela.jpg" alt="Topologia em estrela: vários dispositivos ligados a um ponto central, como um switch Ethernet" width="460">
-            <br>
-
-            <br>
-            <hr>
-            <br>
+<hr>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">Esta seção apresenta os padrões físicos utilizados, a forma de alimentação dos equipamentos e as medidas contra ruídos.</p>
 
@@ -338,10 +295,7 @@
             <p class="paragrafo_recuo">A utilização de cabos Ethernet blindados e aterramento adequado pode reduzir os efeitos de interferências eletromagnéticas.</p>
             <p class="paragrafo_recuo">Também podem ser utilizados switches industriais, conectores com proteção apropriada e fibra óptica para aplicações que exigem maior isolamento elétrico.</p>
             <p class="paragrafo_recuo">A segmentação da rede contribui para melhorar a organização do tráfego e reduzir problemas relacionados à comunicação entre equipamentos.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">Aqui estão as regras de acesso ao meio da Ethernet e a forma como o Modbus organiza as solicitações e respostas.</p>
 
@@ -356,7 +310,7 @@
             <p class="paragrafo_recuo">O Modbus TCP utiliza uma estrutura de mensagem chamada MBAP (Modbus Application Protocol Header), que possui sete bytes de cabeçalho. Esse cabeçalho contém:</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Campo</th>
@@ -375,10 +329,7 @@
 
             <p class="paragrafo_recuo">Depois do cabeçalho MBAP, é transmitida a PDU (Protocol Data Unit), que contém o código da função e os dados da operação.</p>
             <p class="paragrafo_recuo">Diferentemente do Modbus RTU, o Modbus TCP não utiliza o CRC da camada Modbus serial, pois a comunicação é transportada pelo TCP/IP e utiliza os mecanismos de verificação das camadas inferiores.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
             <p class="paragrafo_recuo">Esta seção apresenta as velocidades, o alcance, o comportamento no tempo e o nível de aplicação do Modbus TCP.</p>
 
@@ -403,8 +354,8 @@
         </div>
     </main>
 
-    <footer><br><br><br>
-        <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
+    <footer>
+<a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
     </footer>
 </body>
 

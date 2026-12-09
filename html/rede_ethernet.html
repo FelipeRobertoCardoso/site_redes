@@ -41,146 +41,136 @@
             <h1>REDE ETHERNET (IEEE 802.3)</h1>
             <p class="paragrafo_recuo">A Ethernet é uma das tecnologias de comunicação mais utilizadas em redes locais, permitindo a troca de informações entre computadores, servidores, switches, CLPs e outros dispositivos. Seu funcionamento é baseado no padrão IEEE 802.3, que estabelece as regras para a transmissão de dados por meio de cabos e fibras ópticas.</p>
             <p class="paragrafo_recuo">Na automação industrial, a Ethernet é importante para conectar equipamentos, transmitir informações dos processos e permitir a comunicação entre sistemas de controle e supervisão. Sua alta velocidade, facilidade de expansão e compatibilidade com diferentes dispositivos fazem dela uma tecnologia essencial para as redes modernas.</p>
+            <img src="../img/cabos_rede.jpg" alt="Cabos de rede conectados a portas de switch">
+            <small>Fonte: <a href="https://www.visionteknetconnect.com/">visionteknetconnect</a></small>
         </div>
-        
+
         <div class="bloco01">
             <h2>Estrutura Física e Cabeamento</h2>
             <p class="paragrafo_recuo">A estrutura física da Ethernet é formada pelos meios de transmissão, conectores e topologias responsáveis por estabelecer a comunicação entre os dispositivos da rede.</p>
 
-            <br>
-
             <hr>
-
-            <br>
 
             <h3>Meios de transmissão</h3>
             <ul>
-                <li><strong>Par trançado UTP:</strong> cabo formado por pares de fios de cobre trançados, sem blindagem metálica. É bastante utilizado em redes domésticas e comerciais.</li>
-                <li><strong>Par trançado STP:</strong> possui blindagem metálica que ajuda a reduzir interferências eletromagnéticas, sendo útil em ambientes industriais.</li>
-                <li><strong>Cabo coaxial:</strong> possui um condutor central, isolamento e blindagem. Foi utilizado em versões antigas da Ethernet, mas atualmente é pouco comum.</li>
-                <li><strong>Fibra óptica multimodo:</strong> transmite informações por pulsos de luz e é utilizada em distâncias menores, principalmente dentro de edifícios e instalações.</li>
-                <li><strong>Fibra óptica monomodo:</strong> permite a transmissão de dados por distâncias maiores, sendo utilizada em conexões de longa distância.</li>
-                <li><strong>Comunicação sem fio por RF:</strong> utiliza ondas de rádio para transmitir informações. O Wi-Fi pode transportar dados de uma rede Ethernet, embora seja uma tecnologia definida por outro padrão, o IEEE 802.11.</li>
-            </ul>
-            <br>
+                <li><strong>Par trançado UTP:</strong> cabo formado por pares de fios de cobre trançados entre si para cancelar interferências eletromagnéticas mútuas, sem malha de blindagem metálica externa. É bastante utilizado em redes domésticas, escritórios e áreas corporativas onde o nível de ruído industrial é baixo. Costuma apresentar bom custo-benefício e facilidade de montagem em rotas curtas e médias.</li>
+                <img src="../img/par_trancado.jpg" alt="Cabo de par trançado com condutores internos">
+                <small>Fonte: <a href="https://materialpublic.imd.ufrn.br/curso/disciplina/4/19/2/7">materialpublic</a></small>
 
-            <br>
+                <li><strong>Par trançado STP:</strong> possui blindagem metálica ao redor dos pares ou do conjunto de fios, ajudando a reduzir interferências eletromagnéticas externas. É muito útil em ambientes industriais, próximos a motores elétricos, inversores de frequência e cabos de potência. Exige aterramento adequado da blindagem para evitar efeitos indesejados como loops de terra.</li>
+
+                <li><strong>Cabo coaxial:</strong> possui um condutor central sólido ou trançado, envolto por camada isolante, malha metálica e capa externa. Foi amplamente utilizado em versões antigas da Ethernet, como 10BASE5 e 10BASE2, mas hoje é pouco comum em redes locais novas. Ainda pode aparecer em aplicações específicas ou sistemas legados.</li>
+
+                <li><strong>Fibra óptica multimodo:</strong> transmite informações por pulsos de luz através de um núcleo de maior diâmetro, permitindo múltiplos caminhos de propagação luminosa. É utilizada principalmente em distâncias menores e médias, como dentro de edifícios, centros de dados e instalações industriais. Oferece alta largura de banda e imunidade a ruídos eletromagnéticos.</li>
+                <img src="../img/fibra_multimodo.jpg" alt="Cabo de fibra óptica multimodo">
+                <small>Fonte: <a href="https://loja.dicomp.com.br/cabo-optico-multimodo-mm-50125-eo-06-fibras-cog-prysmian/10797/p">dicomp</a></small>
+
+                <li><strong>Fibra óptica monomodo:</strong> possui um núcleo estreito que conduz a luz em um único modo principal, reduzindo a dispersão modal do sinal. Permite a transmissão de dados por distâncias bem maiores, chegando a vários quilômetros conforme o transceptor e o padrão utilizado. É muito empregada para interligar prédios, plantas industriais afastadas e backbones.</li>
+                <img src="../img/fibra_monomodo.jpg" alt="Cabo de fibra óptica monomodo">
+                <small>Fonte: <a href="https://www.policabos.com.br/fibra-otica/cabo-optico-interno-externo/cabo-interno-externo-monomodo-12-fibras?srsltid=AY6E961H5e8pjwl_loUgAbbp7_s_tYrzeR8CPJw2UzeMVGWok4G7Kbyz">policabos</a></small>
+
+                <li><strong>Comunicação sem fio por RF:</strong> utiliza ondas de rádio para transmitir informações entre dispositivos e pontos de acesso. Embora o Wi-Fi possa transportar quadros provenientes de uma rede Ethernet, ele é regido pelo padrão IEEE 802.11 e não pelo IEEE 802.3. É útil quando há necessidade de mobilidade ou dificuldade de passar cabos físicos.</li>
+            </ul>
 
             <hr>
-
-            <br>
 
             <h3>Conectores padronizados</h3>
             <ul>
-                <li><strong>RJ45:</strong> utilizado para conectar cabos de rede a computadores, switches e CLPs.</li>
-                <li><strong>M12:</strong> conector circular resistente, bastante utilizado em ambientes industriais, principalmente em equipamentos sujeitos a vibrações e poeira.</li>
-                <li><strong>D-Sub 9 pinos:</strong> utilizado principalmente em comunicações seriais industriais, não sendo um conector Ethernet convencional.</li>
-                <li><strong>LC e SC:</strong> conectores utilizados em cabos de fibra óptica.</li>
-                <li><strong>Bornes de rosca:</strong> utilizados para realizar conexões elétricas em painéis e equipamentos industriais.</li>
-                <li><strong>Conectores pré-moldados:</strong> possuem proteção externa moldada, oferecendo maior resistência contra umidade, poeira e danos mecânicos.</li>
-            </ul>
-            <br>
+                <li><strong>RJ45:</strong> conector modular de oito posições (8P8C) amplamente utilizado para conectar cabos de par trançado a computadores, switches, roteadores e CLPs. É prático e comum em ambientes de escritório e painéis protegidos. Em áreas industriais severas, pode exigir capas de proteção ou versões reforçadas.</li>
+                <img src="../img/rj45.jpg" alt="Conectores RJ45 em cabo de rede">
+                <small>Fonte: <a href="https://www.eletropecas.com/cabo-de-rede-montado-3-00-metros-rj45-x-rj45/p?srsltid=AY6E96222zL9DwmKctxR02AmjTnivYckhrTePz_bl4mhTFWOq4Brk_Vh">eletropecas</a></small>
 
-            <br>
+                <li><strong>M12:</strong> conector circular rosqueado ou travável muito utilizado em ambientes industriais exigentes. Oferece boa resistência mecânica contra vibrações, impactos, poeira e umidade, sendo comum em sensores, câmeras e módulos de campo. Ajuda a manter o contato estável onde conectores comuns se soltariam.</li>
+
+                <li><strong>D-Sub 9 pinos:</strong> conector metálico clássico utilizado principalmente em comunicações seriais industriais, como RS-232 e RS-485. Não faz parte da padronização física convencional da Ethernet, mas aparece em interfaces de configuração, gateways e equipamentos de automação.</li>
+
+                <li><strong>LC e SC:</strong> conectores utilizados em cabos e transceptores de fibra óptica para alinhar com precisão os filamentos ópticos. O LC é compacto e muito usado em switches e painéis de alta densidade, enquanto o SC possui encaixe tipo push-pull bastante conhecido em redes ópticas.</li>
+
+                <li><strong>Bornes de rosca:</strong> terminais de ligação utilizados em painéis elétricos e equipamentos industriais para fixar condutores individuais com parafuso ou mola. Facilitam a organização dentro de quadros de comando e conexões de campo.</li>
+
+                <li><strong>Conectores pré-moldados:</strong> possuem corpo e vedação moldados de fábrica sobre o cabo, garantindo maior estanqueidade e resistência mecânica. Reduzem erros de montagem em campo e oferecem proteção contra umidade, poeira e óleos industriais.</li>
+            </ul>
 
             <hr>
 
-            <br>
-
             <h3>Topologias de rede</h3>
             <ul>
-                <li><strong>Barramento:</strong> todos os dispositivos compartilham uma mesma linha de comunicação.</li>
-                <li><strong>Estrela:</strong> os equipamentos são conectados a um ponto central, geralmente um switch. É uma das topologias mais utilizadas na Ethernet.</li>
-                <li><strong>Anel:</strong> os dispositivos são conectados formando um circuito fechado, permitindo a circulação das informações.</li>
-                <li><strong>Árvore:</strong> os equipamentos são organizados em ramificações, partindo de um ponto principal que se divide em outras conexões.</li>
-                <li><strong>Mesh (Malha):</strong> os dispositivos possuem múltiplas conexões entre si, permitindo caminhos alternativos para a transmissão de dados.</li>
+                <li><strong>Barramento:</strong> todos os dispositivos compartilham uma mesma linha principal de comunicação. Embora tenha sido marcante em redes antigas, hoje é menos comum na Ethernet corporativa porque uma falha ou desconexão no meio pode afetar o segmento.</li>
+                <img src="../img/topologia_barramento.jpg" alt="Topologia em barramento">
+
+                <li><strong>Estrela:</strong> os equipamentos são conectados individualmente a um ponto central, geralmente um switch. É uma das topologias mais utilizadas na Ethernet atual por facilitar a manutenção, o diagnóstico e a adição de novos nós sem derrubar toda a rede.</li>
+                <img src="../img/topologia_estrela.jpg" alt="Topologia em estrela conectada a um ponto central">
+
+                <li><strong>Anel:</strong> os dispositivos são interligados formando um circuito fechado, permitindo a circulação das informações. Em redes industriais, costuma ser associada a protocolos de redundância para manter a comunicação mesmo se um enlace for interrompido.</li>
+
+                <li><strong>Árvore:</strong> os equipamentos são organizados em ramificações hierárquicas a partir de um ponto principal que se divide em outros switches ou nós. É bastante usada para estruturar redes de prédios, andares e setores de uma planta.</li>
+                <img src="../img/topologia_arvore.jpg" alt="Topologia em árvore com ramificações">
+                <small>Fonte: <a href="https://blog.xpeducacao.com.br/topologias-de-rede/">xpeducacao</a></small>
+
+                <li><strong>Mesh (Malha):</strong> os dispositivos ou nós possuem múltiplas conexões entre si, criando caminhos alternativos para o tráfego de dados. Aumenta a resiliência da rede frente a falhas de rota, embora exija maior planejamento e gerenciamento.</li>
+                <img src="../img/topologia_mesh.jpg" alt="Topologia em malha com múltiplas interligações">
             </ul>
         </div>
 
-        <!-- 2.3 INTERFACE ELÉTRICA -->
         <div class="bloco01">
             <h2>Interface Elétrica e Transmissão de Sinais</h2>
             <p class="paragrafo_recuo">A interface elétrica define como os sinais são transmitidos entre os equipamentos, como a energia pode ser fornecida e quais medidas são utilizadas para evitar interferências durante a comunicação.</p>
 
-            <br>
-
             <hr>
-
-            <br>
 
             <h3>Sinalização e níveis elétricos</h3>
             <p class="paragrafo_recuo">A Ethernet utiliza sinais elétricos para transmitir informações pelos cabos de cobre e pulsos de luz quando utiliza fibra óptica.</p>
             <ul>
-                <li><strong>Sinal diferencial:</strong> utiliza dois condutores para transmitir sinais elétricos, ajudando a reduzir interferências externas.</li>
-                <li><strong>Manchester II:</strong> método de codificação utilizado em versões antigas da Ethernet, como a 10 Mbps.</li>
-                <li><strong>NRZ:</strong> método de codificação em que os níveis do sinal representam os bits transmitidos.</li>
-                <li><strong>Pulsos de luz:</strong> utilizados na fibra óptica para transportar informações por meio de sinais luminosos.</li>
-                <li><strong>RS485:</strong> interface elétrica diferencial muito utilizada em redes industriais, mas não faz parte da sinalização Ethernet convencional.</li>
-                <li><strong>4–20 mA:</strong> padrão de transmissão de sinais analógicos utilizado em sensores e instrumentos industriais, não sendo um método Ethernet.</li>
+                <li><strong>Sinal diferencial:</strong> utiliza dois condutores complementares para transmitir sinais elétricos, de modo que o receptor avalia a diferença entre eles. Isso ajuda a rejeitar ruídos de modo comum e melhora a confiabilidade em ambientes com interferência.</li>
+                <li><strong>Manchester II:</strong> método de codificação em que cada bit apresenta transição de nível no meio do intervalo, facilitando a sincronização de clock. Foi utilizado em versões antigas da Ethernet, como a 10 Mbps, sendo substituído por esquemas mais eficientes nas taxas altas.</li>
+                <li><strong>NRZ:</strong> método de codificação em que os níveis do sinal representam diretamente os valores lógicos transmitidos. Em padrões Ethernet mais rápidos, combina-se com técnicas de codificação de linha e multinível para aumentar a eficiência espectral.</li>
+                <li><strong>Pulsos de luz:</strong> utilizados na fibra óptica para transportar informações por meio de variações luminosas geradas por LEDs ou lasers. Permitem altas taxas de transmissão com baixa atenuação e sem condução elétrica direta entre os extremos.</li>
+                <li><strong>RS485:</strong> interface elétrica diferencial muito utilizada em redes industriais seriais, como Modbus RTU e PROFIBUS DP. Apesar de usar par diferencial, não faz parte da sinalização Ethernet convencional IEEE 802.3.</li>
+                <li><strong>4–20 mA:</strong> padrão clássico de transmissão de sinais analógicos em malha de corrente utilizado em sensores e atuadores industriais. É um método analógico de instrumentação e não um padrão de comunicação Ethernet.</li>
             </ul>
-            <br>
-
-            <br>
 
             <hr>
-
-            <br>
 
             <h3>Alimentação pelo barramento</h3>
             <p class="paragrafo_recuo">A Ethernet pode transmitir energia elétrica pelo mesmo cabo utilizado para enviar dados, dependendo dos equipamentos e padrões empregados.</p>
             <ul>
-                <li><strong>PoE (Power over Ethernet):</strong> permite transmitir energia e dados pelo mesmo cabo de rede, alimentando equipamentos compatíveis, como câmeras e pontos de acesso.</li>
-                <li><strong>Alimentação separada:</strong> os dados são transmitidos pelo cabo Ethernet, enquanto a energia é fornecida por uma fonte independente.</li>
+                <li><strong>PoE (Power over Ethernet):</strong> permite transmitir energia elétrica em corrente contínua e dados pelo mesmo cabo de par trançado. É muito prático para alimentar câmeras IP, pontos de acesso Wi-Fi e telefones ou sensores compatíveis sem puxar tomadas extras.</li>
+                <li><strong>Alimentação separada:</strong> os dados circulam pelo cabo Ethernet enquanto a energia elétrica é fornecida por fontes independentes dedicadas a cada equipamento. É a abordagem comum quando os dispositivos exigem tensões ou potências maiores ou não suportam PoE.</li>
             </ul>
-            <br>
-
-            <br>
 
             <hr>
-
-            <br>
 
             <h3>Isolação e proteção contra ruídos</h3>
             <p class="paragrafo_recuo">Em ambientes industriais, é importante proteger a comunicação contra interferências eletromagnéticas e diferenças de potencial elétrico.</p>
             <ul>
-                <li><strong>Blindagem:</strong> utiliza materiais metálicos para reduzir a entrada de interferências nos cabos.</li>
-                <li><strong>Aterramento:</strong> ajuda a controlar correntes elétricas indesejadas e contribui para a segurança da instalação.</li>
-                <li><strong>Isolamento galvânico:</strong> impede a ligação elétrica direta entre dois circuitos, ajudando a protegê-los contra diferenças de potencial.</li>
-                <li><strong>Proteção EMI:</strong> reduz os efeitos das interferências eletromagnéticas provocadas por motores, inversores e outros equipamentos.</li>
-                <li><strong>Segurança intrínseca (Ex i):</strong> limita a energia elétrica disponível em circuitos instalados em áreas com risco de explosão. O conceito FISCO é aplicado especificamente a sistemas Fieldbus.</li>
+                <li><strong>Blindagem:</strong> utiliza camadas metálicas (folha ou malha) para atenuar a entrada de interferências eletromagnéticas nos cabos e reduzir emissões. É relevante perto de inversores de frequência, contatores e motores.</li>
+                <li><strong>Aterramento:</strong> ajuda a controlar correntes elétricas indesejadas, estabilizar referências e contribuir para a segurança das pessoas e dos equipamentos. Deve ser projetado com cuidado para evitar loops de terra.</li>
+                <li><strong>Isolamento galvânico:</strong> impede a ligação elétrica direta entre dois circuitos, utilizando transformadores de pulso ou acoplamento óptico. Protege as interfaces contra diferenças de potencial e surtos transitórios.</li>
+                <li><strong>Proteção EMI:</strong> conjunto de práticas físicas e elétricas que reduz os efeitos das interferências eletromagnéticas geradas por equipamentos de potência. Envolve boas rotas de cabos, separação de circuitos e componentes adequados.</li>
+                <li><strong>Segurança intrínseca (Ex i):</strong> limita a energia elétrica e térmica disponível em circuitos instalados em áreas com atmosferas explosivas para impedir centelhamento ou aquecimento perigoso. Já o conceito FISCO aplica-se especificamente a sistemas Fieldbus.</li>
             </ul>
         </div>
 
-        <!-- 2.4 MAC -->
         <div class="bloco01">
             <h2>Protocolo de Enlace e Acesso ao Meio (MAC)</h2>
             <p class="paragrafo_recuo">Esta seção apresenta as regras utilizadas pela rede para controlar a comunicação entre os dispositivos e organizar as informações transmitidas.</p>
 
-            <br>
-
             <hr>
-
-            <br>
 
             <h3>Método de acesso</h3>
             <ul>
-                <li><strong>CSMA/CD:</strong> método utilizado nas versões antigas da Ethernet, principalmente em redes compartilhadas e Half-Duplex. O dispositivo verifica se o meio está livre antes de transmitir e identifica possíveis colisões.</li>
-                <li><strong>Mestre-Escravo:</strong> método em que um dispositivo principal controla a comunicação com os demais. É utilizado em alguns protocolos industriais, mas não é o método nativo de acesso da Ethernet.</li>
-                <li><strong>Full-Duplex:</strong> permite que os dispositivos enviem e recebam informações simultaneamente, sem colisões. É o modo utilizado na maioria das redes Ethernet modernas com switches.</li>
+                <li><strong>CSMA/CD:</strong> método utilizado nas versões antigas da Ethernet, principalmente em redes compartilhadas via hubs e em operação Half-Duplex. O dispositivo verifica se o meio está livre antes de transmitir e, se ocorrer colisão, aguarda um tempo aleatório antes de tentar novamente.</li>
+                <li><strong>Mestre-Escravo:</strong> modelo em que um nó principal coordena ou solicita a comunicação dos demais dispositivos. É comum em vários protocolos industriais seriais, mas não é o método nativo de acesso ao meio da Ethernet.</li>
+                <li><strong>Full-Duplex:</strong> permite que os dispositivos enviem e recebam informações simultaneamente em canais separados, eliminando colisões no enlace. É o modo padrão das redes Ethernet modernas interligadas por switches.</li>
             </ul>
-            <br>
-
-            <br>
 
             <hr>
 
-            <br>
-
             <h3>Estrutura do quadro Ethernet</h3>
-            <p class="paragrafo_recuo">A comunicação Ethernet organiza as informações em estruturas chamadas quadros (<em>frames</em>). Cada quadro possui campos específicos que identificam os dispositivos envolvidos, transportam os dados e permitem verificar possíveis erros.</p><br>
+            <p class="paragrafo_recuo">A comunicação Ethernet organiza as informações em estruturas chamadas quadros (<em>frames</em>). Cada quadro possui campos específicos que identificam os dispositivos envolvidos, transportam os dados e permitem verificar possíveis erros.</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Campo</th>
@@ -199,93 +189,63 @@
                     </tbody>
                 </table>
             </div>
-            <br>
 
-            <p class="paragrafo_recuo">O preâmbulo e o SFD são utilizados para preparar e sincronizar a comunicação. Já o FCS realiza a verificação de erros, ajudando a identificar quadros que foram recebidos com problemas.</p>
+            <p class="paragrafo_recuo">O preâmbulo e o SFD são utilizados para preparar e sincronizar a comunicação antes do início dos endereços. Já o FCS realiza a verificação de erros ao final do quadro, ajudando a descartar ou identificar quadros corrompidos durante a transmissão.</p>
         </div>
 
-        <!-- 2.5 DESEMPENHO -->
         <div class="bloco01">
             <h2>Parâmetros Operacionais e Desempenho</h2>
             <p class="paragrafo_recuo">Esta seção apresenta o desempenho da rede Ethernet, considerando sua velocidade de transmissão, alcance, tempo de resposta e aplicação dentro da automação industrial.</p>
 
-            <br>
-
             <hr>
-
-            <br>
 
             <h3>Taxa de transmissão</h3>
             <p class="paragrafo_recuo">A taxa de transmissão representa a quantidade de informações que uma rede consegue transmitir por segundo. Na Ethernet, ela é normalmente expressa em bits por segundo (bps).</p>
             <ul>
-                <li><strong>10 Mbps:</strong> Ethernet original, com transmissão de até 10 megabits por segundo.</li>
-                <li><strong>100 Mbps:</strong> Fast Ethernet, com velocidade de até 100 megabits por segundo.</li>
-                <li><strong>1 Gbps:</strong> Gigabit Ethernet, com velocidade de até 1 gigabit por segundo.</li>
-                <li><strong>10 Gbps:</strong> Ethernet de alta velocidade, utilizada em redes que exigem grande capacidade de transmissão.</li>
+                <li><strong>10 Mbps:</strong> Ethernet original, com transmissão de até 10 megabits por segundo. Foi importante na consolidação das redes locais, mas hoje é insuficiente para a maioria das aplicações de alto volume.</li>
+                <li><strong>100 Mbps:</strong> Fast Ethernet, com velocidade de até 100 megabits por segundo. Ainda é muito utilizada em diversos equipamentos e redes industriais que não exigem larguras de banda maiores.</li>
+                <li><strong>1 Gbps:</strong> Gigabit Ethernet, com velocidade de até 1 gigabit por segundo. É bastante comum em estações de trabalho, switches de acesso e interligações de rede corporativa.</li>
+                <li><strong>10 Gbps:</strong> Ethernet de alta velocidade, utilizada em backbones, servidores e redes que exigem grande capacidade de transmissão e menor latência.</li>
             </ul>
-            <br>
-
-            <br>
 
             <hr>
-
-            <br>
 
             <h3>Distância máxima</h3>
             <p class="paragrafo_recuo">A distância depende do meio de transmissão e do padrão Ethernet utilizado.</p>
             <ul>
-                <li><strong>Par trançado:</strong> geralmente possui alcance de até 100 metros por segmento.</li>
-                <img src="../img/par_trancado.jpg" alt=""><br>
-                <small>Fonte: <a href="https://materialpublic.imd.ufrn.br/curso/disciplina/4/19/2/7">materialpublic</a></small>
-                <li><strong>Fibra multimodo:</strong> pode alcançar centenas de metros, dependendo do padrão e do equipamento.</li>
-                <img src="../img/fibra_multimodo.jpg" alt=""><br>
-                <small>Fonte: <a href="https://loja.dicomp.com.br/cabo-optico-multimodo-mm-50125-eo-06-fibras-cog-prysmian/10797/p">dicomp</a></small><br><br>
-                <li><strong>Fibra monomodo:</strong> permite conexões de vários quilômetros, dependendo dos equipamentos utilizados.</li>
-                <img src="../img/fibra_monomodo.jpg" alt=""><br>
-                <small>Fonte: <a href="https://www.policabos.com.br/fibra-otica/cabo-optico-interno-externo/cabo-interno-externo-monomodo-12-fibras?srsltid=AY6E961H5e8pjwl_loUgAbbp7_s_tYrzeR8CPJw2UzeMVGWok4G7Kbyz">policabos</a></small>
-
+                <li><strong>Par trançado:</strong> geralmente possui alcance de até 100 metros por segmento em enlaces estruturados de cobre. Ultrapassar esse limite sem repetidores ou switches pode aumentar a atenuação e causar perda de pacotes.</li>
+                <li><strong>Fibra multimodo:</strong> pode alcançar centenas de metros ou até cerca de 1–2 km, dependendo do padrão óptico e do equipamento. É indicada para interligar áreas dentro de um mesmo complexo ou edifício.</li>
+                <li><strong>Fibra monomodo:</strong> permite conexões de vários quilômetros a dezenas de quilômetros, dependendo dos transceptores utilizados. É ideal para longas distâncias entre unidades ou instalações distantes.</li>
             </ul>
-            <br>
-
-            <br>
 
             <hr>
-
-            <br>
 
             <h3>Determinismo e tempo de ciclo</h3>
             <p class="paragrafo_recuo">O determinismo está relacionado à capacidade de uma rede transmitir informações dentro de um intervalo de tempo previsível.</p>
             <ul>
-                <li><strong>Ethernet convencional:</strong> não garante, por si só, um tempo de resposta rigorosamente previsível para aplicações de tempo real.</li>
-                <li><strong>Ethernet industrial:</strong> tecnologias como PROFINET IRT e EtherCAT oferecem mecanismos específicos para melhorar a precisão temporal e permitir comunicação determinística.</li>
+                <li><strong>Ethernet convencional:</strong> não garante, por si só, um tempo de resposta rigorosamente previsível para aplicações de tempo real crítico. Filas em switches, tráfego concorrente e variações de processamento podem gerar latência variável.</li>
+                <li><strong>Ethernet industrial:</strong> protocolos como PROFINET IRT e EtherCAT adicionam mecanismos específicos de agendamento e processamento para garantir determinismo e ciclos curtos. Isso permite aplicações industriais exigentes, como controle de movimento e sincronização de eixos.</li>
             </ul>
-            <br>
-
-            <br>
 
             <hr>
 
-            <br>
-
             <h3>Nível na pirâmide da automação</h3>
-
             <p class="paragrafo_recuo">A Ethernet pode ser utilizada em diferentes níveis da pirâmide da automação, conectando equipamentos e sistemas responsáveis pelo controle e gerenciamento dos processos.</p>
 
-            <img src="../img/piramide_automacao.jpg" alt=""><br>
-            <small>Fonte: <a href="https://www.hitecnologia.com.br/como-funcionam-as-5-camadas-da-automacao-industrial/">hitecnologia</a></small><br><br>
+            <img src="../img/piramide_automacao.jpg" alt="Pirâmide da automação industrial">
+            <small>Fonte: <a href="https://www.hitecnologia.com.br/como-funcionam-as-5-camadas-da-automacao-industrial/">hitecnologia</a></small>
 
             <ul>
-                <li><strong>Nível 0 – Sensores e atuadores:</strong> coleta informações do processo e executa ações físicas.</li>
-                <li><strong>Nível 1 – Controle:</strong> comunicação com CLPs e controladores responsáveis pela automação.</li>
-                <li><strong>Nível 2 – Supervisão:</strong> conexão com sistemas supervisórios (SCADA), utilizados para monitorar e controlar processos.</li>
-                <li><strong>Nível 3 – Gestão da produção:</strong> integração com sistemas MES, responsáveis pelo acompanhamento da produção.</li>
-                <li><strong>Nível 4 – Gestão empresarial:</strong> comunicação com sistemas ERP, utilizados no gerenciamento geral da empresa.</li>
+                <li><strong>Nível 0 – Sensores e atuadores:</strong> coleta informações físicas do processo e executa ações mecânicas ou elétricas. Em soluções modernas, pode contar com dispositivos ou gateways inteligentes conectados à rede.</li>
+                <li><strong>Nível 1 – Controle:</strong> realiza a comunicação com CLPs e controladores responsáveis pela lógica de automação e comando. Exige boa confiabilidade e resposta adequada ao processo.</li>
+                <li><strong>Nível 2 – Supervisão:</strong> faz a conexão com sistemas supervisórios (SCADA) e IHMs, utilizados para monitorar, alarmar e operar processos. Permite visualizar variáveis e históricos em tempo real.</li>
+                <li><strong>Nível 3 – Gestão da produção:</strong> integra os dados de chão de fábrica a sistemas MES, responsáveis pelo acompanhamento da produção, qualidade e rastreabilidade. Ajuda a alinhar execução e planejamento.</li>
+                <li><strong>Nível 4 – Gestão empresarial:</strong> conecta a operação aos sistemas ERP, utilizados no gerenciamento administrativo, logístico e financeiro da empresa. Viabiliza a tomada de decisão corporativa com base nos dados da planta.</li>
             </ul>
-            <br>
         </div>
     </main>
 
-    <footer><br><br><br>
+    <footer>
         <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
     </footer>
 </body>

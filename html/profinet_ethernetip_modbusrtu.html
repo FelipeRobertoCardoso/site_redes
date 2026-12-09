@@ -41,27 +41,19 @@
         <div class="bloco01">
             <h1>PROFINET, ETHERNET/IP E MODBUS RTU</h1>
             <p class="paragrafo_recuo">Clique em um protocolo para ir direto até ele:</p>
-            <ul>
+            <ul class="atalhos-protocolos">
                 <li><a href="#profinet">PROFINET</a></li>
                 <li><a href="#ethernet-ip">EtherNet/IP</a></li>
                 <li><a href="#modbus-rtu">Modbus RTU</a></li>
             </ul>
         </div>
-        <br><br>
-
-        <!-- ===================== PROFINET ===================== -->
+<!-- ===================== PROFINET ===================== -->
         <div class="bloco01">
             <h2 id="profinet">PROFINET</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O PROFINET é um protocolo de comunicação industrial baseado em Ethernet, desenvolvido para conectar equipamentos utilizados em sistemas de automação. Ele permite a troca de informações entre CLPs, sensores, atuadores, inversores de frequência e sistemas supervisórios.</p>
             <p class="paragrafo_recuo">É bastante utilizado em ambientes industriais por oferecer comunicação em alta velocidade, integração entre diferentes equipamentos e recursos de comunicação em tempo real. Também permite conectar os sistemas de controle às redes corporativas, contribuindo para a integração dos processos industriais.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">O PROFINET utiliza a infraestrutura Ethernet para conectar os equipamentos industriais. Pode funcionar com cabos de cobre ou fibra óptica, dependendo da distância e das condições do ambiente.</p>
 
@@ -90,10 +82,7 @@
                 <li><strong>Anel:</strong> os dispositivos formam um circuito fechado, podendo utilizar mecanismos de redundância para manter a comunicação em caso de falha.</li>
                 <li><strong>Árvore:</strong> a rede é dividida em ramificações, conectando diferentes setores da instalação.</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">O PROFINET utiliza sinais elétricos em cabos de cobre ou sinais luminosos em fibras ópticas. Sua comunicação é baseada na infraestrutura Ethernet, permitindo a transmissão rápida de informações entre os equipamentos.</p>
 
@@ -122,10 +111,7 @@
                 <li><strong>Isolamento galvânico:</strong> pode ser utilizado nas interfaces dos equipamentos para proteger circuitos contra diferenças de potencial.</li>
                 <li><strong>Proteção EMI:</strong> reduz os efeitos de interferências provocadas por motores, inversores e outros equipamentos industriais.</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">O PROFINET utiliza a estrutura de comunicação Ethernet e possui mecanismos específicos para organizar a transmissão de dados entre controladores e dispositivos.</p>
 
@@ -142,13 +128,8 @@
             <h4>Estrutura do quadro/mensagem</h4>
             <p class="paragrafo_recuo">O PROFINET utiliza quadros Ethernet para transportar suas informações. Na comunicação em tempo real, o campo EtherType identifica os quadros PROFINET RT com o valor hexadecimal 0x8892.</p>
             <p class="paragrafo_recuo">Os dados incluem informações de controle, identificação dos dispositivos, dados de entrada e saída e mecanismos de verificação de erros da estrutura Ethernet.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
-
-            <br>
             <h4>Taxa de transmissão (Baud Rate / Bandwidth)</h4>
             <ul>
                 <li><strong>100 Mbps:</strong> velocidade bastante utilizada em instalações PROFINET.</li>
@@ -181,22 +162,14 @@
                 <li><strong>Nível 4 – Gestão empresarial:</strong> pode integrar informações industriais às redes corporativas e sistemas ERP.</li>
             </ul>
         </div>
-        <br><br>
-
-        <!-- ===================== ETHERNET/IP ===================== -->
+<!-- ===================== ETHERNET/IP ===================== -->
         <div class="bloco01">
             <h2 id="ethernet-ip">EtherNet/IP</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O EtherNet/IP é um protocolo de comunicação industrial baseado na tecnologia Ethernet e no conjunto de protocolos TCP/IP. Seu nome significa Ethernet Industrial Protocol.</p>
             <p class="paragrafo_recuo">Ele utiliza o protocolo CIP (Common Industrial Protocol) para permitir a comunicação entre CLPs, sensores, atuadores, inversores de frequência e outros equipamentos industriais.</p>
             <p class="paragrafo_recuo">É utilizado em sistemas de automação que necessitam integrar diferentes dispositivos e compartilhar informações de controle, configuração e diagnóstico. Uma de suas principais características é utilizar uma infraestrutura Ethernet convencional, acrescentando recursos específicos para a comunicação industrial.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">O EtherNet/IP utiliza os mesmos meios físicos da Ethernet convencional, permitindo a instalação de redes industriais com cabos de cobre e fibra óptica.</p>
 
@@ -226,10 +199,7 @@
                 <li><strong>Árvore:</strong> organiza a rede em diferentes ramificações.</li>
                 <li><strong>Mesh (Malha):</strong> pode ser implementada com múltiplas conexões e equipamentos de rede apropriados.</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">O EtherNet/IP utiliza sinais elétricos em cabos de cobre e pulsos luminosos em fibras ópticas. A transmissão segue os padrões físicos da Ethernet.</p>
 
@@ -258,10 +228,7 @@
                 <li><strong>Isolamento galvânico:</strong> pode proteger as interfaces de comunicação contra diferenças de potencial.</li>
                 <li><strong>Proteção EMI:</strong> reduz os efeitos de interferências produzidas por motores e inversores.</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">O EtherNet/IP utiliza a estrutura Ethernet para transportar mensagens do protocolo CIP, responsável pela comunicação entre os equipamentos industriais.</p>
 
@@ -285,13 +252,8 @@
                 <li><strong>Dados:</strong> transportam informações de controle, configuração e diagnóstico.</li>
                 <li><strong>Verificação de erros:</strong> utiliza os mecanismos presentes nas camadas Ethernet e de transporte.</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
-
-            <br>
             <h4>Taxa de transmissão (Baud Rate / Bandwidth)</h4>
             <ul>
                 <li><strong>10 Mbps:</strong> velocidade presente em equipamentos e instalações Ethernet mais antigos.</li>
@@ -321,22 +283,14 @@
                 <li><strong>Nível 4 – Gestão empresarial:</strong> permite compartilhar informações com sistemas corporativos e plataformas de gerenciamento.</li>
             </ul>
         </div>
-        <br><br>
-
-        <!-- ===================== MODBUS RTU ===================== -->
+<!-- ===================== MODBUS RTU ===================== -->
         <div class="bloco01">
             <h2 id="modbus-rtu">Modbus RTU</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O MODBUS é um dos protocolos de comunicação industrial mais utilizados há décadas, com origem em 1979 pela empresa Modicon (Schneider Electric), desenvolvido para permitir a troca de dados entre dispositivos de controle — como sensores, atuadores e CLPs — de forma segura e confiável.</p>
             <p class="paragrafo_recuo">O Modbus RTU (Remote Terminal Unit) é um protocolo de comunicação serial aberto e amplamente aplicado na automação industrial para conectar um dispositivo mestre a unidades terminais remotas ou escravos, trocando dados da instrumentação com dispositivos de campo, CLPs, sistemas de supervisão (SCADA), bancos de dados e sistemas ciberfísicos.</p>
             <p class="paragrafo_recuo">Na arquitetura mestre/escravo (cliente-servidor), o mestre inicia a comunicação e solicita informações ou envia comandos aos escravos conectados, que respondem individualmente conforme seu endereço.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">O Modbus RTU opera principalmente sobre interfaces seriais, destacando-se o padrão RS-485 para redes multiponto em ambientes industriais e o RS-232 para ligações ponto a ponto de curta distância.</p>
 
@@ -363,10 +317,7 @@
                 <li><strong>Barramento linear multiponto (daisy-chain):</strong> topologia padrão do Modbus RTU sobre RS-485, interligando os dispositivos em sequência ao longo do barramento principal, suportando até 32 cargas unitárias padrão (UL) por segmento sem repetidores e até 247 endereços lógicos de escravos.</li>
                 <li><strong>Ligação ponto a ponto:</strong> utilizada no padrão RS-232 entre dois dispositivos (por exemplo, mestre e escravo ou interface de configuração).</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">No RS-485, o Modbus RTU utiliza transmissão diferencial half-duplex a 2 fios, o que confere alta imunidade a ruídos em comparação a sinais referenciados ao terra como no RS-232.</p>
 
@@ -397,10 +348,7 @@
                 <li><strong>Aterramento em ponto único:</strong> evita laços de terra (ground loops) e correntes parasitas entre equipamentos distantes com potenciais de terra diferentes.</li>
                 <li><strong>Isolação galvânica:</strong> separa eletricamente os circuitos de comunicação e interfaces de campo para bloquear surtos e diferenças de potencial perigosas.</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">Na camada de enlace, o Modbus RTU organiza o tráfego de forma ordenada para que apenas um dispositivo transmita por vez no barramento serial compartilhado.</p>
 
@@ -421,7 +369,7 @@
             <p class="paragrafo_recuo">O quadro completo (ADU serial) possui tamanho máximo de 256 bytes e contém a PDU (Código de Função + Dados) encapsulada com o endereço do escravo e a verificação de integridade:</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Campo</th>
@@ -437,11 +385,7 @@
                     </tbody>
                 </table>
             </div>
-            <br>
-
-            <br>
-            <hr>
-            <br>
+<hr>
             <h3>Camada de Aplicação: Modelo de Dados, Registradores e Funções</h3>
             <p class="paragrafo_recuo">Na camada de aplicação, o Modbus organiza as informações do dispositivo em quatro tabelas clássicas de dados, acessadas por códigos de função específicos.</p>
 
@@ -450,7 +394,7 @@
             <p class="paragrafo_recuo">Na nomenclatura clássica do Modbus, o endereçamento lógico costuma ser apresentado com prefixos de tabela (1-based na documentação, como 0xxxx, 1xxxx, 3xxxx e 4xxxx), enquanto no protocolo o endereço enviado no quadro começa em 0 (0-based, de 0x0000 a 0xFFFF), exigindo atenção ao deslocamento de índice na implementação:</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Tabela / Tipo de Dado</th>
@@ -467,10 +411,7 @@
                     </tbody>
                 </table>
             </div>
-            <br>
-
-            <br>
-            <h4>Representação de tipos avançados</h4>
+<h4>Representação de tipos avançados</h4>
             <p class="paragrafo_recuo">Como cada registrador Modbus possui 16 bits, valores de 32 bits — como inteiros longos (32 bits) ou números em ponto flutuante IEEE 754 — são armazenados em dois registradores consecutivos (Holding ou Input Registers). Na integração entre equipamentos e sistemas supervisórios, é fundamental verificar a ordem dos bytes (endianness) e a ordem das palavras de 16 bits (word swap), pois diferentes fabricantes podem armazenar a palavra mais significativa (MSW) ou menos significativa (LSW) primeiro.</p>
 
             <br>
@@ -495,13 +436,8 @@
                 <li><strong>03 – Valor de Dados Ilegal (Illegal Data Value):</strong> o valor contido no campo de dados é inválido ou está fora dos limites aceitos pelo protocolo/dispositivo.</li>
                 <li><strong>04 – Falha no Dispositivo Escravo (Slave Device Failure):</strong> ocorreu uma falha irrecuperável no escravo enquanto tentava executar a ação solicitada.</li>
             </ul>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais, Desempenho e Segurança em Cibersistemas</h3>
-
-            <br>
             <h4>Configuração serial e taxa de transmissão (baud rate)</h4>
             <p class="paragrafo_recuo">A interface serial UART deve ser configurada de forma idêntica em todos os nós da rede, tipicamente utilizando 8 data bits, paridade (Even, Odd ou None) e 1 ou 2 stop bits (por exemplo, 8N1 ou 8E1), com velocidades padrão usuais de 9.600 bps a 115.200 bps (podendo variar conforme o hardware).</p>
 
@@ -516,15 +452,12 @@
             <br>
             <h4>Vulnerabilidades e segurança cibernética</h4>
             <p class="paragrafo_recuo">O Modbus RTU não possui autenticação, autorização ou criptografia nativas, o que o torna vulnerável a escuta, adulteração e injeção de comandos maliciosos caso o barramento físico RS-485 seja acessado ou comprometido. Em cibersistemas, a mitigação envolve controle de acesso físico a painéis e cabeamento, segmentação de rede, uso de gateways/firewalls industriais com monitoramento de tráfego e validação rigorosa de comandos críticos.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Introdução ao Modbus ASCII e Comparativo Técnico com Modbus RTU</h3>
             <p class="paragrafo_recuo">O Modbus ASCII é uma variante serial que converte cada byte da mensagem em dois caracteres ASCII hexadecimais legíveis, delimitando cada quadro com o caractere de início dois-pontos ':' (0x3A) e o encerramento CR/LF (0x0D 0x0A), permitindo intervalos de até 1 segundo entre caracteres e empregando verificação de erro por LRC (Longitudinal Redundancy Check) em vez do CRC-16 binário do RTU.</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Critério</th>
@@ -542,11 +475,7 @@
                     </tbody>
                 </table>
             </div>
-            <br>
-
-            <br>
-            <hr>
-            <br>
+<hr>
             <h3>Estudo de Caso / Decodificação Prática de Quadro</h3>
             <p class="paragrafo_recuo">Considere uma leitura de 2 Holding Registers a partir do endereço de protocolo 0x0000 no escravo de endereço 0x01 utilizando a função 0x03 (Read Holding Registers):</p>
             <ul>
@@ -573,8 +502,8 @@
         </div>
     </main>
 
-    <footer><br><br><br>
-        <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
+    <footer>
+<a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
     </footer>
 </body>
 

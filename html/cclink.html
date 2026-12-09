@@ -41,7 +41,7 @@
         <div class="bloco01">
             <h1>CC-LINK (CONTROL &amp; COMMUNICATION LINK)</h1>
             <p class="paragrafo_recuo">Clique em uma seção para ir direto até ela:</p>
-            <ul>
+            <ul class="atalhos-protocolos">
                 <li><a href="#introducao">Introdução</a></li>
                 <li><a href="#estrutura-fisica">Estrutura Física e Cabeamento</a></li>
                 <li><a href="#interface-eletrica">Interface Elétrica e Transmissão de Sinais</a></li>
@@ -49,27 +49,18 @@
                 <li><a href="#parametros-operacionais">Parâmetros Operacionais e Desempenho</a></li>
             </ul>
         </div>
-        <br>
 
         <!-- ===================== CC-LINK ===================== -->
         <div class="bloco01">
             <h2 id="cclink">CC-Link</h2>
-
-            <br>
             <hr>
-            <br>
             <h3 id="introducao">Introdução</h3>
             <p class="paragrafo_recuo">O CC-Link (Control &amp; Communication Link) é uma rede de comunicação industrial desenvolvida para conectar controladores, módulos de entrada e saída, sensores, atuadores e outros dispositivos utilizados em sistemas de automação.</p>
             <p class="paragrafo_recuo">A tecnologia foi desenvolvida originalmente pela Mitsubishi Electric e posteriormente passou a ser mantida pela CC-Link Partner Association (CLPA), organização responsável pela evolução e padronização da tecnologia.</p>
             <p class="paragrafo_recuo">O CC-Link é utilizado principalmente em linhas de produção, máquinas industriais, sistemas de montagem, equipamentos de transporte e processos automatizados que necessitam de comunicação rápida e organizada entre diferentes dispositivos.</p>
             <p class="paragrafo_recuo">Existem diferentes versões da tecnologia, incluindo o CC-Link tradicional, baseado em comunicação serial RS-485, e as versões CC-Link IE, que utilizam Ethernet industrial e oferecem velocidades superiores.</p>
-
-            <br>
             <hr>
-            <br>
             <h3 id="estrutura-fisica">Estrutura Física e Cabeamento</h3>
-
-            <br>
             <h4>Meio de Transmissão</h4>
             <p class="paragrafo_recuo">Na versão tradicional do CC-Link, o meio de transmissão é um cabo industrial de par trançado com três condutores, sendo normalmente utilizado um cabo específico com blindagem.</p>
             <p class="paragrafo_recuo">Esse cabo permite a comunicação entre os dispositivos por meio de sinais diferenciais compatíveis com o padrão RS-485.</p>
@@ -85,13 +76,8 @@
             <p class="paragrafo_recuo">O CC-Link tradicional utiliza principalmente a topologia de barramento linear, na qual os equipamentos são conectados ao mesmo cabo de comunicação.</p>
             <p class="paragrafo_recuo">Já as versões CC-Link IE permitem diferentes configurações, incluindo estrela, linha e anel, dependendo da tecnologia utilizada.</p>
             <p class="paragrafo_recuo">A topologia em anel é especialmente interessante para aplicações que necessitam de maior disponibilidade da comunicação e mecanismos de redundância.</p>
-
-            <br>
             <hr>
-            <br>
             <h3 id="interface-eletrica">Interface Elétrica e Transmissão de Sinais</h3>
-
-            <br>
             <h4>Sinalização e Níveis</h4>
             <p class="paragrafo_recuo">O CC-Link tradicional utiliza transmissão diferencial baseada no padrão RS-485, permitindo que os dispositivos transmitam informações digitais por meio de dois condutores de comunicação.</p>
             <p class="paragrafo_recuo">Esse tipo de sinalização apresenta boa imunidade às interferências eletromagnéticas, sendo adequado para instalações industriais.</p>
@@ -109,13 +95,8 @@
             <p class="paragrafo_recuo">A versão tradicional utiliza cabos blindados para reduzir os efeitos das interferências eletromagnéticas presentes em ambientes industriais.</p>
             <p class="paragrafo_recuo">É necessário realizar corretamente a instalação da blindagem, o aterramento e a utilização dos resistores de terminação nas extremidades do barramento.</p>
             <p class="paragrafo_recuo">Nas versões que utilizam fibra óptica, existe isolamento elétrico entre os dispositivos conectados, além de maior imunidade às interferências eletromagnéticas.</p>
-
-            <br>
             <hr>
-            <br>
             <h3 id="protocolo-enlace">Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
-
-            <br>
             <h4>Método de Acesso ao Meio</h4>
             <p class="paragrafo_recuo">O CC-Link tradicional utiliza um sistema de comunicação denominado Broadcast Polling.</p>
             <p class="paragrafo_recuo">Nesse método, a estação mestre realiza a coordenação da comunicação, enviando informações e organizando a participação das estações conectadas à rede.</p>
@@ -129,13 +110,8 @@
             <p class="paragrafo_recuo">As mensagens possuem informações de controle, identificação das estações, dados transmitidos e mecanismos de verificação de erros.</p>
             <p class="paragrafo_recuo">O protocolo utiliza CRC para verificar a integridade das informações recebidas, permitindo identificar erros provocados por interferências ou problemas na transmissão.</p>
             <p class="paragrafo_recuo">Também possui áreas de dados específicas para informações de entrada e saída remotas, permitindo que os controladores compartilhem estados de sensores, comandos de atuadores e valores de registradores.</p>
-
-            <br>
             <hr>
-            <br>
             <h3 id="parametros-operacionais">Parâmetros Operacionais e Desempenho</h3>
-
-            <br>
             <h4>Taxa de Transmissão</h4>
             <p class="paragrafo_recuo">O CC-Link tradicional suporta diferentes velocidades de comunicação:</p>
             <ul>
@@ -173,8 +149,8 @@
         </div>
     </main>
 
-    <footer><br><br><br>
-        <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
+    <footer>
+<a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
     </footer>
 </body>
 

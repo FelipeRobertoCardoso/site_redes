@@ -41,96 +41,80 @@
         <div class="bloco01">
             <h1>FOUNDATION FIELDBUS (H1 E HSE), AS-i (ACTUATOR SENSOR INTERFACE) E IO-LINK</h1>
             <p class="paragrafo_recuo">Clique em um protocolo para ir direto até ele:</p>
-            <ul>
+            <ul class="atalhos-protocolos">
                 <li><a href="#foundation-fieldbus">FOUNDATION Fieldbus (H1 e HSE)</a></li>
                 <li><a href="#asi">AS-i (Actuator Sensor Interface)</a></li>
                 <li><a href="#io-link">IO-Link</a></li>
                 <li><a href="#comparacao">Comparação geral das três tecnologias</a></li>
             </ul>
         </div>
-        <br>
 
         <!-- ===================== FOUNDATION FIELDBUS ===================== -->
         <div class="bloco01">
             <h2 id="foundation-fieldbus">FOUNDATION Fieldbus (H1 e HSE)</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O FOUNDATION Fieldbus é um protocolo de comunicação digital desenvolvido especialmente para a automação de processos industriais, sendo muito utilizado em setores como petróleo e gás, indústrias químicas, petroquímicas, farmacêuticas e de alimentos. Sua principal característica é permitir a comunicação digital entre instrumentos de campo, controladores e sistemas de supervisão, possibilitando que informações de medição, diagnóstico e controle sejam transmitidas por uma mesma infraestrutura de comunicação.</p>
             <p class="paragrafo_recuo">A tecnologia possui duas versões principais: H1 e HSE. O FOUNDATION Fieldbus H1 é destinado principalmente à comunicação no nível de campo, conectando instrumentos como transmissores de pressão, temperatura, vazão e válvulas de controle. Já o HSE (High Speed Ethernet) utiliza Ethernet de alta velocidade para interligar controladores, sistemas de automação, dispositivos de entrada e saída e segmentos H1.</p>
             <p class="paragrafo_recuo">Uma característica importante do FOUNDATION Fieldbus é permitir que parte das funções de controle seja executada diretamente nos instrumentos, diminuindo a dependência de um controlador central.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">A estrutura física muda bastante entre as duas versões: o H1 usa um cabo de instrumentação que também leva energia aos equipamentos, enquanto o HSE aproveita a infraestrutura Ethernet.</p>
 
             <br>
-            <h4>Meio de transmissão</h4><br>
+            <h4>Meio de transmissão</h4>
             <p class="paragrafo_recuo">Na versão H1, o meio de transmissão é um cabo de par trançado, geralmente com blindagem, utilizado para transportar simultaneamente os dados digitais e a alimentação elétrica dos dispositivos conectados. Esse tipo de cabeamento é projetado para ambientes industriais, nos quais podem existir interferências eletromagnéticas provocadas por motores, inversores de frequência e equipamentos elétricos.</p>
             <p class="paragrafo_recuo">Na versão HSE, a comunicação utiliza cabeamento Ethernet, normalmente par trançado de categoria adequada à instalação, como Cat5e, podendo também utilizar fibra óptica em aplicações que exigem maiores distâncias ou imunidade a interferências eletromagnéticas.</p>
 
             <br>
-            <h4>Conectores padronizados</h4><br>
+            <h4>Conectores padronizados</h4>
             <p class="paragrafo_recuo">Na versão H1, são utilizados bornes de conexão, terminais industriais e caixas de junção apropriadas para cabos de instrumentação. A conexão deve respeitar a polaridade e as características elétricas do barramento.</p>
             <p class="paragrafo_recuo">Na versão HSE, são utilizados conectores Ethernet, principalmente RJ45, além de conectores ópticos, como LC e SC, quando a instalação utiliza fibra óptica.</p>
 
             <br>
-            <h4>Topologias suportadas</h4><br>
+            <h4>Topologias suportadas</h4>
             <p class="paragrafo_recuo">O FOUNDATION Fieldbus H1 permite diferentes configurações físicas, como barramento linear, ponto a ponto, árvore e estrela, sendo bastante comum a utilização de um cabo principal (trunk) com derivações (spurs) para os instrumentos. Em configurações típicas, um segmento H1 pode conectar até 32 dispositivos, dependendo da alimentação e das condições da instalação.</p>
             <img src="../img/topologia_barramento.jpg" alt="Topologia em barramento: instrumentos ligados a um cabo principal com derivações" width="520">
             <br>
             <p class="paragrafo_recuo">A versão HSE permite topologias de estrela, linha e outras configurações utilizadas em redes Ethernet industriais, com o auxílio de switches e dispositivos de interligação.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">Esta seção mostra como os sinais são representados, como a energia chega aos instrumentos e que cuidados garantem a confiabilidade da comunicação.</p>
 
             <br>
-            <h4>Sinalização e níveis</h4><br>
+            <h4>Sinalização e níveis</h4>
             <p class="paragrafo_recuo">No FOUNDATION Fieldbus H1, a transmissão ocorre por sinal digital diferencial sobre o par trançado, utilizando codificação Manchester, no sistema conhecido como MBP (Manchester Bus Powered). A velocidade de comunicação é de 31,25 kbit/s. Essa codificação permite que o sinal de sincronismo seja incorporado aos próprios dados transmitidos, facilitando a identificação dos bits pelos dispositivos.</p>
             <p class="paragrafo_recuo">Na versão HSE, são utilizados os sinais elétricos ou ópticos definidos pelos padrões Ethernet IEEE 802.3, com velocidade de comunicação de 100 Mbit/s.</p>
 
             <br>
-            <h4>Alimentação pelo barramento</h4><br>
+            <h4>Alimentação pelo barramento</h4>
             <p class="paragrafo_recuo">Uma das principais vantagens do H1 é permitir que os instrumentos recebam alimentação elétrica pelo mesmo par de fios utilizado para transmitir os dados. Dessa maneira, é possível reduzir a quantidade de cabos necessários para conectar os instrumentos de campo. Para isso, o segmento utiliza fontes e condicionadores específicos, que mantêm as características elétricas do barramento.</p>
             <p class="paragrafo_recuo">Na versão HSE, a alimentação dos equipamentos normalmente é realizada por uma infraestrutura separada. Entretanto, podem ser utilizadas soluções Ethernet com PoE, desde que os equipamentos sejam compatíveis.</p>
 
             <br>
-            <h4>Isolação e proteção contra ruídos</h4><br>
+            <h4>Isolação e proteção contra ruídos</h4>
             <p class="paragrafo_recuo">O H1 utiliza cabos apropriados para instrumentação, com blindagem e aterramento realizados conforme as recomendações de instalação. Também utiliza terminadores específicos nas extremidades dos segmentos para evitar reflexões e distorções dos sinais.</p>
             <p class="paragrafo_recuo">Outra característica importante é o suporte a aplicações em áreas classificadas, incluindo técnicas de segurança intrínseca (Ex i) e o conceito FISCO (Fieldbus Intrinsically Safe Concept), que permite projetar segmentos de comunicação com limitações controladas de energia para utilização em atmosferas potencialmente explosivas.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">Aqui estão as regras que definem quem pode transmitir e como as mensagens são organizadas em cada versão.</p>
 
             <br>
-            <h4>Método de acesso ao meio</h4><br>
+            <h4>Método de acesso ao meio</h4>
             <p class="paragrafo_recuo">Na versão H1, o acesso ao barramento é coordenado por um mecanismo chamado LAS (Link Active Scheduler). Esse mecanismo organiza as transmissões e determina quais dispositivos podem transmitir em determinados momentos, evitando que vários instrumentos transmitam simultaneamente.</p>
             <p class="paragrafo_recuo">O sistema também permite comunicação entre dispositivos sem depender exclusivamente do controlador central, possibilitando estratégias de controle distribuído. Os dados de processo podem ser transmitidos pelo modelo Publisher/Subscriber (Publicador/Assinante), enquanto as operações de configuração e consulta seguem a relação Mestre/Escravo (Master/Slave).</p>
             <p class="paragrafo_recuo">Na versão HSE, o acesso ao meio segue o funcionamento das redes Ethernet, utilizando switches e comunicação full-duplex para reduzir colisões e melhorar o desempenho.</p>
 
             <br>
-            <h4>Estrutura do quadro/mensagem</h4><br>
+            <h4>Estrutura do quadro/mensagem</h4>
             <p class="paragrafo_recuo">Na versão H1, as mensagens possuem campos de identificação, controle, endereçamento, dados e verificação de integridade. A organização dos quadros permite identificar os dispositivos envolvidos e controlar a transmissão das informações.</p>
             <p class="paragrafo_recuo">A comunicação pode ocorrer por meio de mecanismos de publicação e assinatura (Publisher/Subscriber), nos quais um dispositivo disponibiliza informações, como a medição de um sensor, e outros dispositivos recebem os dados correspondentes.</p>
             <p class="paragrafo_recuo">Na versão HSE, os dados são transmitidos em quadros Ethernet, contendo endereços MAC de origem e destino, informações de controle e dados úteis, além do campo de verificação FCS baseado em CRC.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
             <p class="paragrafo_recuo">Esta seção apresenta a velocidade, o alcance, o comportamento no tempo e o lugar de cada versão na pirâmide da automação.</p>
 
             <br>
-            <h4>Taxa de transmissão</h4><br>
+            <h4>Taxa de transmissão</h4>
             <ul>
                 <li><strong>H1:</strong> 31,25 kbit/s.</li>
                 <li><strong>HSE:</strong> 100 Mbit/s.</li>
@@ -143,164 +127,138 @@
             <p class="paragrafo_recuo">Na versão HSE, utilizando Ethernet sobre par trançado 100BASE-TX, a distância padrão entre equipamentos é de até 100 metros por enlace. Com fibra óptica e equipamentos apropriados, é possível alcançar distâncias maiores.</p>
 
             <br>
-            <h4>Determinismo e tempo de ciclo</h4><br>
+            <h4>Determinismo e tempo de ciclo</h4>
             <p class="paragrafo_recuo">O H1 apresenta comportamento determinístico, pois o LAS organiza as transmissões periódicas dos dispositivos e permite estabelecer tempos de comunicação previsíveis. Isso é importante para aplicações de controle de processos que exigem atualização regular das variáveis.</p>
             <p class="paragrafo_recuo">O HSE possui maior velocidade de transmissão, mas seu comportamento depende da arquitetura Ethernet utilizada, do carregamento da rede e dos mecanismos de gerenciamento do tráfego.</p>
 
             <br>
-            <h4>Nível na pirâmide da automação</h4><br>
+            <h4>Nível na pirâmide da automação</h4>
             <p class="paragrafo_recuo">O H1 atua principalmente no nível de campo, conectando sensores, transmissores e atuadores. O HSE atua principalmente nos níveis de controle e supervisão, interligando controladores, sistemas de automação e segmentos de campo.</p>
             <img src="../img/piramide_automacao.jpg" alt="Pirâmide da automação industrial com cinco níveis: sensores e atuadores, controle, supervisão, gestão da produção e gestão empresarial" width="760">
         </div>
-        <br>
 
         <!-- ===================== AS-i ===================== -->
         <div class="bloco01">
             <h2 id="asi">AS-i (Actuator Sensor Interface)</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O AS-i, conhecido como Actuator Sensor Interface, é uma rede industrial desenvolvida para simplificar a comunicação entre sensores, atuadores e sistemas de controle. Seu principal objetivo é substituir grandes quantidades de cabeamentos individuais por uma rede única, capaz de conectar diversos dispositivos de campo.</p>
             <p class="paragrafo_recuo">É muito utilizado em máquinas industriais, linhas de montagem, sistemas de transporte, esteiras, equipamentos de embalagem e instalações que possuem grande quantidade de sensores e atuadores digitais, como sensores de presença, botões, chaves de fim de curso, válvulas e sinalizadores.</p>
             <p class="paragrafo_recuo">Uma característica importante do AS-i é sua simplicidade de instalação. Os dispositivos são conectados diretamente a um cabo especial de formato achatado, que permite transportar simultaneamente os dados e a alimentação elétrica. A rede utiliza uma estrutura de comunicação baseada em um dispositivo mestre e vários dispositivos escravos.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">A estrutura do AS-i foi pensada para tornar a instalação rápida: um único cabo amarelo percorre a máquina e os dispositivos são conectados em qualquer ponto dele.</p>
 
             <br>
-            <h4>Meio de transmissão</h4><br>
+            <h4>Meio de transmissão</h4>
             <p class="paragrafo_recuo">O AS-i utiliza um cabo especial de dois condutores, normalmente identificado pela cor amarela, responsável pela transmissão de dados e alimentação elétrica dos dispositivos.</p>
             <p class="paragrafo_recuo">Esse cabo possui formato achatado e perfil mecânico específico, permitindo que os conectores perfurem sua isolação para estabelecer o contato elétrico. Essa característica facilita a instalação e permite adicionar ou remover dispositivos sem a necessidade de realizar grandes alterações na infraestrutura. O formato do cabo também impede a ligação com a polaridade invertida.</p>
             <p class="paragrafo_recuo">O cabo tradicional não necessita de blindagem, pois o sistema utiliza uma técnica de transmissão desenvolvida para proporcionar boa imunidade às interferências presentes em ambientes industriais.</p>
 
             <br>
-            <h4>Conectores padronizados</h4><br>
+            <h4>Conectores padronizados</h4>
             <p class="paragrafo_recuo">São utilizados conectores de perfuração de isolação, conhecidos como conectores de penetração, que permitem conectar sensores, atuadores e módulos diretamente ao cabo amarelo.</p>
             <p class="paragrafo_recuo">Também podem ser utilizados conectores M12, caixas de distribuição e módulos de conexão específicos, dependendo do fabricante e da aplicação.</p>
 
             <br>
-            <h4>Topologias suportadas</h4><br>
+            <h4>Topologias suportadas</h4>
             <p class="paragrafo_recuo">O AS-i permite diferentes topologias, incluindo barramento linear, estrela, árvore e estruturas mistas.</p>
             <img src="../img/topologia_barramento.jpg" alt="Topologia em barramento: dispositivos ligados a uma linha principal de comunicação" width="520">
             <br>
             <img src="../img/topologia_estrela.jpg" alt="Topologia em estrela: vários dispositivos ligados a um ponto central" width="460">
             <br>
             <p class="paragrafo_recuo">Essa flexibilidade facilita a adaptação da rede ao formato físico da máquina ou da instalação industrial, permitindo conectar os dispositivos em diferentes pontos do cabo principal.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">No AS-i, dados e energia compartilham o mesmo par de condutores, e a técnica de modulação garante que um não atrapalhe o outro.</p>
 
             <br>
-            <h4>Sinalização e níveis</h4><br>
+            <h4>Sinalização e níveis</h4>
             <p class="paragrafo_recuo">A comunicação utiliza sinais elétricos digitais transmitidos pelo mesmo cabo responsável pela alimentação dos dispositivos.</p>
             <p class="paragrafo_recuo">O AS-i emprega uma técnica de modulação denominada APM (Alternating Pulse Modulation), com codificação baseada em Manchester II, que permite transmitir os dados por meio de pulsos elétricos sobrepostos à alimentação do barramento.</p>
             <p class="paragrafo_recuo">Essa técnica possibilita a comunicação entre o mestre e os dispositivos conectados, mantendo a alimentação elétrica disponível durante o funcionamento da rede.</p>
 
             <br>
-            <h4>Alimentação pelo barramento</h4><br>
+            <h4>Alimentação pelo barramento</h4>
             <p class="paragrafo_recuo">Uma das principais características do AS-i é a alimentação dos dispositivos diretamente pelo cabo de comunicação. O sistema tradicional utiliza aproximadamente 30 V em sua fonte específica de alimentação, com tensão de operação apropriada para os dispositivos conectados.</p>
             <p class="paragrafo_recuo">Assim, sensores e atuadores compatíveis podem receber energia e trocar informações utilizando o mesmo cabo, reduzindo a quantidade de fios e simplificando a montagem elétrica. Quando algum equipamento necessita de mais potência, pode ser utilizado um circuito auxiliar separado, como o cabo preto.</p>
 
             <br>
-            <h4>Isolação e proteção contra ruídos</h4><br>
+            <h4>Isolação e proteção contra ruídos</h4>
             <p class="paragrafo_recuo">Apesar de não exigir blindagem no cabo tradicional, o AS-i possui mecanismos de transmissão desenvolvidos para garantir uma comunicação confiável em ambientes industriais, incluindo a detecção de erros nas mensagens.</p>
             <p class="paragrafo_recuo">A instalação deve respeitar as recomendações de alimentação, aterramento dos equipamentos, distribuição de corrente e utilização de fontes específicas para AS-i.</p>
             <p class="paragrafo_recuo">Também existem versões e soluções voltadas à segurança industrial, como o AS-i Safety, que permite integrar dispositivos de segurança, como botões de emergência e sensores de proteção, à mesma infraestrutura.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">O AS-i é um exemplo clássico de comunicação em que um único dispositivo controla toda a conversa, o que simplifica o acesso ao meio.</p>
 
             <br>
-            <h4>Método de acesso ao meio</h4><br>
+            <h4>Método de acesso ao meio</h4>
             <p class="paragrafo_recuo">O AS-i utiliza um sistema de comunicação Mestre/Escravo (Master/Slave). O mestre é responsável por controlar a comunicação e realizar consultas aos dispositivos conectados à rede, em um processo cíclico conhecido como polling.</p>
             <p class="paragrafo_recuo">Cada escravo possui um endereço individual e responde às solicitações realizadas pelo mestre. Dessa maneira, somente o dispositivo autorizado transmite sua resposta naquele momento, evitando colisões no barramento.</p>
             <p class="paragrafo_recuo">Esse método permite organizar a comunicação de maneira previsível e facilita o gerenciamento de uma grande quantidade de sensores e atuadores.</p>
 
             <br>
-            <h4>Estrutura do quadro/mensagem</h4><br>
+            <h4>Estrutura do quadro/mensagem</h4>
             <p class="paragrafo_recuo">As mensagens do AS-i possuem campos responsáveis pela identificação do endereço do dispositivo, informações de controle, dados transmitidos e mecanismos de verificação de erros.</p>
             <p class="paragrafo_recuo">O mestre envia uma solicitação contendo o endereço do escravo desejado e as informações necessárias para a operação. O dispositivo correspondente interpreta a mensagem e retorna uma resposta contendo os dados solicitados. Na comunicação tradicional, a solicitação do mestre possui 14 bits e a resposta do escravo possui 7 bits, sem contar os intervalos entre as transmissões.</p>
             <p class="paragrafo_recuo">Na versão tradicional, a comunicação cíclica permite transportar até 4 bits de dados de saída e receber até 4 bits de entrada por dispositivo em cada ciclo de comunicação.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
             <p class="paragrafo_recuo">Esta seção apresenta a velocidade, o alcance, o tempo de ciclo e o nível de aplicação do AS-i.</p>
 
             <br>
-            <h4>Taxa de transmissão</h4><br>
+            <h4>Taxa de transmissão</h4>
             <p class="paragrafo_recuo">A velocidade de comunicação tradicional do AS-i é de aproximadamente 167 kbit/s.</p>
 
             <br>
-            <h4>Distância máxima</h4><br>
+            <h4>Distância máxima</h4>
             <p class="paragrafo_recuo">O comprimento padrão de um segmento é de até 100 metros. Essa distância pode ser ampliada com a utilização de repetidores e extensores específicos, dependendo da configuração da rede.</p>
 
             <br>
-            <h4>Determinismo e tempo de ciclo</h4><br>
+            <h4>Determinismo e tempo de ciclo</h4>
             <p class="paragrafo_recuo">O AS-i apresenta comportamento determinístico, pois o mestre realiza a consulta dos dispositivos de maneira organizada e sequencial. Isso permite estabelecer tempos previsíveis de atualização das informações.</p>
             <p class="paragrafo_recuo">Em condições previstas pela especificação, o tempo de ciclo é de até 5 ms para 31 escravos e de até 10 ms para 62 escravos, que é o limite de dispositivos em redes com endereçamento ampliado.</p>
             <p class="paragrafo_recuo">Essa característica é adequada para aplicações que exigem respostas rápidas de sensores e atuadores, embora sua capacidade de transmissão seja mais limitada quando comparada a redes industriais Ethernet.</p>
 
             <br>
-            <h4>Nível na pirâmide da automação</h4><br>
+            <h4>Nível na pirâmide da automação</h4>
             <p class="paragrafo_recuo">O AS-i atua principalmente no nível de campo, sendo utilizado para conectar sensores, atuadores, chaves, válvulas e dispositivos de entrada e saída ao sistema de controle.</p>
             <img src="../img/piramide_automacao.jpg" alt="Pirâmide da automação industrial com cinco níveis: sensores e atuadores, controle, supervisão, gestão da produção e gestão empresarial" width="760">
         </div>
-        <br>
 
         <!-- ===================== IO-LINK ===================== -->
         <div class="bloco01">
             <h2 id="io-link">IO-Link</h2>
-
-            <br>
             <hr>
-            <br>
             <p class="paragrafo_recuo">O IO-Link é uma tecnologia de comunicação industrial padronizada pela norma IEC 61131-9, desenvolvida para conectar sensores e atuadores inteligentes aos sistemas de automação.</p>
             <p class="paragrafo_recuo">Diferentemente de algumas redes industriais tradicionais, o IO-Link não é uma rede de barramento compartilhado entre vários dispositivos. Sua comunicação ocorre por meio de conexões ponto a ponto, nas quais cada dispositivo IO-Link é conectado individualmente a uma porta de um mestre IO-Link.</p>
             <p class="paragrafo_recuo">A tecnologia permite transmitir não apenas informações básicas de entrada e saída, mas também dados de diagnóstico, parâmetros de configuração e informações adicionais sobre o funcionamento dos equipamentos. Isso facilita a manutenção, a identificação de falhas e a substituição de dispositivos.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Estrutura Física e Cabeamento</h3>
             <p class="paragrafo_recuo">A estrutura do IO-Link é bem simples: cada sensor ou atuador tem seu próprio cabo, ligado a uma porta do mestre.</p>
 
             <br>
-            <h4>Meio de transmissão</h4><br>
+            <h4>Meio de transmissão</h4>
             <p class="paragrafo_recuo">O IO-Link utiliza cabos convencionais de três condutores, normalmente sem blindagem, para realizar a conexão entre o mestre e os sensores ou atuadores.</p>
             <p class="paragrafo_recuo">Os três condutores possuem funções específicas: L+ para alimentação positiva, L- para alimentação negativa e C/Q para comunicação digital e transmissão dos sinais.</p>
             <p class="paragrafo_recuo">O comprimento máximo padrão do cabo entre o mestre e o dispositivo é de 20 metros.</p>
 
             <br>
-            <h4>Conectores padronizados</h4><br>
+            <h4>Conectores padronizados</h4>
             <p class="paragrafo_recuo">São utilizados principalmente conectores industriais M8 e M12, dependendo do tipo de dispositivo e da aplicação.</p>
             <p class="paragrafo_recuo">Os conectores M12 são bastante comuns em sensores industriais, permitindo conexões robustas e adequadas a ambientes com vibrações, poeira e umidade.</p>
 
             <br>
-            <h4>Topologias suportadas</h4><br>
+            <h4>Topologias suportadas</h4>
             <p class="paragrafo_recuo">O IO-Link utiliza comunicação ponto a ponto. Cada dispositivo é conectado individualmente a uma porta do mestre IO-Link.</p>
             <p class="paragrafo_recuo">O mestre pode possuir diversas portas, permitindo conectar vários sensores e atuadores. Entretanto, cada porta realiza a comunicação com apenas um dispositivo IO-Link por vez.</p>
             <p class="paragrafo_recuo">Em uma arquitetura completa, vários mestres podem ser conectados a uma rede industrial superior, como PROFINET, EtherNet/IP ou EtherCAT.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Interface Elétrica e Transmissão de Sinais</h3>
             <p class="paragrafo_recuo">Esta seção explica os níveis elétricos, as velocidades disponíveis e como a energia e os dados compartilham os mesmos condutores.</p>
 
             <br>
-            <h4>Sinalização e níveis</h4><br>
+            <h4>Sinalização e níveis</h4>
             <p class="paragrafo_recuo">A comunicação utiliza sinais elétricos digitais transmitidos pelo condutor C/Q, com níveis elétricos baseados em aproximadamente 24 V.</p>
             <p class="paragrafo_recuo">O sistema utiliza codificação NRZ (Non-Return-to-Zero) e comunicação bidirecional em modo half-duplex, permitindo que o mestre e o dispositivo troquem informações pelo mesmo condutor de comunicação.</p>
             <p class="paragrafo_recuo">O IO-Link possui três velocidades padronizadas:</p>
@@ -312,46 +270,40 @@
             <p class="paragrafo_recuo">O sistema também possui o modo SIO (Standard Input/Output), que permite utilizar a conexão como uma entrada ou saída digital convencional, sem a comunicação IO-Link.</p>
 
             <br>
-            <h4>Alimentação pelo barramento</h4><br>
+            <h4>Alimentação pelo barramento</h4>
             <p class="paragrafo_recuo">O IO-Link permite transmitir dados e alimentação elétrica pela mesma conexão física de três condutores.</p>
             <p class="paragrafo_recuo">O dispositivo recebe alimentação pelos condutores L+ e L-, enquanto a comunicação ocorre pelo condutor C/Q. Dessa maneira, não é necessário instalar um cabo exclusivo para comunicação e outro para alimentação em aplicações convencionais.</p>
 
             <br>
-            <h4>Isolação e proteção contra ruídos</h4><br>
+            <h4>Isolação e proteção contra ruídos</h4>
             <p class="paragrafo_recuo">O sistema foi projetado para funcionar utilizando cabos industriais convencionais sem blindagem, reduzindo custos de instalação.</p>
             <p class="paragrafo_recuo">Entretanto, é importante respeitar as recomendações de instalação, manter os cabos afastados de fontes intensas de interferência eletromagnética e utilizar equipamentos com proteção adequada ao ambiente industrial.</p>
             <p class="paragrafo_recuo">Os conectores M8 e M12 também contribuem para a confiabilidade das conexões, especialmente em locais sujeitos a vibrações e umidade.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Protocolo de Enlace e Acesso ao Meio (MAC)</h3>
             <p class="paragrafo_recuo">Como cada porta do mestre conversa com um único dispositivo, o acesso ao meio no IO-Link é direto e sem disputa.</p>
 
             <br>
-            <h4>Método de acesso ao meio</h4><br>
+            <h4>Método de acesso ao meio</h4>
             <p class="paragrafo_recuo">O IO-Link utiliza comunicação Mestre/Escravo (Master/Slave). O mestre controla a comunicação com o dispositivo conectado à sua porta, iniciando os ciclos de transmissão e recebendo as respostas correspondentes. Na nomenclatura da própria tecnologia, os participantes são chamados de IO-Link Master e IO-Link Device.</p>
             <p class="paragrafo_recuo">Como existe apenas um dispositivo por porta, não ocorre disputa pelo acesso a um barramento compartilhado. O mestre organiza a comunicação e determina os momentos em que os dados serão enviados e recebidos.</p>
 
             <br>
-            <h4>Estrutura do quadro/mensagem</h4><br>
+            <h4>Estrutura do quadro/mensagem</h4>
             <p class="paragrafo_recuo">As mensagens do IO-Link são organizadas em quadros que transportam informações de processo, dados de parâmetros, comandos e informações de diagnóstico. A comunicação ocorre por meio de sequências chamadas M-sequences, nas quais o mestre envia uma mensagem e o dispositivo retorna uma resposta.</p>
             <p class="paragrafo_recuo">A comunicação possui mecanismos de identificação e verificação de erros, permitindo detectar problemas durante a transmissão.</p>
             <p class="paragrafo_recuo">Além dos dados de entrada e saída, o protocolo permite transmitir informações como identificação do fabricante, modelo do dispositivo, número de série, configurações e parâmetros de funcionamento.</p>
             <p class="paragrafo_recuo">Um recurso importante é a utilização dos arquivos IODD (IO Device Description), que descrevem as características e os parâmetros dos dispositivos, facilitando sua integração e configuração no sistema de automação.</p>
-
-            <br>
             <hr>
-            <br>
             <h3>Parâmetros Operacionais e Desempenho</h3>
             <p class="paragrafo_recuo">Esta seção apresenta as velocidades, o alcance, o comportamento no tempo e o nível de aplicação do IO-Link.</p>
 
             <br>
-            <h4>Taxa de transmissão</h4><br>
+            <h4>Taxa de transmissão</h4>
             <p class="paragrafo_recuo">A velocidade influencia diretamente o tempo necessário para realizar a troca de informações:</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Parâmetro</th>
@@ -374,16 +326,15 @@
             <p class="paragrafo_recuo">A distância máxima padronizada entre o mestre IO-Link e o dispositivo é de 20 metros, utilizando o cabeamento especificado pela tecnologia.</p>
 
             <br>
-            <h4>Determinismo e tempo de ciclo</h4><br>
+            <h4>Determinismo e tempo de ciclo</h4>
             <p class="paragrafo_recuo">O IO-Link apresenta comunicação cíclica e organizada pelo mestre, permitindo tempos de atualização previsíveis. O tempo de ciclo depende da velocidade selecionada e da quantidade de dados transmitidos.</p>
             <p class="paragrafo_recuo">Essa característica é adequada para aplicações de monitoramento e controle de sensores e atuadores, embora o IO-Link não tenha sido desenvolvido para substituir redes industriais de alta velocidade utilizadas em controle de movimento complexo.</p>
 
             <br>
-            <h4>Nível na pirâmide da automação</h4><br>
+            <h4>Nível na pirâmide da automação</h4>
             <p class="paragrafo_recuo">O IO-Link atua principalmente no nível de campo, conectando sensores e atuadores inteligentes ao nível de controle por meio de mestres IO-Link.</p>
             <img src="../img/piramide_automacao.jpg" alt="Pirâmide da automação industrial com cinco níveis: sensores e atuadores, controle, supervisão, gestão da produção e gestão empresarial" width="760">
         </div>
-        <br>
 
         <!-- ===================== COMPARAÇÃO ===================== -->
         <div class="bloco01">
@@ -391,7 +342,7 @@
             <p class="paragrafo_recuo">A tabela a seguir resume as principais diferenças entre as três tecnologias apresentadas.</p>
 
             <div>
-                <table border="1" cellpadding="8" cellspacing="0" style="margin: 16px auto;">
+                <table>
                     <thead>
                         <tr>
                             <th>Característica</th>
@@ -415,8 +366,8 @@
         </div>
     </main>
 
-    <footer><br><br><br>
-        <a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
+    <footer>
+<a href="https://github.com/FelipeRobertoCardoso" target="_blank">Felipe Roberto Cardoso</a> &copy; &trade;
     </footer>
 </body>
 
